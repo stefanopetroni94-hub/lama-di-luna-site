@@ -7,14 +7,18 @@ import { useRef, useState } from "react"
 export function RoomPhotos({ images }: { images: string[] }) {
   const track = useRef<HTMLDivElement>(null)
   const [current, setCurrent] = useState(0)
-  const last = images.length - 1
+  const n = images.length
 
+  // the arrows never disappear: after the last photo comes the first one again, and before the first comes the last
   const go = (step: number) => (e: React.MouseEvent) => {
     // the card is a link: the arrows must not open the room page
     e.preventDefault()
     e.stopPropagation()
     const el = track.current
-    if (el) el.scrollBy({ left: step * el.clientWidth, behavior: "smooth" })
+    if (!el) return
+    const now = Math.round(el.scrollLeft / el.clientWidth)
+    const next = (now + step + n) % n
+    el.scrollTo({ left: next * el.clientWidth, behavior: "smooth" })
   }
 
   return (
@@ -33,20 +37,16 @@ export function RoomPhotos({ images }: { images: string[] }) {
       </div>
       {images.length > 1 ? (
         <>
-          {current > 0 ? (
-            <button type="button" className="room-arrow room-arrow--prev" aria-label="Previous photo" onClick={go(-1)}>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-                <path d="M15 5l-7 7 7 7" />
-              </svg>
-            </button>
-          ) : null}
-          {current < last ? (
-            <button type="button" className="room-arrow room-arrow--next" aria-label="Next photo" onClick={go(1)}>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
-                <path d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
-          ) : null}
+          <button type="button" className="room-arrow room-arrow--prev" aria-label="Previous photo" onClick={go(-1)}>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+              <path d="M15 5l-7 7 7 7" />
+            </svg>
+          </button>
+          <button type="button" className="room-arrow room-arrow--next" aria-label="Next photo" onClick={go(1)}>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
           <div className="room-dots" aria-hidden="true">
             {images.map((src, i) => (
               <span key={src} className={i === current ? "is-active" : ""} />
