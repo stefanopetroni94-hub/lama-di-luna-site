@@ -434,59 +434,90 @@ section {
 .room-img-wrap {
   overflow: hidden;
 }
-/* home, room cards: on a computer only the first photo; on a phone the photos slide sideways with the finger */
+/* home, room cards: the photos of the room slide sideways, with the finger on a phone and with two round arrows on a computer */
 .room-slider-wrap {
   position: relative;
   margin-bottom: 1.6rem;
 }
+.room-slider {
+  display: flex;
+  /* the photos move only left and right: no up and down play, and a finger moving up or down scrolls the page */
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.room-slider::-webkit-scrollbar {
+  display: none;
+}
 .room-slider .room-img {
   margin-bottom: 0;
 }
-.room-slide:not(:first-child) {
-  display: none;
+.room-slide {
+  display: block;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+/* the zoom on hover is only for the card photo, not for the sliding photos */
+.room-card:hover .room-slide {
+  transform: none;
 }
 .room-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: none;
+}
+.room-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(253, 252, 249, 0.55);
+}
+.room-dots span.is-active {
+  background: var(--bg);
+}
+/* arrows: only on a computer (a mouse), they show when the cursor is over the photo */
+.room-arrow {
   display: none;
 }
-@media (max-width: 700px) {
-  .room-slider {
-    display: flex;
-    /* the photos move only left and right: no up and down play, and a finger moving up or down scrolls the page */
-    overflow-x: auto;
-    overflow-y: hidden;
-    overscroll-behavior-x: contain;
-    touch-action: pan-x pan-y;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-  .room-slider::-webkit-scrollbar {
-    display: none;
-  }
-  .room-slide:not(:first-child),
-  .room-slide {
-    display: block;
-    flex: 0 0 100%;
-    scroll-snap-align: start;
-  }
-  .room-dots {
+@media (hover: hover) and (pointer: fine) {
+  .room-arrow {
     position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0.8rem;
-    display: flex;
-    justify-content: center;
-    gap: 6px;
-    pointer-events: none;
-  }
-  .room-dots span {
-    width: 6px;
-    height: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 40px;
+    height: 40px;
+    border: none;
     border-radius: 50%;
-    background: rgba(253, 252, 249, 0.55);
+    background: rgba(253, 252, 249, 0.9);
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s, background 0.2s;
   }
-  .room-dots span.is-active {
-    background: var(--bg);
+  .room-slider-wrap:hover .room-arrow {
+    opacity: 1;
+  }
+  .room-arrow:hover {
+    background: #ffffff;
+  }
+  .room-arrow--prev {
+    left: 0.8rem;
+  }
+  .room-arrow--next {
+    right: 0.8rem;
   }
 }
 .room-name {
