@@ -205,6 +205,6 @@ export function hotelSchema(lang: Locale) {
       addressRegion: "BT",
       addressCountry: "IT",
     },
-    sameAs: ["https://www.instagram.com/masserialamadiluna/", "https://www.facebook.com/masserialamadiluna"],
+    sameAs: ["https://www.instagram.com/lamadiluna/", "https://www.facebook.com/masserialamadiluna"],
   }
 }
