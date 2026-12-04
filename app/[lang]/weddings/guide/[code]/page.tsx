@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { headers } from "next/headers"
 import type { Metadata } from "next"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
@@ -138,6 +139,10 @@ export default async function WeddingGuidePage({
 }) {
   const { lang, code } = await params
   if (!isLocale(lang) || lang !== "en" || code !== SECRET_CODE) notFound()
+  // NOT PUBLISHED: on the real site (lamadiluna.com) this page always shows "page not found", even if the code of the
+  // page goes online. It opens only on the preview links and on a local computer. To publish it, remove these two lines.
+  const host = (await headers()).get("host") ?? ""
+  if (host === "lamadiluna.com" || host.endsWith(".lamadiluna.com")) notFound()
   const { for: couple } = await searchParams
   const names = typeof couple === "string" ? couple.trim().slice(0, 60) : ""
   const t = chrome[lang]
