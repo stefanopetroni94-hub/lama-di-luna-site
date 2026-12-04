@@ -140,7 +140,7 @@ export default async function WeddingGuidePage({
         </div>
       </section>
 
-      <section className="wd-section">
+      <section className="wd-section wd-section--tight">
         <div className="wd-wrap">
           <h2 className="wd-title-detail">For twenty-five years, we have been welcoming love stories</h2>
           <p>{INTRO_TEXT}</p>
