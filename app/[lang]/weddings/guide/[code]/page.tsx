@@ -158,39 +158,9 @@ export default async function WeddingGuidePage({
 
       <section className="wd-section wd-section--dark">
         <div className="wd-wrap">
-          <h2 className="wd-title-detail">The masseria</h2>
-          <div className="wd-two">
-            <div>
-              {SITE_TEXT.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
-              <ul className="wd-prices wd-prices--light">
-                {DISTANCES.map((d) => (
-                  <li key={d.place}>
-                    <span>{d.place}</span>
-                    <span>{d.value}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <div className="wd-label">The part to be rented includes</div>
-              <ul className="wd-guide-list">
-                {INCLUDED.map((i) => (
-                  <li key={i}>{i}</li>
-                ))}
-              </ul>
-              <p>Within the masseria there is, independently and totally discreetly, the residence of the Petroni family, owners of the entire estate.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="wd-section">
-        <div className="wd-wrap">
           <h2 className="wd-title-detail">Rates 2027</h2>
           <p className="wd-vat">Catering service excluded</p>
-          <ul className="wd-prices">
+          <ul className="wd-prices wd-prices--light">
             <li className="wd-rates-head">
               <span />
               <span>Low season</span>
@@ -215,6 +185,36 @@ export default async function WeddingGuidePage({
               <p>
                 To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount via bank transfer. The remaining part of the total payment must be paid in full at least 30 days before check-in.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="wd-section">
+        <div className="wd-wrap">
+          <h2 className="wd-title-detail">The masseria</h2>
+          <div className="wd-two">
+            <div>
+              {SITE_TEXT.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+              <ul className="wd-prices">
+                {DISTANCES.map((d) => (
+                  <li key={d.place}>
+                    <span>{d.place}</span>
+                    <span>{d.value}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <div className="wd-label">The part to be rented includes</div>
+              <ul className="wd-guide-list wd-guide-list--dark">
+                {INCLUDED.map((i) => (
+                  <li key={i}>{i}</li>
+                ))}
+              </ul>
+              <p>Within the masseria there is, independently and totally discreetly, the residence of the Petroni family, owners of the entire estate.</p>
             </div>
           </div>
         </div>
