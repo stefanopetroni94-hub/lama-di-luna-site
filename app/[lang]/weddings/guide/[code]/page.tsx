@@ -4,7 +4,6 @@ import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
 import { PhotoSlider } from "@/components/photo-slider"
-import { WeddingForm } from "@/components/wedding-form"
 import { HOME, chrome, isLocale } from "@/lib/i18n"
 import { weddings } from "@/lib/content/weddings"
 import { WEDDING_GALLERY } from "@/lib/content/wedding-gallery"
@@ -254,70 +253,6 @@ export default async function WeddingGuidePage({
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="wd-section wd-section--alt">
-        <div className="wd-wrap">
-          <div className="wd-label">The restaurant menu in exclusive use</div>
-          <h2 className="wd-title-detail">Menù l&apos;Ulivo</h2>
-          <div className="wd-guide-menu">
-            {MENU.map((m) => (
-              <div key={m.title}>
-                <h3>{m.title}</h3>
-                {m.lines.map((l) => (
-                  <p key={l}>{l}</p>
-                ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="wd-section">
-        <div className="wd-wrap wd-two">
-          <div>
-            <h2 className="wd-title-detail">The offer includes</h2>
-            <ul className="wd-guide-list wd-guide-list--dark">
-              {OFFER_INCLUDES.map((i) => (
-                <li key={i}>{i}</li>
-              ))}
-            </ul>
-            <h3>Not included</h3>
-            <p>Extra equipment and floral equipment.</p>
-          </div>
-          <div>
-            <h2 className="wd-title-detail">Extra</h2>
-            <ul className="wd-prices">
-              {EXTRAS.map((e) => (
-                <li key={e.label}>
-                  <span>{e.label}</span>
-                  <span>{e.price}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="wd-section wd-section--tight">
-        <div className="wd-wrap">
-          <h2 className="wd-title-detail">Cost per person: € 160 + VAT 10%</h2>
-          <p>Staff and children 50%.</p>
-          <h3>Minimum guaranteed: 80 adults</h3>
-          <p>100 adults for Saturday. In the case of lower numbers, an extra fee will be applied, to be defined in the contractual phase.</p>
-          <a href="#enquire" className="scopri wd-stats-cta">
-            Plan your visit
-            <span className="diamond" />
-          </a>
-        </div>
-      </section>
-
-      <section className="wd-section wd-section--alt" id="enquire">
-        <div className="wd-wrap wd-narrow">
-          <h2 className="wd-center">{c.enquireTitle}</h2>
-          <p className="wd-center">{c.enquireText}</p>
-          <WeddingForm privacyHref={`/${lang}/privacy`} labels={c.form} />
         </div>
       </section>
 
