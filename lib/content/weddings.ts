@@ -32,6 +32,7 @@ export type WeddingsContent = {
   filmCredit: string
   faqTitle: string
   faqVideo: { q: string; a: string; link: string }
+  faqPhotos: { q: string; a: string; link: string }
   faq: Faq[]
   enquireTitle: string
   enquireText: string
@@ -126,6 +127,11 @@ export const weddings: Record<Locale, WeddingsContent> = {
       q: "Is there a video of a wedding at Lama di Luna?",
       a: "Here is an example of a past wedding video.",
       link: "Watch the video by Federico Cardone",
+    },
+    faqPhotos: {
+      q: "Do you have more photos of past weddings?",
+      a: "Here are some photos of past weddings.",
+      link: "View the photo gallery",
     },
     faq: [
       { q: "Do we have to book the whole masseria?", a: "Yes. Every wedding is exclusive, with a minimum stay of three nights." },
@@ -226,6 +232,11 @@ export const weddings: Record<Locale, WeddingsContent> = {
       a: "Ecco un esempio di video di un matrimonio passato.",
       link: "Guarda il video di Federico Cardone",
     },
+    faqPhotos: {
+      q: "Avete altre fotografie di matrimoni passati?",
+      a: "Ecco alcune foto di matrimoni passati.",
+      link: "Guarda la galleria fotografica",
+    },
     faq: [
       { q: "Dobbiamo prenotare l'intera masseria?", a: "Sì. Ogni matrimonio è in esclusiva, con un soggiorno minimo di tre notti." },
       { q: "Dove dormono gli altri ospiti?", a: "Ospitiamo 27 ospiti in tenuta e consigliamo hotel partner nelle vicinanze, con navette su richiesta." },
@@ -325,6 +336,11 @@ export const weddings: Record<Locale, WeddingsContent> = {
       a: "Voici un exemple de vidéo d'un mariage passé.",
       link: "Voir la vidéo de Federico Cardone",
     },
+    faqPhotos: {
+      q: "Avez-vous d'autres photos de mariages passés ?",
+      a: "Voici quelques photos de mariages passés.",
+      link: "Voir la galerie photo",
+    },
     faq: [
       { q: "Faut-il réserver toute la masseria ?", a: "Oui. Chaque mariage est en exclusivité, avec un séjour minimum de trois nuits." },
       { q: "Où dorment les autres invités ?", a: "Nous accueillons 27 invités sur place et conseillons des hôtels partenaires à proximité, avec navettes sur demande." },
@@ -423,6 +439,11 @@ export const weddings: Record<Locale, WeddingsContent> = {
       q: "Gibt es ein Video von einer Hochzeit in Lama di Luna?",
       a: "Hier ist ein Beispiel für ein Video einer vergangenen Hochzeit.",
       link: "Video von Federico Cardone ansehen",
+    },
+    faqPhotos: {
+      q: "Haben Sie weitere Fotos von vergangenen Hochzeiten?",
+      a: "Hier sind einige Fotos von vergangenen Hochzeiten.",
+      link: "Fotogalerie ansehen",
     },
     faq: [
       { q: "Müssen wir die ganze Masseria buchen?", a: "Ja. Jede Hochzeit ist exklusiv, mit einem Mindestaufenthalt von drei Nächten." },

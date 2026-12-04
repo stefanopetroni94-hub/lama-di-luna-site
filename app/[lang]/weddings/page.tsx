@@ -10,6 +10,9 @@ import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { weddings } from "@/lib/content/weddings"
 
 const OG_IMAGE = "/lamadiluna-courtyard-stars.jpg"
+// more photos of past weddings
+const PHOTOS_URL = "https://biomasserialamadiluna.pixieset.com/biomasserialamadilunaweddings-1/"
+
 // the example wedding video lives on the photographer's website
 const FILM_URL = "https://www.federicocardone.com/portfolio-item/matrimonio-a-masseria-lama-di-luna/"
 
@@ -147,6 +150,15 @@ export default async function WeddingsPage({ params }: { params: Promise<{ lang:
                 {c.faqVideo.a}{" "}
                 <a href={FILM_URL} target="_blank" rel="noopener noreferrer">
                   {c.faqVideo.link}
+                </a>
+              </p>
+            </details>
+            <details>
+              <summary>{c.faqPhotos.q}</summary>
+              <p>
+                {c.faqPhotos.a}{" "}
+                <a href={PHOTOS_URL} target="_blank" rel="noopener noreferrer">
+                  {c.faqPhotos.link}
                 </a>
               </p>
             </details>
