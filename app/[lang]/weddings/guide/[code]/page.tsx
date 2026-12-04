@@ -178,12 +178,12 @@ export default async function WeddingGuidePage({
           <div className="wd-two wd-guide-notes">
             <div>
               <h3>For events over 100 guests</h3>
-              <p>Supplement € 30 / € 35* per person. Extra beds available: € 50 per person.</p>
+              <p>Location supplement € 30 / € 35* per person. Extra beds available: € 50 per person.</p>
             </div>
             <div>
               <h3>Confirmation and method of payment</h3>
               <p>
-                To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount via bank transfer. The remaining part of the total payment must be paid in full at least 30 days before check-in.
+                To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount at booking, via bank transfer. A further 50% is due six months before check-in, and the remaining 20% two months before check-in.
               </p>
             </div>
           </div>
