@@ -159,7 +159,7 @@ export default async function WeddingGuidePage({
       <section className="wd-section wd-section--dark">
         <div className="wd-wrap">
           <h2 className="wd-title-detail">Rates 2027</h2>
-          <p className="wd-vat">Catering service excluded</p>
+          <p className="wd-vat">Minimum stay of three nights required, catering services excluded</p>
           <ul className="wd-prices wd-prices--light">
             <li className="wd-rates-head">
               <span />
