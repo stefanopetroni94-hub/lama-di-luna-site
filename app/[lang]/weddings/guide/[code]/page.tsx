@@ -15,31 +15,13 @@ import { WEDDING_GALLERY } from "@/lib/content/wedding-gallery"
 const SECRET_CODE = "7k3q9xm2vz"
 
 export const metadata: Metadata = {
-  title: { absolute: "Wedding guide 2027 | Lama di Luna" },
+  title: { absolute: "Weddings 2027 | Lama di Luna" },
   robots: { index: false, follow: false, nocache: true },
 }
 
-const INTRO = [
-  {
-    title: "For twenty-five years, we have been welcoming love stories",
-    body: "Masseria Lama di Luna is a historic residence set within an organic estate of over 200 hectares: an authentic and timeless place where you can celebrate an intimate, elegant wedding deeply connected to nature. Every event is conceived as an exclusive experience, where spaces, silences, landscape and hospitality become an integral part of your special day.",
-  },
-  {
-    title: "The elegance of nature",
-    body: "We celebrate the refinement of simplicity, where every detail speaks of harmony and balance. At Lama di Luna, each wedding is born from the meeting of your vision and the authentic soul of the masseria.",
-  },
-  {
-    title: "The masseria, exclusively yours",
-    body: "1,400 square meters of indoor spaces within a private 4.4-hectare area, in the heart of a 200-hectare organic estate. Eight double rooms, three suites, a panoramic saltwater pool, and indoor and outdoor spaces for events of up to 150 guests.",
-  },
-]
-
-const FACTS = [
-  { value: "150", label: "Guests at dinner" },
-  { value: "1,400 m²", label: "Indoor spaces" },
-  { value: "200 ha", label: "Organic estate" },
-  { value: "190 kW", label: "Photovoltaic system" },
-]
+// one single paragraph, under the heading "For twenty-five years, we have been welcoming love stories"
+const INTRO_TEXT =
+  "Masseria Lama di Luna is a historic residence set within an organic estate of over 200 hectares: an authentic and timeless place where you can celebrate an intimate, elegant wedding deeply connected to nature. Every event is conceived as an exclusive experience, where spaces, silences, landscape and hospitality become an integral part of your special day. We celebrate the refinement of simplicity, where every detail speaks of harmony and balance. At Lama di Luna, each wedding is born from the meeting of your vision and the authentic soul of the masseria. The masseria is exclusively yours: 1,400 square meters of indoor spaces within a private 4.4-hectare area, in the heart of a 200-hectare organic estate, with eight double rooms, three suites, a panoramic saltwater pool, and indoor and outdoor spaces for events of up to 150 guests."
 
 const SITE_TEXT = [
   "The 1,400 sqm masseria is located within a fenced area of approximately 4.4 hectares, of which 3.4 hectares are available to the masseria and approximately 1 hectare is reserved for agricultural activity.",
@@ -154,32 +136,14 @@ export default async function WeddingGuidePage({
       <section className="wd-intro">
         <div className="wd-wrap">
           {names ? <p className="wd-guide-for">Prepared for {names}</p> : null}
-          <h1>Wedding at Lama di Luna 2027</h1>
-          <p className="wd-intro-text">A place where time slows down. Where nature embraces you. Where your wedding becomes a memory.</p>
+          <h1>Weddings 2027</h1>
         </div>
       </section>
 
       <section className="wd-section">
         <div className="wd-wrap">
-          <dl className="wd-stats">
-            {FACTS.map((f) => (
-              <div key={f.label}>
-                <dt>{f.value}</dt>
-                <dd>{f.label}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section className="wd-section wd-section--tight">
-        <div className="wd-wrap">
-          {INTRO.map((s) => (
-            <div key={s.title} className="wd-guide-block">
-              <h2 className="wd-title-detail">{s.title}</h2>
-              <p>{s.body}</p>
-            </div>
-          ))}
+          <h2 className="wd-title-detail">For twenty-five years, we have been welcoming love stories</h2>
+          <p>{INTRO_TEXT}</p>
         </div>
       </section>
 
