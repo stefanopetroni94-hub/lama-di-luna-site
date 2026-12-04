@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 // one single paragraph, under the heading "For twenty-five years, we have been welcoming love stories"
 const INTRO_TEXT =
-  "Masseria Lama di Luna is a historic residence set within an organic estate of over 200 hectares: an authentic and timeless place where you can celebrate an intimate, elegant wedding deeply connected to nature. Every event is conceived as an exclusive experience, where spaces, silences, landscape and hospitality become an integral part of your special day. We celebrate the refinement of simplicity, where every detail speaks of harmony and balance. The masseria is exclusively yours: 1,400 square meters of indoor spaces within a private 4.4-hectare area, in the heart of a 200-hectare organic estate, with eight double rooms, three suites, a panoramic saltwater pool, and indoor and outdoor spaces for events of up to 150 guests."
+  "An authentic and timeless place where you can celebrate an intimate, elegant wedding deeply connected to nature. Every event is conceived as an exclusive experience, where spaces, silences, landscape and hospitality become an integral part of your special day. We celebrate the refinement of simplicity, where every detail speaks of harmony and balance. The masseria is exclusively yours: 1,400 square meters of indoor spaces within a private 4.4-hectare area, in the heart of a 200-hectare organic estate, with eight double rooms, three suites, a panoramic saltwater pool, and indoor and outdoor spaces for events of up to 150 guests."
 
 const SITE_TEXT = [
   "The 1,400 sqm masseria is located within a fenced area of approximately 4.4 hectares, of which 3.4 hectares are available to the masseria and approximately 1 hectare is reserved for agricultural activity.",
