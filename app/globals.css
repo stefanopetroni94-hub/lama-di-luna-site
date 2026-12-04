@@ -3338,6 +3338,76 @@ footer {
   opacity: 1;
   visibility: visible;
 }
+/* private wedding guide (with the rates and the menu) */
+.wd-guide-for {
+  font-family: var(--serif);
+  font-size: 13px !important;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin: 0 0 1rem;
+}
+.wd-guide-block {
+  margin-bottom: 2.5rem;
+}
+.wd-guide-block p {
+  max-width: 900px;
+}
+.wd-guide-list {
+  list-style: none;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+}
+.wd-guide-list li {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(253, 252, 249, 0.3);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.wd-guide-list--dark li {
+  border-bottom-color: var(--sand);
+}
+.wd-prices--light li {
+  border-color: rgba(253, 252, 249, 0.3) !important;
+}
+.wd-guide-notes {
+  margin-top: 2.5rem;
+}
+.wd-rates-head,
+.wd-rates-row {
+  display: grid !important;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 1rem;
+}
+.wd-rates-head span {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.wd-guide-menu {
+  columns: 2;
+  column-gap: 4rem;
+}
+.wd-guide-menu > div {
+  break-inside: avoid;
+  margin-bottom: 1.8rem;
+}
+.wd-guide-menu p {
+  margin: 0;
+}
+@media (max-width: 800px) {
+  .wd-guide-menu {
+    columns: 1;
+  }
+  .wd-rates-head,
+  .wd-rates-row {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
 /* home: the Weddings block has a photo; the link to Retreats is smaller, below it */
 .home-retreats {
   max-width: 1500px;
