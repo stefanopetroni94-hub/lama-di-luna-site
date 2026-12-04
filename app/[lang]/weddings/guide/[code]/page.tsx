@@ -183,7 +183,7 @@ export default async function WeddingGuidePage({
             <div>
               <h3>Confirmation and method of payment</h3>
               <p>
-                To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount at booking, via bank transfer. A further 50% is due six months before check-in, and the remaining 20% two months before check-in.
+                To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount at booking, via bank transfer. A further 20% is due six months before the event, and the remaining 50% two months before the event.
               </p>
             </div>
           </div>
