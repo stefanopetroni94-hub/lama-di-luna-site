@@ -37,11 +37,11 @@ const DISTANCES = [
 ]
 
 const INCLUDED = [
-  "6 double Coloni rooms of 25 sqm each",
-  "2 double Murgia rooms of 35 sqm each",
-  "1 family suite of 50 sqm with two double rooms and one bathroom",
-  "1 family suite of 50 sqm with an entrance, two double rooms, one hammam, and a bathroom with hydromassage",
-  "1 deluxe masseria suite of 60 sqm with a mini pool, hammam cave, bathroom and private veranda of 35 sqm",
+  "6 double Coloni rooms of 25 sqm each (sleep 2 people per room)",
+  "2 double Murgia rooms of 35 sqm each (sleep 2 people per room)",
+  "1 family suite of 50 sqm with two double rooms and one bathroom (sleeps 4 people)",
+  "1 family suite of 50 sqm with an entrance, two double rooms, one hammam, and a bathroom with hydromassage (sleeps 4 people)",
+  "1 deluxe masseria suite of 60 sqm with a mini pool, hammam cave, bathroom and private veranda of 35 sqm (sleeps 3 people)",
   "Cinema room of 100 sqm with video library, Sky and internet connection (Netflix, Prime, etc.)",
   "Yoga room of approximately 120 sqm",
   "Reference office for any issue and request",
