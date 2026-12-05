@@ -36,6 +36,22 @@ const MASSERIA_PHOTOS = [
   { src: "/whatsapp/20261205_085543_1895506108114325.jpg", position: "center 50%", alt: "Guests having dinner on the veranda at sunset" },
 ]
 
+// Questions of the guide. The answers in [square brackets] are still to be written: tell me the text and I put it in.
+const GUIDE_FAQ = [
+  { q: "Catering on the wedding day", a: "[ANSWER TO BE ADDED]" },
+  { q: "Pre and post event", a: "[ANSWER TO BE ADDED]" },
+  { q: "Whatever the weather", a: "In case of wet weather, we can host up to 150 guests indoors, in two large indoor rooms." },
+  {
+    q: "Civil and religious ceremony",
+    a: "Lama di Luna is an official venue for the celebration of civil weddings for the city of Andria. [RELIGIOUS CEREMONY: ANSWER TO BE ADDED]",
+  },
+  { q: "Wedding planner", a: "Yes, you can bring your own planner and suppliers, upon request." },
+  {
+    q: "Hotels and places to stay close to Lama di Luna, where to host the rest of the party",
+    a: "We host 27 guests on site and suggest partner hotels nearby, with shuttles on request.",
+  },
+]
+
 const SITE_TEXT = [
   "The 1,400 sqm masseria is located within a fenced area of approximately 4.4 hectares, of which 3.4 hectares are available to the masseria and approximately 1 hectare is reserved for agricultural activity.",
   "The masseria is sustainable and powered by a 190 kW photovoltaic system. All of this is positioned at the center of a 200-hectare organic estate, of which 100 hectares are cultivated and 100 hectares are natural landscape, at 300 meters above sea level.",
@@ -242,6 +258,20 @@ export default async function WeddingGuidePage({
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="wd-section">
+        <div className="wd-wrap">
+          <h2 className="wd-title-detail">Frequently Asked</h2>
+          <div className="wd-faq">
+            {GUIDE_FAQ.map((f) => (
+              <details key={f.q}>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 
