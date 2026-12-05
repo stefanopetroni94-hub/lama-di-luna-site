@@ -190,15 +190,19 @@ export default async function WeddingGuidePage({
           <p className="wd-vat">* High season: July, August</p>
           <div className="wd-two wd-guide-notes">
             <div>
-              <h3>For events over 100 guests</h3>
-              <p>Location supplement € 30 / € 35* per person. Extra beds available: € 50 per person.</p>
+              <h3>27 guests sleep at the masseria, included in the rental</h3>
+              <p>Among our 8 double rooms and 3 suites we have room for 27 people, plus a few extra beds (extra beds available: € 50 per person).</p>
             </div>
             <div>
-              <h3>Confirmation and method of payment</h3>
-              <p>
-                To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount at booking, via bank transfer. A further 20% is due six months before the event, and the remaining 50% two months before the event.
-              </p>
+              <h3>For events over 100 guests</h3>
+              <p>Location supplement € 30 / € 35* per person.</p>
             </div>
+          </div>
+          <div className="wd-guide-notes">
+            <h3>Confirmation and method of payment</h3>
+            <p>
+              To confirm and book the dates on our calendar, we require a non-refundable deposit equal to 30% of the total amount at booking, via bank transfer. A further 20% is due six months before the event, and the remaining 50% two months before the event.
+            </p>
           </div>
         </div>
       </section>
