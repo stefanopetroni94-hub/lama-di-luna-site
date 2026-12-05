@@ -39,9 +39,9 @@ const MASSERIA_PHOTOS = [
 // Questions of the guide. The answers in [square brackets] are still to be written: tell me the text and I put it in.
 const GUIDE_FAQ: { q: string; a: string; link?: { href: string; label: string } }[] = [
   {
-    q: "Catering on the wedding day",
+    q: "Catering",
     link: { href: "/whatsapp/20261205_091145_Il_Fagiano_Wedding_Proposals.pdf", label: "Open the menus (PDF)" },
-    a: "For the wedding day we work exclusively with Il Fagiano, an Apulian catering company with more than 60 years of experience in weddings. You can choose between three menus: Menù L'Ulivo (€ 160 per person), Menù Il Trullo, with an Apulian buffet (€ 170 per person), and Menù La Masseria, with a seafood buffet and live show cooking (€ 180 per person). Prices are + VAT 10%; staff and children pay 50%. Each menu includes the welcome drinks and the aperitif after the ceremony, the dinner served at table, the wedding cake, buffet equipment, tables, chairs and tablecloths, the maître, the waiting staff and the chefs, and 7 hours of service (each additional hour € 10 per person). Extra equipment and floral decorations are not included. The minimum guaranteed is 80 adults (100 on Saturday). The final menu and the wines are chosen together at a food tasting, and alternatives for intolerances and special diets are included.",
+    a: "For the food and beverage experience we work exclusively with Il Fagiano, an Apulian catering company with more than 60 years of experience in weddings. You can choose between three menus: Menù L'Ulivo (€ 160 per person), Menù Il Trullo, with an Apulian buffet (€ 170 per person), and Menù La Masseria, with a seafood buffet and live show cooking (€ 180 per person). Prices are + VAT 10%; staff and children pay 50%. Each menu includes the welcome drinks and the aperitif after the ceremony, the dinner served at table, the wedding cake, buffet equipment, tables, chairs and tablecloths, the maître, the waiting staff and the chefs, and 7 hours of service (each additional hour € 10 per person). Extra equipment and floral decorations are not included. The minimum guaranteed is 80 adults (100 on Saturday). The final menu and the wines are chosen together at a food tasting, and alternatives for intolerances and special diets are included.",
   },
   {
     q: "Pre and post event",
