@@ -3370,8 +3370,23 @@ footer {
 .wd-prices--light li {
   border-color: rgba(253, 252, 249, 0.3) !important;
 }
+.wd-guide-list--cols {
+  columns: 2;
+  column-gap: 4rem;
+}
+.wd-guide-list--cols li {
+  break-inside: avoid;
+}
+.wd-guide-sub {
+  margin-top: 3rem !important;
+}
 .wd-guide-notes {
   margin-top: 2.5rem;
+}
+@media (max-width: 800px) {
+  .wd-guide-list--cols {
+    columns: 1;
+  }
 }
 .wd-rates-head,
 .wd-rates-row {

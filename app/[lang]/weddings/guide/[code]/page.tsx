@@ -192,31 +192,25 @@ export default async function WeddingGuidePage({
 
       <section className="wd-section">
         <div className="wd-wrap">
-          <h2 className="wd-title-detail">The masseria</h2>
-          <div className="wd-two">
-            <div>
-              {SITE_TEXT.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
-              <ul className="wd-prices">
-                {DISTANCES.map((d) => (
-                  <li key={d.place}>
-                    <span>{d.place}</span>
-                    <span>{d.value}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <div className="wd-label">The part to be rented includes</div>
-              <ul className="wd-guide-list wd-guide-list--dark">
-                {INCLUDED.map((i) => (
-                  <li key={i}>{i}</li>
-                ))}
-              </ul>
-              <p>Within the masseria there is, independently and totally discreetly, the residence of the Petroni family, owners of the entire estate.</p>
-            </div>
-          </div>
+          <h2 className="wd-title-detail">The exclusive rental of the masseria includes</h2>
+          <ul className="wd-guide-list wd-guide-list--dark wd-guide-list--cols">
+            {INCLUDED.map((i) => (
+              <li key={i}>{i}</li>
+            ))}
+          </ul>
+          <p>Within the masseria there is, independently and totally discreetly, the residence of the Petroni family, owners of the entire estate.</p>
+          <h3 className="wd-guide-sub">Close to</h3>
+          {SITE_TEXT.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+          <ul className="wd-prices">
+            {DISTANCES.map((d) => (
+              <li key={d.place}>
+                <span>{d.place}</span>
+                <span>{d.value}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
