@@ -3357,12 +3357,24 @@ footer {
   margin: 1rem 0 1.5rem;
   padding: 0;
 }
+/* all the text of the guide has the same size as the paragraph at the top (17px) */
 .wd-guide-list li {
   padding: 0.55rem 0;
   border-bottom: 1px solid rgba(253, 252, 249, 0.3);
   font-family: "Times New Roman", Times, serif;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.6;
+}
+.wd-section--dark .wd-vat,
+.wd-section .wd-guide-notes h3,
+.wd-section p.wd-vat {
+  font-size: 17px !important;
+}
+.wd-guide-notes h3,
+.wd-guide-sub {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 700;
+  font-size: 17px !important;
 }
 .wd-guide-list--dark li {
   border-bottom-color: var(--sand);
