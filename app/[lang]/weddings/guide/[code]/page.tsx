@@ -48,7 +48,7 @@ const INCLUDED = [
   "Library of 50 sqm",
   "Underfloor heating and air conditioning throughout the masseria",
   "Panoramic swimming pool of 200 sqm with brackish water",
-  "Restaurant with 30 indoor seats and 30 seats on a 70 sqm veranda, with 2 kitchens",
+  "Restaurant with 30 indoor seats and 30 seats on a 70 sqm veranda, with 2 kitchens, exclusively operated by Lama di Luna staff",
   "Electric car charging 20 kW",
   "Parking",
   "Free Wi-Fi in all rooms and throughout the property",
