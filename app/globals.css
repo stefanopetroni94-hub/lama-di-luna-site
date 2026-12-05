@@ -3528,6 +3528,10 @@ footer {
     padding: 5rem 0 0;
   }
 }
+/* private wedding guide: the photo of the masseria from above, with the filter of the site */
+.wd-hero--guide::before {
+  background: url("/whatsapp/20261205_085456_2042803523072495.jpg") center 60% / cover no-repeat;
+}
 .wd-hero-text {
   position: absolute;
   left: 0;

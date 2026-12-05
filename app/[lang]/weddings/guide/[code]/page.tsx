@@ -23,6 +23,18 @@ export const metadata: Metadata = {
 const INTRO_TEXT =
   "An authentic and timeless place where you can celebrate an intimate, elegant wedding deeply connected to nature. Every event is conceived as an exclusive experience, where spaces, silences, landscape and hospitality become an integral part of your special day. We celebrate the refinement of simplicity, where every detail speaks of harmony and balance. The masseria is exclusively yours: 1,400 square meters of indoor spaces within a private 4.4-hectare area, in the heart of a 200-hectare organic estate, with eight double rooms, three suites, a panoramic saltwater pool, and indoor and outdoor spaces for events of up to 150 guests."
 
+// the photos of the masseria, its rooms and its spaces (the filter of the site is applied by the gallery)
+const MASSERIA_PHOTOS = [
+  { src: "/whatsapp/20261205_085505_1511753067507650.jpg", position: "center 55%", alt: "A masseria room with a stone wall, an arch, a fireplace and a round tub" },
+  { src: "/whatsapp/20261205_085511_2058109954891292.jpg", position: "center 50%", alt: "The living room with the lit fireplace and the bookshelves" },
+  { src: "/whatsapp/20261205_085516_1679715370293282.jpg", position: "center 55%", alt: "A bright bedroom with white walls and a low bed" },
+  { src: "/whatsapp/20261205_085521_1167108785708908.jpg", position: "center 50%", alt: "The gravel avenue between the two stone buildings, leading to the gate" },
+  { src: "/whatsapp/20261205_085527_1174775828420079.jpg", position: "center 55%", alt: "The pool at sunset among the olive trees" },
+  { src: "/whatsapp/20261205_085533_1374658911298911.jpg", position: "center 55%", alt: "A room with a brass bed under a stone vault" },
+  { src: "/whatsapp/20261205_085538_1035550108937382.jpg", position: "center 55%", alt: "A bedroom with a white fireplace, a stone wall and a round window" },
+  { src: "/whatsapp/20261205_085543_1895506108114325.jpg", position: "center 50%", alt: "Guests having dinner on the veranda at sunset" },
+]
+
 const SITE_TEXT = [
   "The 1,400 sqm masseria is located within a fenced area of approximately 4.4 hectares, of which 3.4 hectares are available to the masseria and approximately 1 hectare is reserved for agricultural activity.",
   "The masseria is sustainable and powered by a 190 kW photovoltaic system. All of this is positioned at the center of a 200-hectare organic estate, of which 100 hectares are cultivated and 100 hectares are natural landscape, at 300 meters above sea level.",
@@ -129,7 +141,7 @@ export default async function WeddingGuidePage({
       <SiteNav locale={lang} variant="overlay" hideLanguages />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
-      <section className="hero hero--wedding wd-hero">
+      <section className="hero hero--wedding wd-hero wd-hero--guide">
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
@@ -188,6 +200,15 @@ export default async function WeddingGuidePage({
             </div>
           </div>
         </div>
+      </section>
+
+      <section>
+        <PhotoSlider
+          photos={MASSERIA_PHOTOS}
+          label="The masseria"
+          prevLabel={c.galleryPrev}
+          nextLabel={c.galleryNext}
+        />
       </section>
 
       <section className="wd-section">
