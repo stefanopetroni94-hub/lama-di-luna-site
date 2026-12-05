@@ -40,7 +40,7 @@ const MASSERIA_PHOTOS = [
 const GUIDE_FAQ = [
   {
     q: "Catering on the wedding day",
-    a: "For the food & beverage experience, we exclusively collaborate with Il Fagiano, a renowned Apulian catering company with over 60 years of experience. Their cuisine blends tradition and refinement, with dishes freshly prepared on-site.",
+    a: "Your wedding dinner is prepared on site by our own kitchen, in the restaurant that is yours alone for the whole stay. We cook with the olive oil and the vegetables of our estate and with seasonal ingredients from local Apulian producers. The menu, from the aperitif to the wedding cake, is built together with you and tasted beforehand; alternatives for intolerances and special diets are included.",
   },
   { q: "Pre and post event", a: "[ANSWER TO BE ADDED]" },
   { q: "Whatever the weather", a: "In case of wet weather, we can host up to 150 guests indoors, in two large indoor rooms." },
