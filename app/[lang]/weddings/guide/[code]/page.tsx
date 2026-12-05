@@ -38,7 +38,10 @@ const MASSERIA_PHOTOS = [
 
 // Questions of the guide. The answers in [square brackets] are still to be written: tell me the text and I put it in.
 const GUIDE_FAQ = [
-  { q: "Catering on the wedding day", a: "[ANSWER TO BE ADDED]" },
+  {
+    q: "Catering on the wedding day",
+    a: "For the food & beverage experience, we exclusively collaborate with Il Fagiano, a renowned Apulian catering company with over 60 years of experience. Their cuisine blends tradition and refinement, with dishes freshly prepared on-site.",
+  },
   { q: "Pre and post event", a: "[ANSWER TO BE ADDED]" },
   { q: "Whatever the weather", a: "In case of wet weather, we can host up to 150 guests indoors, in two large indoor rooms." },
   {
