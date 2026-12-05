@@ -3390,7 +3390,7 @@ footer {
   break-inside: avoid;
 }
 .wd-guide-sub {
-  margin-top: 3rem !important;
+  margin-top: 0 !important;
 }
 .wd-guide-notes {
   margin-top: 2.5rem;
