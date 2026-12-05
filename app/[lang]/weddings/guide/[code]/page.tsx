@@ -253,23 +253,6 @@ export default async function WeddingGuidePage({
 
       <section className="wd-section">
         <div className="wd-wrap">
-          <h3 className="wd-guide-sub">Close to</h3>
-          {SITE_TEXT.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <ul className="wd-prices">
-            {DISTANCES.map((d) => (
-              <li key={d.place}>
-                <span>{d.place}</span>
-                <span>{d.value}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="wd-section">
-        <div className="wd-wrap">
           <h2 className="wd-title-detail">Frequently Asked</h2>
           <div className="wd-faq">
             {GUIDE_FAQ.map((f) => (
@@ -285,6 +268,20 @@ export default async function WeddingGuidePage({
                 ) : null}
               </details>
             ))}
+            <details>
+              <summary>Close to</summary>
+              {SITE_TEXT.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+              <ul className="wd-prices">
+                {DISTANCES.map((d) => (
+                  <li key={d.place}>
+                    <span>{d.place}</span>
+                    <span>{d.value}</span>
+                  </li>
+                ))}
+              </ul>
+            </details>
           </div>
         </div>
       </section>
