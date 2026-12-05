@@ -25,6 +25,7 @@ const INTRO_TEXT =
 
 // the photos of the masseria, its rooms and its spaces (the filter of the site is applied by the gallery)
 const MASSERIA_PHOTOS = [
+  { src: "/whatsapp/20261205_085456_2042803523072495.jpg", position: "center 60%", alt: "The masseria from above at sunset, surrounded by the olive groves" },
   { src: "/whatsapp/20261205_085505_1511753067507650.jpg", position: "center 55%", alt: "A masseria room with a stone wall, an arch, a fireplace and a round tub" },
   { src: "/whatsapp/20261205_085511_2058109954891292.jpg", position: "center 50%", alt: "The living room with the lit fireplace and the bookshelves" },
   { src: "/whatsapp/20261205_085516_1679715370293282.jpg", position: "center 55%", alt: "A bright bedroom with white walls and a low bed" },
@@ -141,7 +142,7 @@ export default async function WeddingGuidePage({
       <SiteNav locale={lang} variant="overlay" hideLanguages />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
-      <section className="hero hero--wedding wd-hero wd-hero--guide">
+      <section className="hero hero--wedding wd-hero">
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
