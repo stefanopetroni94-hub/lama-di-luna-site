@@ -134,7 +134,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       link: "View the photo gallery",
     },
     faq: [
-      { q: "Do we have to book the whole masseria?", a: "Yes. Every wedding is exclusive, with a minimum stay of three nights." },
+      { q: "Do we have to book the whole masseria?", a: "Yes. Every wedding is exclusive, with a minimum stay of two nights." },
       { q: "Where do the other guests sleep?", a: "We host 27 guests on site and suggest partner hotels nearby, with shuttles on request." },
       { q: "Can we bring our own planner and suppliers?", a: "Yes, upon request." },
       { q: "Until what time can we dance?", a: "With no neighbours around, the party can run late." },
@@ -238,7 +238,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       link: "Guarda la galleria fotografica",
     },
     faq: [
-      { q: "Dobbiamo prenotare l'intera masseria?", a: "Sì. Ogni matrimonio è in esclusiva, con un soggiorno minimo di tre notti." },
+      { q: "Dobbiamo prenotare l'intera masseria?", a: "Sì. Ogni matrimonio è in esclusiva, con un soggiorno minimo di due notti." },
       { q: "Dove dormono gli altri ospiti?", a: "Ospitiamo 27 ospiti in tenuta e consigliamo hotel partner nelle vicinanze, con navette su richiesta." },
       { q: "Possiamo portare il nostro wedding planner e i nostri fornitori?", a: "Sì, su richiesta." },
       { q: "Fino a che ora si può ballare?", a: "Senza vicini intorno, la festa può andare avanti fino a tardi." },
@@ -342,7 +342,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       link: "Voir la galerie photo",
     },
     faq: [
-      { q: "Faut-il réserver toute la masseria ?", a: "Oui. Chaque mariage est en exclusivité, avec un séjour minimum de trois nuits." },
+      { q: "Faut-il réserver toute la masseria ?", a: "Oui. Chaque mariage est en exclusivité, avec un séjour minimum de deux nuits." },
       { q: "Où dorment les autres invités ?", a: "Nous accueillons 27 invités sur place et conseillons des hôtels partenaires à proximité, avec navettes sur demande." },
       { q: "Pouvons-nous faire appel à notre propre wedding planner et à nos prestataires ?", a: "Oui, sur demande." },
       { q: "Jusqu'à quelle heure peut-on danser ?", a: "Sans voisins alentour, la fête peut se prolonger tard." },
@@ -446,7 +446,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       link: "Fotogalerie ansehen",
     },
     faq: [
-      { q: "Müssen wir die ganze Masseria buchen?", a: "Ja. Jede Hochzeit ist exklusiv, mit einem Mindestaufenthalt von drei Nächten." },
+      { q: "Müssen wir die ganze Masseria buchen?", a: "Ja. Jede Hochzeit ist exklusiv, mit einem Mindestaufenthalt von zwei Nächten." },
       { q: "Wo schlafen die anderen Gäste?", a: "Wir beherbergen 27 Gäste auf dem Gut und empfehlen Partnerhotels in der Nähe, mit Shuttle auf Anfrage." },
       { q: "Können wir eine eigene Hochzeitsplanerin und eigene Dienstleister mitbringen?", a: "Ja, auf Anfrage." },
       { q: "Bis wann können wir tanzen?", a: "Ohne Nachbarn in der Nähe kann die Feier bis spät in die Nacht dauern." },
