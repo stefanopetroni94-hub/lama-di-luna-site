@@ -63,7 +63,7 @@ export const home: Record<Locale, HomeContent> = {
       {
         slug: "suite-deluxe-masseria",
         name: "Suite Deluxe",
-        desc: "An imperial bed, private sauna and a panoramic terrace over the olive groves — for those who arrive intending to forget the world for a while.",
+        desc: "An imperial bed, a mini pool in the room, a private hammam and a panoramic terrace over the olive groves — for those who arrive intending to forget the world for a while.",
         img: IMG.deluxe,
       },
     ],
@@ -119,7 +119,7 @@ export const home: Record<Locale, HomeContent> = {
       {
         slug: "suite-deluxe-masseria",
         name: "Suite Deluxe",
-        desc: "Un letto imperiale, sauna privata e una terrazza panoramica sugli uliveti — per chi arriva con l'intenzione di dimenticare il mondo per un po'.",
+        desc: "Un letto imperiale, una mini piscina in camera, un bagno turco privato e una terrazza panoramica sugli uliveti — per chi arriva con l'intenzione di dimenticare il mondo per un po'.",
         img: IMG.deluxe,
       },
     ],
@@ -176,7 +176,7 @@ export const home: Record<Locale, HomeContent> = {
       {
         slug: "suite-deluxe-masseria",
         name: "Suite Deluxe",
-        desc: "Un lit impérial, un sauna privé et une terrasse panoramique sur les oliveraies, pour ceux qui arrivent avec l'envie d'oublier le monde pour un temps.",
+        desc: "Un lit impérial, une mini piscine dans la chambre, un hammam privé et une terrasse panoramique sur les oliveraies, pour ceux qui arrivent avec l'envie d'oublier le monde pour un temps.",
         img: IMG.deluxe,
       },
     ],
@@ -232,7 +232,7 @@ export const home: Record<Locale, HomeContent> = {
       {
         slug: "suite-deluxe-masseria",
         name: "Suite Deluxe",
-        desc: "Ein Kaiserbett, eine private Sauna und eine Panoramaterrasse über den Olivenhainen, für alle, die hier ankommen, um die Welt eine Weile zu vergessen.",
+        desc: "Ein Kaiserbett, ein Minipool im Zimmer, ein privates Hammam und eine Panoramaterrasse über den Olivenhainen, für alle, die hier ankommen, um die Welt eine Weile zu vergessen.",
         img: IMG.deluxe,
       },
     ],
