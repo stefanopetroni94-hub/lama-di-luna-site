@@ -42,8 +42,7 @@ export const home: Record<Locale, HomeContent> = {
   en: {
     statementTitle: "An organic farmhouse stay in northern Puglia",
     statementBody: [
-      "Set within a 210-hectare certified organic estate on the edge of the Alta Murgia, Lama di Luna is an 18th-century masseria carefully restored using the principles of bio-architecture, with sustainability at its heart.",
-      "There are 11 guest rooms, surrounded by organic olive groves, almond orchards, vineyards and wild land. Discover the traditions of the estate through olive oil tastings and farm experiences, savour seasonal, estate-grown produce at The Veranda, our farm-to-table restaurant, or unwind by the panoramic pool overlooking the olive fields. Beyond the estate, explore the landscapes and heritage of the Alta Murgia, a lesser-known side of Puglia waiting to be discovered.",
+      "Set within a 210-hectare certified organic estate on the edge of the Alta Murgia, Lama di Luna is an 18th-century masseria carefully restored using the principles of bio-architecture, with sustainability at its heart. There are 11 guest rooms, surrounded by organic olive groves, almond orchards, vineyards and wild land. Discover the traditions of the estate through olive oil tastings and farm experiences, savour seasonal, estate-grown produce at The Veranda, our farm-to-table restaurant, or unwind by the panoramic pool overlooking the olive fields. Beyond the estate, explore the landscapes and heritage of the Alta Murgia, a lesser-known side of Puglia waiting to be discovered.",
       "Let time stand still at Lama di Luna, our Valley of the Moon.",
     ],
     discover: "Read our story",
@@ -97,9 +96,9 @@ export const home: Record<Locale, HomeContent> = {
     newsletterConsent: "I accept the terms & conditions and the privacy policy",
   },
   it: {
-    statementTitle: "Vivi la natura, l'agricoltura e la storia della Puglia nella loro forma più autentica",
+    statementTitle: "Un soggiorno in una masseria biologica nel nord della Puglia",
     statementBody: [
-      "La nostra masseria del XVIII secolo, riportata al suo antico splendore, è immersa in una tenuta di 210 ettari di uliveti, mandorleti, vigneti e terre selvagge, tutti biologici. Soggiorna nelle nostre camere rustiche, un tempo abitate da coloni e mezzadri, e ristrutturate con bioarchitettura e arredi artigianali. Immergiti nella tranquillità e nella bellezza naturale dell'immenso Parco Nazionale dell'Alta Murgia. Rilassati nella nostra piscina panoramica affacciata su vasti campi di ulivi. Assapora il nostro olio extravergine d'oliva di alta qualità, le mandorle e i prodotti locali al ristorante La Veranda.",
+      "Immersa in una tenuta biologica certificata di 210 ettari ai margini dell'Alta Murgia, Lama di Luna è una masseria del XVIII secolo, restaurata con cura secondo i principi della bioarchitettura, con la sostenibilità al centro. Le 11 camere sono circondate da uliveti biologici, mandorleti, vigneti e terre selvagge. Scopri le tradizioni della tenuta con le degustazioni di olio e le esperienze in fattoria, assapora prodotti di stagione coltivati in tenuta alla Veranda, il nostro ristorante dal campo alla tavola, oppure rilassati nella piscina panoramica affacciata sugli uliveti. Oltre la tenuta, esplora i paesaggi e il patrimonio dell'Alta Murgia, un volto meno conosciuto della Puglia che aspetta di essere scoperto.",
       "Lascia che il tempo si fermi a Lama di Luna, la nostra Valle della Luna.",
     ],
     discover: "Leggi la nostra storia",
@@ -154,9 +153,9 @@ export const home: Record<Locale, HomeContent> = {
     newsletterConsent: "Accetto i termini e le condizioni e la privacy policy",
   },
   fr: {
-    statementTitle: "Vivez la nature, l'agriculture et l'histoire des Pouilles sous leur forme la plus authentique",
+    statementTitle: "Un séjour dans une ferme biologique du nord des Pouilles",
     statementBody: [
-      "Notre ferme du XVIIIe siècle, ou masseria, rendue à sa splendeur d'origine, est nichée dans un domaine de 210 hectares d'oliveraies, d'amanderaies, de vignes et de terres sauvages, entièrement biologiques. Séjournez dans nos chambres rustiques, autrefois habitées par les métayers, et rénovées selon les principes de la bioarchitecture avec du mobilier artisanal. Plongez dans la tranquillité et la beauté naturelle du vaste Parc national de l'Alta Murgia. Prélassez-vous dans notre piscine panoramique qui domine les champs d'oliviers. Goûtez notre huile d'olive extra vierge de grande qualité, nos amandes et les produits locaux au restaurant La Véranda.",
+      "Au cœur d'un domaine biologique certifié de 210 hectares, aux portes de l'Alta Murgia, Lama di Luna est une masseria du XVIIIe siècle soigneusement restaurée selon les principes de la bioarchitecture, avec la durabilité au cœur de sa démarche. Les 11 chambres sont entourées d'oliveraies biologiques, d'amanderaies, de vignes et de terres sauvages. Découvrez les traditions du domaine avec les dégustations d'huile d'olive et les expériences à la ferme, savourez des produits de saison cultivés sur place à La Véranda, notre restaurant de la ferme à la table, ou détendez-vous au bord de la piscine panoramique qui domine les champs d'oliviers. Au-delà du domaine, explorez les paysages et le patrimoine de l'Alta Murgia, une facette méconnue des Pouilles qui attend d'être découverte.",
       "Laissez le temps s'arrêter à Lama di Luna, notre Vallée de la Lune.",
     ],
     discover: "Découvrez notre histoire",
@@ -210,9 +209,9 @@ export const home: Record<Locale, HomeContent> = {
     newsletterConsent: "J'accepte les conditions générales et la politique de confidentialité",
   },
   de: {
-    statementTitle: "Erleben Sie Natur, Landwirtschaft und Geschichte Apuliens in ihrer ursprünglichsten Form",
+    statementTitle: "Ein Aufenthalt auf einem Biobauernhof im Norden Apuliens",
     statementBody: [
-      "Unser Gutshof aus dem 18. Jahrhundert, eine Masseria, wurde in seinem ursprünglichen Glanz restauriert und liegt inmitten eines 210 Hektar großen Anwesens mit biologischen Olivenhainen, Mandelhainen, Weinbergen und wilder Natur. Wohnen Sie in unseren rustikalen Zimmern, in denen einst die Halbpächter, die Mezzadri, lebten, renoviert nach den Prinzipien der Baubiologie und mit handwerklich gefertigten Möbeln. Tauchen Sie ein in die Ruhe und die natürliche Schönheit des weiten Nationalparks Alta Murgia. Entspannen Sie in unserem Panoramapool mit Blick auf weite Olivenfelder. Kosten Sie unser hochwertiges natives Olivenöl extra, unsere Mandeln und die Erzeugnisse der Region im Restaurant Die Veranda.",
+      "Inmitten eines 210 Hektar großen, zertifizierten Biogutes am Rand der Alta Murgia ist Lama di Luna eine Masseria aus dem 18. Jahrhundert, sorgfältig nach den Prinzipien der Baubiologie restauriert, mit Nachhaltigkeit im Mittelpunkt. Die 11 Gästezimmer sind umgeben von biologischen Olivenhainen, Mandelhainen, Weinbergen und wilder Natur. Entdecken Sie die Traditionen des Gutes bei Olivenölverkostungen und Hoferlebnissen, genießen Sie saisonale Erzeugnisse vom eigenen Gut in Die Veranda, unserem Farm to Table Restaurant, oder entspannen Sie am Panoramapool mit Blick auf die Olivenfelder. Jenseits des Gutes erkunden Sie die Landschaften und das Erbe der Alta Murgia, eine weniger bekannte Seite Apuliens, die darauf wartet, entdeckt zu werden.",
       "Lassen Sie die Zeit stillstehen in Lama di Luna, unserem Tal des Mondes.",
     ],
     discover: "Unsere Geschichte",
