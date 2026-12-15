@@ -89,7 +89,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         gallery: [
           "/rooms/murgia-1.jpg",
           "/rooms/murgia-2.jpg",
-          "/whatsapp/20261215_072736_1166316999517078.jpg",
+          "/whatsapp/20261215_075024_1872173893942818.jpg",
           "/rooms/murgia-5.jpg",
           "/whatsapp/20261015_114958_2720010661751021.jpg",
           "/rooms/murgia-4.jpg",
@@ -213,7 +213,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         gallery: [
           "/rooms/murgia-1.jpg",
           "/rooms/murgia-2.jpg",
-          "/whatsapp/20261215_072736_1166316999517078.jpg",
+          "/whatsapp/20261215_075024_1872173893942818.jpg",
           "/rooms/murgia-5.jpg",
           "/whatsapp/20261015_114958_2720010661751021.jpg",
           "/rooms/murgia-4.jpg",
@@ -337,7 +337,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         gallery: [
           "/rooms/murgia-1.jpg",
           "/rooms/murgia-2.jpg",
-          "/whatsapp/20261215_072736_1166316999517078.jpg",
+          "/whatsapp/20261215_075024_1872173893942818.jpg",
           "/rooms/murgia-5.jpg",
           "/whatsapp/20261015_114958_2720010661751021.jpg",
           "/rooms/murgia-4.jpg",
@@ -461,7 +461,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         gallery: [
           "/rooms/murgia-1.jpg",
           "/rooms/murgia-2.jpg",
-          "/whatsapp/20261215_072736_1166316999517078.jpg",
+          "/whatsapp/20261215_075024_1872173893942818.jpg",
           "/rooms/murgia-5.jpg",
           "/whatsapp/20261015_114958_2720010661751021.jpg",
           "/rooms/murgia-4.jpg",
