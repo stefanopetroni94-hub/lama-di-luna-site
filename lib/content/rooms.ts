@@ -103,10 +103,10 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Sleeps 4",
         description: [
-          "Two large connecting rooms with a shared bathroom, a walk-in shower and a jacuzzi bathtub. Solid pine beds, space to spread out, and a doorway straight into the courtyard for the children to roam.",
+          "Two large connecting rooms with a shared bathroom that has both a walk-in shower and a jacuzzi bathtub. Solid pine beds, space to spread out, and a doorway straight into the courtyard for the children to roam.",
           "A suite built for longer stays — the kind of place a family arrives, settles in, and forgets the calendar.",
         ],
-        details: ["Sleeps 4, 54 m²", "Two connecting rooms", "Imperial beds, 2 x 2 meters", "Jacuzzi bathtub, AC, TV, minibar, wifi"],
+        details: ["Sleeps 4, 54 m²", "Two connecting rooms", "Direct access to the inner courtyard", "Imperial beds, 2 x 2 meters", "Jacuzzi bathtub, AC, TV, minibar, wifi"],
         img: "/rooms/family-suite-4.jpg",
         gallery: [
           "/rooms/family-suite-4.jpg",
@@ -125,7 +125,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€390",
         sleeps: "Sleeps 4",
         description: [
-          "Large rooms set into the oldest part of the masseria, ideal for a group or a family. Two separate bedrooms with a shared bathroom and a jacuzzi bathtub. A private sauna to enjoy spring colder days.",
+          "Large rooms set into the oldest part of the masseria, ideal for a group or a family. Two separate bedrooms with a shared bathroom and a jacuzzi bathtub. A private sauna to enjoy in every season.",
           "Stone underfoot and overhead, pine and olive wood within, and the whole estate a step beyond the door.",
         ],
         details: ["Sleeps 4, 50 m²", "Open fireplace", "Two bedrooms", "Imperial beds, 2 x 2 meters", "Private sauna", "Jacuzzi bathtub, AC, TV, minibar, wifi"],
@@ -227,10 +227,10 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Per 4",
         description: [
-          "Due ampie camere comunicanti con bagno condiviso, doccia walk-in e vasca idromassaggio jacuzzi. Letti in pino massello, spazio per allargarsi e una porta che dà direttamente sul cortile perché i bambini possano correre.",
+          "Due ampie camere comunicanti con un unico bagno in comune, dotato di doccia walk-in e vasca idromassaggio jacuzzi. Letti in pino massello, spazio per allargarsi e una porta che dà direttamente sul cortile perché i bambini possano correre.",
           "Una suite pensata per soggiorni lunghi — il luogo in cui una famiglia arriva, si sistema e dimentica il calendario.",
         ],
-        details: ["Per 4, 54 m²", "Due camere comunicanti", "Letti imperiali, 2 x 2 metri", "Vasca jacuzzi, aria condizionata, TV, minibar, wifi"],
+        details: ["Per 4, 54 m²", "Due camere comunicanti", "Accesso diretto alla corte interna", "Letti imperiali, 2 x 2 metri", "Vasca jacuzzi, aria condizionata, TV, minibar, wifi"],
         img: "/rooms/family-suite-4.jpg",
         gallery: [
           "/rooms/family-suite-4.jpg",
@@ -249,7 +249,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€390",
         sleeps: "Per 4",
         description: [
-          "Ampie camere ricavate nella parte più antica della masseria, ideali per un gruppo o una famiglia. Due camere da letto separate con bagno condiviso e vasca idromassaggio jacuzzi. Una sauna privata per godersi le giornate più fredde di primavera.",
+          "Ampie camere ricavate nella parte più antica della masseria, ideali per un gruppo o una famiglia. Due camere da letto separate con bagno condiviso e vasca idromassaggio jacuzzi. Una sauna privata da vivere in ogni stagione.",
           "Pietra sotto i piedi e sopra la testa, pino e legno d'ulivo all'interno, e l'intera tenuta a un passo dalla porta.",
         ],
         details: ["Per 4, 50 m²", "Camino aperto", "Due camere da letto", "Letti imperiali, 2 x 2 metri", "Sauna privata", "Vasca jacuzzi, aria condizionata, TV, minibar, wifi"],
@@ -351,10 +351,10 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Pour 4",
         description: [
-          "Deux grandes chambres communicantes avec une salle de bain commune, une douche à l'italienne et une baignoire jacuzzi. Lits en pin massif, de l'espace pour s'installer et une porte qui donne directement sur la cour pour que les enfants puissent courir.",
+          "Deux grandes chambres communicantes avec une salle de bain commune équipée d'une douche à l'italienne et d'une baignoire jacuzzi. Lits en pin massif, de l'espace pour s'installer et une porte qui donne directement sur la cour pour que les enfants puissent courir.",
           "Une suite pensée pour les longs séjours : le genre d'endroit où une famille arrive, s'installe et oublie le calendrier.",
         ],
-        details: ["Pour 4, 54 m²", "Deux chambres communicantes", "Lits impériaux, 2 x 2 mètres", "Baignoire jacuzzi, climatisation, TV, minibar, wifi"],
+        details: ["Pour 4, 54 m²", "Deux chambres communicantes", "Accès direct à la cour intérieure", "Lits impériaux, 2 x 2 mètres", "Baignoire jacuzzi, climatisation, TV, minibar, wifi"],
         img: "/rooms/family-suite-4.jpg",
         gallery: [
           "/rooms/family-suite-4.jpg",
@@ -373,7 +373,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€390",
         sleeps: "Pour 4",
         description: [
-          "De grandes pièces aménagées dans la partie la plus ancienne de la masseria, idéales pour un groupe ou une famille. Deux chambres séparées avec une salle de bain commune et une baignoire jacuzzi. Un sauna privé pour profiter des journées plus fraîches du printemps.",
+          "De grandes pièces aménagées dans la partie la plus ancienne de la masseria, idéales pour un groupe ou une famille. Deux chambres séparées avec une salle de bain commune et une baignoire jacuzzi. Un sauna privé à savourer en toute saison.",
           "De la pierre sous les pieds et au dessus de la tête, du pin et du bois d'olivier à l'intérieur, et tout le domaine à un pas de la porte.",
         ],
         details: ["Pour 4, 50 m²", "Cheminée ouverte", "Deux chambres", "Lits impériaux, 2 x 2 mètres", "Sauna privé", "Baignoire jacuzzi, climatisation, TV, minibar, wifi"],
@@ -475,10 +475,10 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Für 4 Personen",
         description: [
-          "Zwei große, miteinander verbundene Zimmer mit gemeinsamem Bad, ebenerdiger Dusche und Whirlpoolbadewanne. Betten aus massiver Pinie, viel Platz und eine Tür direkt in den Innenhof, wo die Kinder herumlaufen können.",
+          "Zwei große, miteinander verbundene Zimmer mit einem gemeinsamen Bad, das eine ebenerdige Dusche und eine Whirlpoolbadewanne bietet. Betten aus massiver Pinie, viel Platz und eine Tür direkt in den Innenhof, wo die Kinder herumlaufen können.",
           "Eine Suite für längere Aufenthalte: ein Ort, an dem eine Familie ankommt, sich einrichtet und den Kalender vergisst.",
         ],
-        details: ["Für 4 Personen, 54 m²", "Zwei verbundene Zimmer", "Kaiserbetten, 2 x 2 Meter", "Whirlpoolbadewanne, Klimaanlage, TV, Minibar, WLAN"],
+        details: ["Für 4 Personen, 54 m²", "Zwei verbundene Zimmer", "Direkter Zugang zum Innenhof", "Kaiserbetten, 2 x 2 Meter", "Whirlpoolbadewanne, Klimaanlage, TV, Minibar, WLAN"],
         img: "/rooms/family-suite-4.jpg",
         gallery: [
           "/rooms/family-suite-4.jpg",
@@ -497,7 +497,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€390",
         sleeps: "Für 4 Personen",
         description: [
-          "Große Räume im ältesten Teil der Masseria, ideal für eine Gruppe oder eine Familie. Zwei getrennte Schlafzimmer mit gemeinsamem Bad und Whirlpoolbadewanne. Eine private Sauna für die kühleren Frühlingstage.",
+          "Große Räume im ältesten Teil der Masseria, ideal für eine Gruppe oder eine Familie. Zwei getrennte Schlafzimmer mit gemeinsamem Bad und Whirlpoolbadewanne. Eine private Sauna für jede Jahreszeit.",
           "Stein unter den Füßen und über dem Kopf, Pinie und Olivenholz im Inneren, und das ganze Gut nur einen Schritt vor der Tür.",
         ],
         details: ["Für 4 Personen, 50 m²", "Offener Kamin", "Zwei Schlafzimmer", "Kaiserbetten, 2 x 2 Meter", "Private Sauna", "Whirlpoolbadewanne, Klimaanlage, TV, Minibar, WLAN"],
