@@ -43,7 +43,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Eleven rooms, restored",
     title: "Our Rooms",
     intro:
-      "Our guest rooms were once settlers' dwellings, with thick stone walls. Many have a fireplace and several open onto the inner courtyard. Beds in solid pine, olive wood or 1800s brass; natural linen and raw cotton sheets; soaps made with extra virgin olive oil, aloe and the wild herbs of Puglia; and powered by the sun.",
+      "Our guest rooms were once settlers' dwellings, with thick stone walls. All have a fireplace and open onto the inner courtyard. Beds in solid pine, olive wood or 1800s brass; natural linen and raw cotton sheets; soaps made with extra virgin olive oil, aloe and the wild herbs of Puglia; and powered by the sun.",
     from: "From",
     perNight: "/ night",
     viewRoom: "View room →",
@@ -167,7 +167,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Undici camere, restaurate",
     title: "Le Camere",
     intro:
-      "Le nostre camere erano un tempo dimore dei coloni, con spessi muri di pietra. Molte hanno il camino e diverse si affacciano sulla corte interna. Letti in pino massello, legno d'ulivo o ottone dell'Ottocento; lino naturale e lenzuola di cotone grezzo; saponi all'olio extravergine d'oliva, aloe ed erbe selvatiche di Puglia; e alimentate dal sole.",
+      "Le nostre camere erano un tempo dimore dei coloni, con spessi muri di pietra. Tutte hanno il camino e si affacciano sulla corte interna. Letti in pino massello, legno d'ulivo o ottone dell'Ottocento; lino naturale e lenzuola di cotone grezzo; saponi all'olio extravergine d'oliva, aloe ed erbe selvatiche di Puglia; e alimentate dal sole.",
     from: "Da",
     perNight: "/ notte",
     viewRoom: "Vedi camera →",
@@ -291,7 +291,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Onze chambres restaurées",
     title: "Nos Chambres",
     intro:
-      "Nos chambres étaient autrefois les logis des colons, avec d'épais murs de pierre. Beaucoup ont une cheminée et plusieurs donnent sur la cour intérieure. Lits en pin massif, en bois d'olivier ou en laiton du XIXe siècle ; lin naturel et draps en coton brut ; savons à l'huile d'olive extra vierge, à l'aloe et aux herbes sauvages des Pouilles ; et alimentées par le soleil.",
+      "Nos chambres étaient autrefois les logis des colons, avec d'épais murs de pierre. Toutes ont une cheminée et donnent sur la cour intérieure. Lits en pin massif, en bois d'olivier ou en laiton du XIXe siècle ; lin naturel et draps en coton brut ; savons à l'huile d'olive extra vierge, à l'aloe et aux herbes sauvages des Pouilles ; et alimentées par le soleil.",
     from: "À partir de",
     perNight: "/ nuit",
     viewRoom: "Voir la chambre →",
@@ -415,7 +415,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Elf restaurierte Zimmer",
     title: "Unsere Zimmer",
     intro:
-      "Unsere Gästezimmer waren einst die Wohnungen der Siedler, mit dicken Steinmauern. Viele haben einen Kamin, mehrere öffnen sich zum Innenhof. Betten aus massiver Pinie, Olivenholz oder Messing aus dem 19. Jahrhundert; Naturleinen und Bettwäsche aus Rohbaumwolle; Seifen aus nativem Olivenöl extra, Aloe und den wilden Kräutern Apuliens; und alles mit Sonnenenergie betrieben.",
+      "Unsere Gästezimmer waren einst die Wohnungen der Siedler, mit dicken Steinmauern. Alle haben einen Kamin und öffnen sich zum Innenhof. Betten aus massiver Pinie, Olivenholz oder Messing aus dem 19. Jahrhundert; Naturleinen und Bettwäsche aus Rohbaumwolle; Seifen aus nativem Olivenöl extra, Aloe und den wilden Kräutern Apuliens; und alles mit Sonnenenergie betrieben.",
     from: "Ab",
     perNight: "/ Nacht",
     viewRoom: "Zimmer ansehen →",

@@ -16,6 +16,23 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata(lang, `rooms/${slug}`, room?.name)
 }
 
+// Every room has a fireplace and opens onto the inner courtyard. The two lines are added to the facts of a room
+// when its own list does not already say it, so all the rooms say the same things.
+const COMMON = {
+  en: ["Open fireplace", "Opens onto the inner courtyard"],
+  it: ["Camino aperto", "Si affaccia sulla corte interna"],
+  fr: ["Cheminée ouverte", "Donne sur la cour intérieure"],
+  de: ["Offener Kamin", "Zum Innenhof gelegen"],
+}
+
+function commonDetails(details: string[], lang: "en" | "it" | "fr" | "de") {
+  const has = (re: RegExp) => details.some((d) => re.test(d))
+  return [
+    has(/fireplace|camino|cheminée|kamin/i) ? null : COMMON[lang][0],
+    has(/courtyard|corte|\bcour\b|innenhof/i) ? null : COMMON[lang][1],
+  ].filter((x): x is string => x !== null)
+}
+
 export default async function RoomDetailPage({
   params,
 }: {
@@ -60,7 +77,7 @@ export default async function RoomDetailPage({
             <aside className="room-detail-aside">
               <div className="room-detail-facts">
                 <ul>
-                  {room.details.map((d) => (
+                  {[...room.details, ...commonDetails(room.details, lang)].map((d) => (
                     <li key={d}>{d}</li>
                   ))}
                 </ul>
