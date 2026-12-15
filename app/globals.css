@@ -245,6 +245,11 @@ a {
 .founder-video {
   filter: sepia(0.28) contrast(1.18) saturate(0.82) brightness(0.96);
 }
+/* brighter, cleaner version of the photo look (room photos test) */
+.room-hero.room-bright,
+.room-rows-img.room-bright {
+  filter: sepia(0.1) contrast(1.1) saturate(0.95) brightness(1.15);
+}
 .hero--farm::after {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.32) 100%);
 }
