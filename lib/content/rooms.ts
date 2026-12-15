@@ -27,7 +27,7 @@ export type RoomsContent = {
 // Local photography. Gallery images are placeholders drawn from the available
 // estate photos — replace per room as dedicated photos come in.
 const IMG = {
-  coloni: "/room-coloni.jpg",
+  coloni: "/whatsapp/20261215_072953_3117796348566427.jpg",
   murgia: "/room-murgia-real.jpg",
   familySuite: "/room-suite-deluxe-entrance.jpg",
   masseria: "/room-suite-deluxe.jpg",
