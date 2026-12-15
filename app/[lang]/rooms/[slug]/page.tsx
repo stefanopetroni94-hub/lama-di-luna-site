@@ -44,9 +44,6 @@ export default async function RoomDetailPage({
   const room = c.list.find((r) => r.slug === slug)
   if (!room) notFound()
 
-  // Brighter photos: a test, started with the Suite Deluxe Masseria only.
-  const bright = slug === "suite-deluxe-masseria"
-
   // First photo is the big hero, the next five go below as 2 + 1 + 2.
   const [hero, ...rest] = room.gallery
   const rows: string[][] = []
@@ -63,7 +60,7 @@ export default async function RoomDetailPage({
       <BackLink href={`/${lang}/rooms`} label={menu[lang].find((m) => m.slug === "rooms")?.label ?? menu[lang][1].label} tone="light" />
 
       <section
-        className={`room-hero${bright ? " room-bright" : ""}`}
+        className="room-hero"
         role="img"
         aria-label={room.name}
         style={{ backgroundImage: `url('${hero ?? room.img}')` }}
@@ -97,7 +94,7 @@ export default async function RoomDetailPage({
           {rows.flatMap((row, r) =>
             row.map((src, i) => {
               const tilted = src.includes("124829_2560467817806327")
-              const cls = `room-rows-img${row.length === 1 ? " room-rows-img--wide" : ""}${tilted ? " room-rows-img--tilt" : ""}${bright ? " room-bright" : ""}`
+              const cls = `room-rows-img${row.length === 1 ? " room-rows-img--wide" : ""}${tilted ? " room-rows-img--tilt" : ""}`
               return (
                 <div
                   key={`${r}-${i}`}
