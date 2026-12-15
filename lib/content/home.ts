@@ -98,7 +98,7 @@ export const home: Record<Locale, HomeContent> = {
   it: {
     statementTitle: "Un soggiorno in una masseria biologica nel nord della Puglia",
     statementBody: [
-      "Immersa in una tenuta biologica certificata di 210 ettari ai margini dell'Alta Murgia, Lama di Luna è una masseria del XVIII secolo, restaurata con cura secondo i principi della bioarchitettura, con la sostenibilità al centro. Le 11 camere sono circondate da uliveti biologici, mandorleti, vigneti e terre selvagge. Scopri le tradizioni della tenuta con le degustazioni di olio e le esperienze in fattoria, assapora prodotti di stagione coltivati in tenuta alla Veranda, il nostro ristorante dal campo alla tavola, oppure rilassati nella piscina panoramica affacciata sugli uliveti. Oltre la tenuta, esplora i paesaggi e il patrimonio dell'Alta Murgia, un volto meno conosciuto della Puglia che aspetta di essere scoperto.",
+      "Immersa in una tenuta biologica certificata di 210 ettari ai margini dell'Alta Murgia, Lama di Luna è una masseria del XVIII secolo, restaurata con cura secondo i principi della bioarchitettura, con la sostenibilità al centro. Le 11 camere sono circondate da uliveti biologici, mandorleti, vigneti e terre selvagge. Scopri le tradizioni della tenuta con le degustazioni di olio e le esperienze in masseria, assapora prodotti di stagione coltivati in tenuta alla Veranda, il nostro ristorante dal campo alla tavola, oppure rilassati nella piscina panoramica affacciata sugli uliveti. Oltre la tenuta, esplora i paesaggi e il patrimonio dell'Alta Murgia, un volto meno conosciuto della Puglia che aspetta di essere scoperto.",
       "Lascia che il tempo si fermi a Lama di Luna, la nostra Valle della Luna.",
     ],
     discover: "Leggi la nostra storia",
