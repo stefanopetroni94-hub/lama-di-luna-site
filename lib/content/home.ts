@@ -30,7 +30,7 @@ export type HomeContent = {
 }
 
 const IMG = {
-  coloni: "/whatsapp/20261215_073103_1675932687241235.jpg",
+  coloni: "/room-coloni.jpg",
   murgia: "/room-suite-deluxe.jpg",
   deluxe: "/room-suite-deluxe-entrance.jpg",
   land: "/experiences-hikers.jpg",
