@@ -40,9 +40,10 @@ const IMG = {
 
 export const home: Record<Locale, HomeContent> = {
   en: {
-    statementTitle: "Experience Puglia's nature, agriculture and history at its most authentic",
+    statementTitle: "An organic farmhouse stay in northern Puglia",
     statementBody: [
-      "Our 18th century farmhouse or masseria, restored to its original glory, is nestled in a 518-acre estate of all organic olive groves, almond groves, vineyards and wildlands. Stay in our rustic rooms, formerly inhabited by settler Mezzadri farmers, and refurbished using bioarchitecture and artisanal furniture. Immerse yourself in the tranquility and natural beauty of the sprawling Alta Murgia National Park. Languish in our panoramic pool overlooking vast olive fields. Taste our high quality extra virgin olive oil, almonds and local produce at The Veranda restaurant.",
+      "Set within a 210-hectare certified organic estate on the edge of the Alta Murgia, Lama di Luna is an 18th-century masseria carefully restored using the principles of bio-architecture, with sustainability at its heart.",
+      "There are 11 guest rooms, surrounded by organic olive groves, almond orchards, vineyards and wild land. Discover the traditions of the estate through olive oil tastings and farm experiences, savour seasonal, estate-grown produce at The Veranda, our farm-to-table restaurant, or unwind by the panoramic pool overlooking the olive fields. Beyond the estate, explore the landscapes and heritage of the Alta Murgia, a lesser-known side of Puglia waiting to be discovered.",
       "Let time stand still at Lama di Luna, our Valley of the Moon.",
     ],
     discover: "Read our story",
