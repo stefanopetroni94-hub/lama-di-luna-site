@@ -103,7 +103,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Sleeps 4",
         description: [
-          "Two large connecting rooms with a shared bathroom that has both a walk-in shower and a jacuzzi bathtub. Solid pine beds, space to spread out, and a doorway straight into the courtyard for the children to roam.",
+          "Two large connecting rooms with a shared bathroom that has both a walk-in shower and a jacuzzi bathtub. Solid pine beds, a space to relax, and a door opening straight onto the courtyard so the children can enjoy it.",
           "A suite built for longer stays — the kind of place a family arrives, settles in, and forgets the calendar.",
         ],
         details: ["Sleeps 4, 54 m²", "Two connecting rooms", "Direct access to the inner courtyard", "Imperial beds, 2 x 2 meters", "Jacuzzi bathtub, AC, TV, minibar, wifi"],
@@ -227,7 +227,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Per 4",
         description: [
-          "Due ampie camere comunicanti con un unico bagno in comune, dotato di doccia walk-in e vasca idromassaggio jacuzzi. Letti in pino massello, spazio per allargarsi e una porta che dà direttamente sul cortile perché i bambini possano correre.",
+          "Due ampie camere comunicanti con un unico bagno in comune, dotato di doccia walk-in e vasca idromassaggio jacuzzi. Letti in pino massello, uno spazio per rilassarsi e una porta che dà direttamente sulla corte affinché i bambini possano godersela.",
           "Una suite pensata per soggiorni lunghi — il luogo in cui una famiglia arriva, si sistema e dimentica il calendario.",
         ],
         details: ["Per 4, 54 m²", "Due camere comunicanti", "Accesso diretto alla corte interna", "Letti imperiali, 2 x 2 metri", "Vasca jacuzzi, aria condizionata, TV, minibar, wifi"],
@@ -351,7 +351,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Pour 4",
         description: [
-          "Deux grandes chambres communicantes avec une salle de bain commune équipée d'une douche à l'italienne et d'une baignoire jacuzzi. Lits en pin massif, de l'espace pour s'installer et une porte qui donne directement sur la cour pour que les enfants puissent courir.",
+          "Deux grandes chambres communicantes avec une salle de bain commune équipée d'une douche à l'italienne et d'une baignoire jacuzzi. Lits en pin massif, un espace pour se détendre et une porte qui donne directement sur la cour afin que les enfants puissent en profiter.",
           "Une suite pensée pour les longs séjours : le genre d'endroit où une famille arrive, s'installe et oublie le calendrier.",
         ],
         details: ["Pour 4, 54 m²", "Deux chambres communicantes", "Accès direct à la cour intérieure", "Lits impériaux, 2 x 2 mètres", "Baignoire jacuzzi, climatisation, TV, minibar, wifi"],
@@ -475,7 +475,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
         price: "€350",
         sleeps: "Für 4 Personen",
         description: [
-          "Zwei große, miteinander verbundene Zimmer mit einem gemeinsamen Bad, das eine ebenerdige Dusche und eine Whirlpoolbadewanne bietet. Betten aus massiver Pinie, viel Platz und eine Tür direkt in den Innenhof, wo die Kinder herumlaufen können.",
+          "Zwei große, miteinander verbundene Zimmer mit einem gemeinsamen Bad, das eine ebenerdige Dusche und eine Whirlpoolbadewanne bietet. Betten aus massiver Pinie, ein Bereich zum Entspannen und eine Tür direkt zum Innenhof, damit die Kinder ihn genießen können.",
           "Eine Suite für längere Aufenthalte: ein Ort, an dem eine Familie ankommt, sich einrichtet und den Kalender vergisst.",
         ],
         details: ["Für 4 Personen, 54 m²", "Zwei verbundene Zimmer", "Direkter Zugang zum Innenhof", "Kaiserbetten, 2 x 2 Meter", "Whirlpoolbadewanne, Klimaanlage, TV, Minibar, WLAN"],
