@@ -43,7 +43,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Eleven rooms, restored",
     title: "Our Rooms",
     intro:
-      "Our guest rooms were once settlers' dwellings — spacious and bright, all with fireplaces, opening onto the inner courtyard. Beds in solid pine, olive wood or 1800s brass; raw cotton sheets; soaps made with extra virgin olive oil, aloe and the wild herbs of Puglia; and powered by the sun.",
+      "Our guest rooms were once settlers' dwellings, with thick stone walls. Many have a fireplace and several open onto the inner courtyard. Beds in solid pine, olive wood or 1800s brass; natural linen and raw cotton sheets; soaps made with extra virgin olive oil, aloe and the wild herbs of Puglia; and powered by the sun.",
     from: "From",
     perNight: "/ night",
     viewRoom: "View room →",
@@ -128,7 +128,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Large rooms set into the oldest part of the masseria, ideal for a group or a family. Two separate bedrooms with a shared bathroom and a jacuzzi bathtub. A private sauna to enjoy spring colder days.",
           "Stone underfoot and overhead, pine and olive wood within, and the whole estate a step beyond the door.",
         ],
-        details: ["Sleeps 4, 50 m²", "Open fireplace", "Two bedrooms", "Imperial beds, 2 x 2 meters", "Private sauna"],
+        details: ["Sleeps 4, 50 m²", "Open fireplace", "Two bedrooms", "Imperial beds, 2 x 2 meters", "Private sauna", "Jacuzzi bathtub, AC, TV, minibar, wifi"],
         img: "/whatsapp/20261015_121950_1101245532801910.jpg",
         gallery: [
           "/whatsapp/20261015_121836_1104061892546583.jpg",
@@ -150,7 +150,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "An imperial bed beneath a vaulted stone ceiling, a private sauna carved into the masseria stone, a 2 by 2 metre mini pool, and a panoramic terrace looking out over the olive groves to the horizon.",
           "The largest, the most private and the most complete of the suites — made for the guests who mean to stay a while.",
         ],
-        details: ["Sleeps 3, 60 m²", "Imperial bed, 2 x 2 meters", "Vaulted ceiling", "Private mini pool and cave with sauna", "Panoramic terrace"],
+        details: ["Sleeps 3, 60 m²", "Imperial bed, 2 x 2 meters", "Vaulted ceiling", "Private mini pool and cave with sauna", "Panoramic terrace", "AC, TV, minibar, wifi"],
         img: IMG.entrance,
         gallery: [
           "/whatsapp/20261015_124756_1833059958451387.jpg",
@@ -167,7 +167,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Undici camere, restaurate",
     title: "Le Camere",
     intro:
-      "Le nostre camere erano un tempo dimore dei coloni — spaziose e luminose, tutte con camino, affacciate sulla corte interna. Letti in pino massello, legno d'ulivo o ottone dell'Ottocento; lenzuola di cotone grezzo; saponi all'olio extravergine d'oliva, aloe ed erbe selvatiche di Puglia; e alimentate dal sole.",
+      "Le nostre camere erano un tempo dimore dei coloni, con spessi muri di pietra. Molte hanno il camino e diverse si affacciano sulla corte interna. Letti in pino massello, legno d'ulivo o ottone dell'Ottocento; lino naturale e lenzuola di cotone grezzo; saponi all'olio extravergine d'oliva, aloe ed erbe selvatiche di Puglia; e alimentate dal sole.",
     from: "Da",
     perNight: "/ notte",
     viewRoom: "Vedi camera →",
@@ -252,7 +252,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Ampie camere ricavate nella parte più antica della masseria, ideali per un gruppo o una famiglia. Due camere da letto separate con bagno condiviso e vasca idromassaggio jacuzzi. Una sauna privata per godersi le giornate più fredde di primavera.",
           "Pietra sotto i piedi e sopra la testa, pino e legno d'ulivo all'interno, e l'intera tenuta a un passo dalla porta.",
         ],
-        details: ["Per 4, 50 m²", "Camino aperto", "Due camere da letto", "Letti imperiali, 2 x 2 metri", "Sauna privata"],
+        details: ["Per 4, 50 m²", "Camino aperto", "Due camere da letto", "Letti imperiali, 2 x 2 metri", "Sauna privata", "Vasca jacuzzi, aria condizionata, TV, minibar, wifi"],
         img: "/whatsapp/20261015_121950_1101245532801910.jpg",
         gallery: [
           "/whatsapp/20261015_121836_1104061892546583.jpg",
@@ -274,7 +274,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Un letto imperiale sotto una volta in pietra, una sauna privata scavata nella pietra della masseria, una mini piscina di 2 metri per 2 e una terrazza panoramica affacciata sugli uliveti fino all'orizzonte.",
           "La più grande, la più privata e la più completa delle suite — pensata per gli ospiti che hanno intenzione di fermarsi a lungo.",
         ],
-        details: ["Per 3, 60 m²", "Letto imperiale, 2 x 2 metri", "Volta in pietra", "Mini piscina privata e grotta con sauna", "Terrazza panoramica"],
+        details: ["Per 3, 60 m²", "Letto imperiale, 2 x 2 metri", "Volta in pietra", "Mini piscina privata e grotta con sauna", "Terrazza panoramica", "Aria condizionata, TV, minibar, wifi"],
         img: IMG.entrance,
         gallery: [
           "/whatsapp/20261015_124756_1833059958451387.jpg",
@@ -291,7 +291,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Onze chambres restaurées",
     title: "Nos Chambres",
     intro:
-      "Nos chambres étaient autrefois les logis des colons : spacieuses et lumineuses, toutes avec cheminée, elles donnent sur la cour intérieure. Lits en pin massif, en bois d'olivier ou en laiton du XIXe siècle ; draps en coton brut ; savons à l'huile d'olive extra vierge, à l'aloe et aux herbes sauvages des Pouilles ; et alimentées par le soleil.",
+      "Nos chambres étaient autrefois les logis des colons, avec d'épais murs de pierre. Beaucoup ont une cheminée et plusieurs donnent sur la cour intérieure. Lits en pin massif, en bois d'olivier ou en laiton du XIXe siècle ; lin naturel et draps en coton brut ; savons à l'huile d'olive extra vierge, à l'aloe et aux herbes sauvages des Pouilles ; et alimentées par le soleil.",
     from: "À partir de",
     perNight: "/ nuit",
     viewRoom: "Voir la chambre →",
@@ -376,7 +376,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "De grandes pièces aménagées dans la partie la plus ancienne de la masseria, idéales pour un groupe ou une famille. Deux chambres séparées avec une salle de bain commune et une baignoire jacuzzi. Un sauna privé pour profiter des journées plus fraîches du printemps.",
           "De la pierre sous les pieds et au dessus de la tête, du pin et du bois d'olivier à l'intérieur, et tout le domaine à un pas de la porte.",
         ],
-        details: ["Pour 4, 50 m²", "Cheminée ouverte", "Deux chambres", "Lits impériaux, 2 x 2 mètres", "Sauna privé"],
+        details: ["Pour 4, 50 m²", "Cheminée ouverte", "Deux chambres", "Lits impériaux, 2 x 2 mètres", "Sauna privé", "Baignoire jacuzzi, climatisation, TV, minibar, wifi"],
         img: "/whatsapp/20261015_121950_1101245532801910.jpg",
         gallery: [
           "/whatsapp/20261015_121836_1104061892546583.jpg",
@@ -398,7 +398,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Un lit impérial sous une voûte de pierre, un sauna privé creusé dans la pierre de la masseria, une mini piscine de 2 mètres sur 2 et une terrasse panoramique qui s'ouvre sur les oliveraies jusqu'à l'horizon.",
           "La plus grande, la plus intime et la plus complète des suites, pensée pour les hôtes qui comptent rester un moment.",
         ],
-        details: ["Pour 3, 60 m²", "Lit impérial, 2 x 2 mètres", "Plafond voûté", "Mini piscine privée et grotte avec sauna", "Terrasse panoramique"],
+        details: ["Pour 3, 60 m²", "Lit impérial, 2 x 2 mètres", "Plafond voûté", "Mini piscine privée et grotte avec sauna", "Terrasse panoramique", "Climatisation, TV, minibar, wifi"],
         img: IMG.entrance,
         gallery: [
           "/whatsapp/20261015_124756_1833059958451387.jpg",
@@ -415,7 +415,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
     eyebrow: "Elf restaurierte Zimmer",
     title: "Unsere Zimmer",
     intro:
-      "Unsere Gästezimmer waren einst die Wohnungen der Siedler: geräumig und hell, alle mit Kamin, mit Blick auf den Innenhof. Betten aus massiver Pinie, Olivenholz oder Messing aus dem 19. Jahrhundert; Bettwäsche aus Rohbaumwolle; Seifen aus nativem Olivenöl extra, Aloe und den wilden Kräutern Apuliens; und alles mit Sonnenenergie betrieben.",
+      "Unsere Gästezimmer waren einst die Wohnungen der Siedler, mit dicken Steinmauern. Viele haben einen Kamin, mehrere öffnen sich zum Innenhof. Betten aus massiver Pinie, Olivenholz oder Messing aus dem 19. Jahrhundert; Naturleinen und Bettwäsche aus Rohbaumwolle; Seifen aus nativem Olivenöl extra, Aloe und den wilden Kräutern Apuliens; und alles mit Sonnenenergie betrieben.",
     from: "Ab",
     perNight: "/ Nacht",
     viewRoom: "Zimmer ansehen →",
@@ -500,7 +500,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Große Räume im ältesten Teil der Masseria, ideal für eine Gruppe oder eine Familie. Zwei getrennte Schlafzimmer mit gemeinsamem Bad und Whirlpoolbadewanne. Eine private Sauna für die kühleren Frühlingstage.",
           "Stein unter den Füßen und über dem Kopf, Pinie und Olivenholz im Inneren, und das ganze Gut nur einen Schritt vor der Tür.",
         ],
-        details: ["Für 4 Personen, 50 m²", "Offener Kamin", "Zwei Schlafzimmer", "Kaiserbetten, 2 x 2 Meter", "Private Sauna"],
+        details: ["Für 4 Personen, 50 m²", "Offener Kamin", "Zwei Schlafzimmer", "Kaiserbetten, 2 x 2 Meter", "Private Sauna", "Whirlpoolbadewanne, Klimaanlage, TV, Minibar, WLAN"],
         img: "/whatsapp/20261015_121950_1101245532801910.jpg",
         gallery: [
           "/whatsapp/20261015_121836_1104061892546583.jpg",
@@ -522,7 +522,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Ein Kaiserbett unter einem steinernen Gewölbe, eine private Sauna, in den Stein der Masseria gehauen, ein Minipool von 2 mal 2 Metern und eine Panoramaterrasse mit Blick über die Olivenhaine bis zum Horizont.",
           "Die größte, privateste und vollständigste der Suiten, gedacht für Gäste, die eine Weile bleiben möchten.",
         ],
-        details: ["Für 3 Personen, 60 m²", "Kaiserbett, 2 x 2 Meter", "Gewölbedecke", "Privater Minipool und Grotte mit Sauna", "Panoramaterrasse"],
+        details: ["Für 3 Personen, 60 m²", "Kaiserbett, 2 x 2 Meter", "Gewölbedecke", "Privater Minipool und Grotte mit Sauna", "Panoramaterrasse", "Klimaanlage, TV, Minibar, WLAN"],
         img: IMG.entrance,
         gallery: [
           "/whatsapp/20261015_124756_1833059958451387.jpg",
