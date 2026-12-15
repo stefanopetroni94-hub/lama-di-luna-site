@@ -34,7 +34,7 @@ export default async function ProductPage({
   return (
     <>
       <SiteNav locale={lang} variant="solid" />
-      <BackLink href={`/${lang}/shop`} label={menu[lang][6].label} />
+      <BackLink href={`/${lang}/shop`} label={(menu[lang].find((m) => m.slug === "shop") ?? menu[lang][7]).label} />
 
       <article className="shop-detail">
         {product.imgs ? (

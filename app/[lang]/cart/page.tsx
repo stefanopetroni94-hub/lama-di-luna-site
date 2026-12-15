@@ -19,7 +19,7 @@ export default async function CartPage({ params }: { params: Promise<{ lang: str
   return (
     <>
       <SiteNav locale={lang} variant="solid" />
-      <BackLink href={`/${lang}/shop`} label={menu[lang][6].label} />
+      <BackLink href={`/${lang}/shop`} label={(menu[lang].find((m) => m.slug === "shop") ?? menu[lang][7]).label} />
       <div className="shop-page">
         <section className="page-header">
           <h1>{TITLE[lang]}</h1>

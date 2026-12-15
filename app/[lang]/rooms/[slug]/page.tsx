@@ -57,7 +57,7 @@ export default async function RoomDetailPage({
   return (
     <>
       <SiteNav locale={lang} variant="overlay" />
-      <BackLink href={`/${lang}/rooms`} label={menu[lang][0].label} tone="light" />
+      <BackLink href={`/${lang}/rooms`} label={menu[lang].find((m) => m.slug === "rooms")?.label ?? menu[lang][1].label} tone="light" />
 
       <section
         className="room-hero"
