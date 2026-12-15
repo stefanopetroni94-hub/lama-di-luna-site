@@ -50,7 +50,7 @@ export const menu: Record<Locale, MenuItem[]> = {
   de: [
     { label: "Geschichte", slug: "story" },
     { label: "Zimmer", slug: "rooms" },
-    { label: "Tisch", slug: "restaurant" },
+    { label: "Genuss", slug: "restaurant" },
     { label: "Bauernhof", slug: "farm" },
     { label: "Erlebnisse", slug: "experiences" },
     { label: "Hochzeiten", slug: "weddings" },
