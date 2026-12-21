@@ -103,6 +103,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The bride smiling in the doorway of the masseria, under a canopy of vine leaves",
       "A band playing Pugliese folk music with guitar, mandolin and accordion outside the masseria at dusk",
       "The long wedding table set with candles and flowers under the terracotta cylinder vault of the old cellar",
+      "Guests seated on the lawn for the outdoor ceremony, with the olive groves of the Murgia stretching to the horizon",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -218,6 +219,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La sposa sorride sulla porta della masseria, sotto un pergolato di foglie di vite",
       "Un gruppo suona musica popolare pugliese con chitarra, mandolino e fisarmonica fuori dalla masseria al tramonto",
       "La lunga tavola di nozze apparecchiata con candele e fiori sotto la volta in cilindri di terracotta dell'antica cantina",
+      "Gli invitati seduti sul prato per la cerimonia all'aperto, con gli uliveti della Murgia fino all'orizzonte",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -333,6 +335,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La mariée sourit sur le pas de la porte de la masseria, sous une voûte de feuilles de vigne",
       "Un groupe joue de la musique populaire des Pouilles avec guitare, mandoline et accordéon devant la masseria au crépuscule",
       "La longue table de mariage dressée avec des bougies et des fleurs sous la voûte en cylindres de terre cuite de l'ancienne cave",
+      "Les invités assis sur la pelouse pour la cérémonie en plein air, avec les oliveraies de la Murgia jusqu'à l'horizon",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -448,6 +451,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Die Braut lächelt in der Tür der Masseria, unter einem Dach aus Weinlaub",
       "Eine Band spielt apulische Volksmusik mit Gitarre, Mandoline und Akkordeon vor der Masseria in der Dämmerung",
       "Die lange Hochzeitstafel, gedeckt mit Kerzen und Blumen, unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
+      "Gäste sitzen auf dem Rasen bei der Trauung im Freien, mit den Olivenhainen der Murgia bis zum Horizont",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
