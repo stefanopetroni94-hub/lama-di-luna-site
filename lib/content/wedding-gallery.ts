@@ -23,4 +23,5 @@ export const WEDDING_GALLERY = [
   { src: "/whatsapp/20261221_200552_2273235093236214.jpg", position: "center 70%" },
   { src: "/whatsapp/20261221_200658_1155464710457709.jpg", position: "center 45%" },
   { src: "/whatsapp/20261221_200806_2277733703166742.jpg", position: "center 50%" },
+  { src: "/whatsapp/20261221_200915_1786385089127954.jpg", position: "center 55%" },
 ]

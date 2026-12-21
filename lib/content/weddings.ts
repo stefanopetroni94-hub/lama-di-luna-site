@@ -100,6 +100,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The newlyweds climbing a stone staircase between tall bamboo, at dusk",
       "The newlyweds laughing beside a table of Pugliese pastries dusted with icing sugar",
       "The bride and groom welcoming a guest with an embrace outside the masseria, under the olive trees",
+      "The bride smiling in the doorway of the masseria, under a canopy of vine leaves",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -212,6 +213,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli sposi salgono una scala di pietra tra alti bambù, al tramonto",
       "Gli sposi ridono accanto a un tavolo di dolci pugliesi velati di zucchero a velo",
       "Gli sposi accolgono un'invitata con un abbraccio fuori dalla masseria, sotto gli ulivi",
+      "La sposa sorride sulla porta della masseria, sotto un pergolato di foglie di vite",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -324,6 +326,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les mariés montent un escalier de pierre entre de grands bambous, au crépuscule",
       "Les mariés rient à côté d'une table de pâtisseries des Pouilles saupoudrées de sucre glace",
       "Les mariés accueillent une invitée d'une étreinte devant la masseria, sous les oliviers",
+      "La mariée sourit sur le pas de la porte de la masseria, sous une voûte de feuilles de vigne",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -436,6 +439,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Das Brautpaar steigt in der Dämmerung eine Steintreppe zwischen hohem Bambus hinauf",
       "Das Brautpaar lacht neben einem Tisch mit apulischem Gebäck, bestäubt mit Puderzucker",
       "Das Brautpaar empfängt eine Gästin mit einer Umarmung vor der Masseria, unter den Olivenbäumen",
+      "Die Braut lächelt in der Tür der Masseria, unter einem Dach aus Weinlaub",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
