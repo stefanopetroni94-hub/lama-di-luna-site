@@ -98,6 +98,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The newlyweds standing under the vaulted terracotta cylinder ceiling of the old cellar",
       "Guests dancing at night in the old cellar, in coloured light and smoke",
       "The newlyweds climbing a stone staircase between tall bamboo, at dusk",
+      "The newlyweds laughing beside a table of Pugliese pastries dusted with icing sugar",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -208,6 +209,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli sposi sotto la volta in cilindri di terracotta dell'antica cantina",
       "Gli invitati ballano di notte nell'antica cantina, tra luci colorate e fumo",
       "Gli sposi salgono una scala di pietra tra alti bambù, al tramonto",
+      "Gli sposi ridono accanto a un tavolo di dolci pugliesi velati di zucchero a velo",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -318,6 +320,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les mariés sous la voûte en cylindres de terre cuite de l'ancienne cave",
       "Les invités dansent la nuit dans l'ancienne cave, dans des lumières colorées et de la fumée",
       "Les mariés montent un escalier de pierre entre de grands bambous, au crépuscule",
+      "Les mariés rient à côté d'une table de pâtisseries des Pouilles saupoudrées de sucre glace",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -428,6 +431,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Das Brautpaar unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
       "Gäste tanzen nachts im alten Keller, in buntem Licht und Nebel",
       "Das Brautpaar steigt in der Dämmerung eine Steintreppe zwischen hohem Bambus hinauf",
+      "Das Brautpaar lacht neben einem Tisch mit apulischem Gebäck, bestäubt mit Puderzucker",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
