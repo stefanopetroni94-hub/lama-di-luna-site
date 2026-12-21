@@ -105,6 +105,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The long wedding table set with candles and flowers under the terracotta cylinder vault of the old cellar",
       "Guests seated on the lawn for the outdoor ceremony, with the olive groves of the Murgia stretching to the horizon",
       "The newlyweds walking hand in hand down the aisle under a shower of white petals, with the guests applauding",
+      "The groom's black tuxedo jacket hanging on an antique glass-fronted bookcase full of old books",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -222,6 +223,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La lunga tavola di nozze apparecchiata con candele e fiori sotto la volta in cilindri di terracotta dell'antica cantina",
       "Gli invitati seduti sul prato per la cerimonia all'aperto, con gli uliveti della Murgia fino all'orizzonte",
       "Gli sposi percorrono la navata mano nella mano sotto una pioggia di petali bianchi, tra gli applausi degli invitati",
+      "La giacca nera dello smoking dello sposo appesa a una libreria antica a vetri, piena di vecchi libri",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -339,6 +341,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La longue table de mariage dressée avec des bougies et des fleurs sous la voûte en cylindres de terre cuite de l'ancienne cave",
       "Les invités assis sur la pelouse pour la cérémonie en plein air, avec les oliveraies de la Murgia jusqu'à l'horizon",
       "Les mariés remontent l'allée main dans la main sous une pluie de pétales blancs, sous les applaudissements des invités",
+      "La veste noire du smoking du marié suspendue à une bibliothèque ancienne vitrée, pleine de vieux livres",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -456,6 +459,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Die lange Hochzeitstafel, gedeckt mit Kerzen und Blumen, unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
       "Gäste sitzen auf dem Rasen bei der Trauung im Freien, mit den Olivenhainen der Murgia bis zum Horizont",
       "Das Brautpaar geht Hand in Hand durch den Gang unter einem Regen aus weißen Blütenblättern, begleitet vom Applaus der Gäste",
+      "Das schwarze Smokingjackett des Bräutigams hängt an einem antiken Glasschrank voller alter Bücher",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
