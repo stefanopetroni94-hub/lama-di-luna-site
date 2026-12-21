@@ -95,6 +95,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Guests raising their glasses in a toast at night in the courtyard of the masseria",
       "The wedding dinner in the courtyard at night, with string lights and the dovecote tower in the middle",
       "A cook preparing a live cooking station at the wedding buffet, under the sign Gargano's Finest Products",
+      "The newlyweds standing under the vaulted terracotta cylinder ceiling of the old cellar",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -202,6 +203,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli invitati alzano i calici in un brindisi notturno nella corte della masseria",
       "La cena di nozze nella corte di notte, con le luci a festone e la torre colombaia al centro",
       "Un cuoco prepara una postazione di cucina dal vivo al buffet di nozze, sotto l'insegna Eccellenze del Gargano",
+      "Gli sposi sotto la volta in cilindri di terracotta dell'antica cantina",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -309,6 +311,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les invités lèvent leurs verres pour un toast de nuit dans la cour de la masseria",
       "Le dîner de mariage dans la cour la nuit, avec les guirlandes lumineuses et la tour du pigeonnier au centre",
       "Un cuisinier prépare un atelier de cuisine en direct au buffet de mariage, sous l'enseigne Excellences du Gargano",
+      "Les mariés sous la voûte en cylindres de terre cuite de l'ancienne cave",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -416,6 +419,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Die Gäste erheben nachts im Innenhof der Masseria ihre Gläser zum Toast",
       "Das Hochzeitsessen nachts im Innenhof, mit Lichterketten und dem Taubenturm in der Mitte",
       "Ein Koch bereitet am Hochzeitsbuffet eine Live-Kochstation zu, unter dem Schild Köstlichkeiten aus dem Gargano",
+      "Das Brautpaar unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
