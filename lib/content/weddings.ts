@@ -101,6 +101,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The newlyweds laughing beside a table of Pugliese pastries dusted with icing sugar",
       "The bride and groom welcoming a guest with an embrace outside the masseria, under the olive trees",
       "The bride smiling in the doorway of the masseria, under a canopy of vine leaves",
+      "A band playing Pugliese folk music with guitar, mandolin and accordion outside the masseria at dusk",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -214,6 +215,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli sposi ridono accanto a un tavolo di dolci pugliesi velati di zucchero a velo",
       "Gli sposi accolgono un'invitata con un abbraccio fuori dalla masseria, sotto gli ulivi",
       "La sposa sorride sulla porta della masseria, sotto un pergolato di foglie di vite",
+      "Un gruppo suona musica popolare pugliese con chitarra, mandolino e fisarmonica fuori dalla masseria al tramonto",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -327,6 +329,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les mariés rient à côté d'une table de pâtisseries des Pouilles saupoudrées de sucre glace",
       "Les mariés accueillent une invitée d'une étreinte devant la masseria, sous les oliviers",
       "La mariée sourit sur le pas de la porte de la masseria, sous une voûte de feuilles de vigne",
+      "Un groupe joue de la musique populaire des Pouilles avec guitare, mandoline et accordéon devant la masseria au crépuscule",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -440,6 +443,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Das Brautpaar lacht neben einem Tisch mit apulischem Gebäck, bestäubt mit Puderzucker",
       "Das Brautpaar empfängt eine Gästin mit einer Umarmung vor der Masseria, unter den Olivenbäumen",
       "Die Braut lächelt in der Tür der Masseria, unter einem Dach aus Weinlaub",
+      "Eine Band spielt apulische Volksmusik mit Gitarre, Mandoline und Akkordeon vor der Masseria in der Dämmerung",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
