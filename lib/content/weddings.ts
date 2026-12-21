@@ -94,6 +94,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The newlyweds dancing in a meadow of white flowers, with olive trees behind them",
       "Guests raising their glasses in a toast at night in the courtyard of the masseria",
       "The wedding dinner in the courtyard at night, with string lights and the dovecote tower in the middle",
+      "A cook preparing a live cooking station at the wedding buffet, under the sign Gargano's Finest Products",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -200,6 +201,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli sposi ballano in un prato di fiori bianchi, con gli ulivi dietro di loro",
       "Gli invitati alzano i calici in un brindisi notturno nella corte della masseria",
       "La cena di nozze nella corte di notte, con le luci a festone e la torre colombaia al centro",
+      "Un cuoco prepara una postazione di cucina dal vivo al buffet di nozze, sotto l'insegna Eccellenze del Gargano",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -306,6 +308,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les mariés dansent dans un pré de fleurs blanches, avec des oliviers derrière eux",
       "Les invités lèvent leurs verres pour un toast de nuit dans la cour de la masseria",
       "Le dîner de mariage dans la cour la nuit, avec les guirlandes lumineuses et la tour du pigeonnier au centre",
+      "Un cuisinier prépare un atelier de cuisine en direct au buffet de mariage, sous l'enseigne Excellences du Gargano",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -412,6 +415,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Das Brautpaar tanzt auf einer Wiese voller weißer Blumen, mit Olivenbäumen im Hintergrund",
       "Die Gäste erheben nachts im Innenhof der Masseria ihre Gläser zum Toast",
       "Das Hochzeitsessen nachts im Innenhof, mit Lichterketten und dem Taubenturm in der Mitte",
+      "Ein Koch bereitet am Hochzeitsbuffet eine Live-Kochstation zu, unter dem Schild Köstlichkeiten aus dem Gargano",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
