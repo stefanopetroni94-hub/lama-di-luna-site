@@ -92,6 +92,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Wedding guests waving napkins during the dinner in the courtyard",
       "The bride in the courtyard of the masseria, in black and white, with a vintage convertible behind her",
       "The newlyweds dancing in a meadow of white flowers, with olive trees behind them",
+      "Guests raising their glasses in a toast at night in the courtyard of the masseria",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -196,6 +197,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli invitati agitano i tovaglioli durante la cena nella corte",
       "La sposa nel cortile della masseria, in bianco e nero, con una spider d'epoca alle spalle",
       "Gli sposi ballano in un prato di fiori bianchi, con gli ulivi dietro di loro",
+      "Gli invitati alzano i calici in un brindisi notturno nella corte della masseria",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -300,6 +302,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les invités agitent leurs serviettes pendant le dîner dans la cour",
       "La mariée dans la cour de la masseria, en noir et blanc, avec un cabriolet d'époque derrière elle",
       "Les mariés dansent dans un pré de fleurs blanches, avec des oliviers derrière eux",
+      "Les invités lèvent leurs verres pour un toast de nuit dans la cour de la masseria",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -404,6 +407,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Hochzeitsgäste schwenken beim Abendessen im Innenhof ihre Servietten",
       "Die Braut im Innenhof der Masseria, in Schwarz Weiß, mit einem Oldtimer Cabrio hinter ihr",
       "Das Brautpaar tanzt auf einer Wiese voller weißer Blumen, mit Olivenbäumen im Hintergrund",
+      "Die Gäste erheben nachts im Innenhof der Masseria ihre Gläser zum Toast",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
