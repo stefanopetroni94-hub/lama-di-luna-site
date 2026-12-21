@@ -97,6 +97,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "A cook preparing a live cooking station at the wedding buffet, under the sign Gargano's Finest Products",
       "The newlyweds standing under the vaulted terracotta cylinder ceiling of the old cellar",
       "Guests dancing at night in the old cellar, in coloured light and smoke",
+      "The newlyweds climbing a stone staircase between tall bamboo, at dusk",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -206,6 +207,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Un cuoco prepara una postazione di cucina dal vivo al buffet di nozze, sotto l'insegna Eccellenze del Gargano",
       "Gli sposi sotto la volta in cilindri di terracotta dell'antica cantina",
       "Gli invitati ballano di notte nell'antica cantina, tra luci colorate e fumo",
+      "Gli sposi salgono una scala di pietra tra alti bambù, al tramonto",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -315,6 +317,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Un cuisinier prépare un atelier de cuisine en direct au buffet de mariage, sous l'enseigne Excellences du Gargano",
       "Les mariés sous la voûte en cylindres de terre cuite de l'ancienne cave",
       "Les invités dansent la nuit dans l'ancienne cave, dans des lumières colorées et de la fumée",
+      "Les mariés montent un escalier de pierre entre de grands bambous, au crépuscule",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -424,6 +427,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Ein Koch bereitet am Hochzeitsbuffet eine Live-Kochstation zu, unter dem Schild Köstlichkeiten aus dem Gargano",
       "Das Brautpaar unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
       "Gäste tanzen nachts im alten Keller, in buntem Licht und Nebel",
+      "Das Brautpaar steigt in der Dämmerung eine Steintreppe zwischen hohem Bambus hinauf",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
