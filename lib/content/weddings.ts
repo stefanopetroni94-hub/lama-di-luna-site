@@ -93,6 +93,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The bride in the courtyard of the masseria, in black and white, with a vintage convertible behind her",
       "The newlyweds dancing in a meadow of white flowers, with olive trees behind them",
       "Guests raising their glasses in a toast at night in the courtyard of the masseria",
+      "The wedding dinner in the courtyard at night, with string lights and the dovecote tower in the middle",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -198,6 +199,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La sposa nel cortile della masseria, in bianco e nero, con una spider d'epoca alle spalle",
       "Gli sposi ballano in un prato di fiori bianchi, con gli ulivi dietro di loro",
       "Gli invitati alzano i calici in un brindisi notturno nella corte della masseria",
+      "La cena di nozze nella corte di notte, con le luci a festone e la torre colombaia al centro",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -303,6 +305,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "La mariée dans la cour de la masseria, en noir et blanc, avec un cabriolet d'époque derrière elle",
       "Les mariés dansent dans un pré de fleurs blanches, avec des oliviers derrière eux",
       "Les invités lèvent leurs verres pour un toast de nuit dans la cour de la masseria",
+      "Le dîner de mariage dans la cour la nuit, avec les guirlandes lumineuses et la tour du pigeonnier au centre",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -408,6 +411,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Die Braut im Innenhof der Masseria, in Schwarz Weiß, mit einem Oldtimer Cabrio hinter ihr",
       "Das Brautpaar tanzt auf einer Wiese voller weißer Blumen, mit Olivenbäumen im Hintergrund",
       "Die Gäste erheben nachts im Innenhof der Masseria ihre Gläser zum Toast",
+      "Das Hochzeitsessen nachts im Innenhof, mit Lichterketten und dem Taubenturm in der Mitte",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [

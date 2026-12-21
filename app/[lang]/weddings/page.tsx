@@ -46,6 +46,7 @@ const GALLERY = [
   { src: "/whatsapp/20261127_075654_2584698828703681.jpg", position: "center 55%" },
   { src: "/whatsapp/20261127_075702_1558481429668415.jpg", position: "center 50%" },
   { src: "/whatsapp/20261221_200005_1514265593976658.jpg", position: "center 35%" },
+  { src: "/whatsapp/20261221_200133_1711885417005972.jpg", position: "center 50%" },
 ]
 
 export default async function WeddingsPage({ params }: { params: Promise<{ lang: string }> }) {
