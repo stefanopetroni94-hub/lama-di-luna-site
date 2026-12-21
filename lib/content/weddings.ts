@@ -102,6 +102,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "The bride and groom welcoming a guest with an embrace outside the masseria, under the olive trees",
       "The bride smiling in the doorway of the masseria, under a canopy of vine leaves",
       "A band playing Pugliese folk music with guitar, mandolin and accordion outside the masseria at dusk",
+      "The long wedding table set with candles and flowers under the terracotta cylinder vault of the old cellar",
     ],
     spacesTitle: "Spaces & Capacity",
     spaces: [
@@ -216,6 +217,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Gli sposi accolgono un'invitata con un abbraccio fuori dalla masseria, sotto gli ulivi",
       "La sposa sorride sulla porta della masseria, sotto un pergolato di foglie di vite",
       "Un gruppo suona musica popolare pugliese con chitarra, mandolino e fisarmonica fuori dalla masseria al tramonto",
+      "La lunga tavola di nozze apparecchiata con candele e fiori sotto la volta in cilindri di terracotta dell'antica cantina",
     ],
     spacesTitle: "Spazi e capienza",
     spaces: [
@@ -330,6 +332,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Les mariés accueillent une invitée d'une étreinte devant la masseria, sous les oliviers",
       "La mariée sourit sur le pas de la porte de la masseria, sous une voûte de feuilles de vigne",
       "Un groupe joue de la musique populaire des Pouilles avec guitare, mandoline et accordéon devant la masseria au crépuscule",
+      "La longue table de mariage dressée avec des bougies et des fleurs sous la voûte en cylindres de terre cuite de l'ancienne cave",
     ],
     spacesTitle: "Espaces et capacité",
     spaces: [
@@ -444,6 +447,7 @@ export const weddings: Record<Locale, WeddingsContent> = {
       "Das Brautpaar empfängt eine Gästin mit einer Umarmung vor der Masseria, unter den Olivenbäumen",
       "Die Braut lächelt in der Tür der Masseria, unter einem Dach aus Weinlaub",
       "Eine Band spielt apulische Volksmusik mit Gitarre, Mandoline und Akkordeon vor der Masseria in der Dämmerung",
+      "Die lange Hochzeitstafel, gedeckt mit Kerzen und Blumen, unter dem Gewölbe aus Terrakotta-Zylindern im alten Keller",
     ],
     spacesTitle: "Räume & Kapazität",
     spaces: [
