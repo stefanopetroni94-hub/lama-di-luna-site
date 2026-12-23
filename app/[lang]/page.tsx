@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { Scopri } from "@/components/scopri"
+import { FilmCredit } from "@/components/film-credit"
 import { HeroVideo } from "@/components/hero-video"
 import { PressStrip } from "@/components/press-strip"
 import { NewsletterForm } from "@/components/newsletter-form"
@@ -96,6 +97,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
       <section>
         <HeroVideo videoId="qzT1XEFQ_FM" poster="/lamadiluna-courtyard-stars.jpg" label={c.videoLabel} />
+        <FilmCredit locale={lang} piece="film" />
       </section>
 
       <PressStrip locale={lang} />

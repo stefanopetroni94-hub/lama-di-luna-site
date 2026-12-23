@@ -2,6 +2,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
+import { FilmCredit } from "@/components/film-credit"
 import { BackLink } from "@/components/back-link"
 import { HOME, isLocale } from "@/lib/i18n"
 import { restaurant } from "@/lib/content/restaurant"
@@ -77,6 +78,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ lan
             />
           ))}
         </div>
+        <FilmCredit locale={lang} piece="kitchen" />
       </section>
 
       <section className="restaurant-extra">

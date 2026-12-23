@@ -1729,6 +1729,25 @@ a.shop-card-name:hover {
   text-transform: uppercase;
 }
 
+/* ---------------- FILM CREDIT ---------------- */
+.film-credit {
+  margin: 0.7rem 0 0;
+  padding: 0 1.3rem;
+  text-align: right;
+  font-size: 12px;
+  opacity: 0.75;
+}
+.film-credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.restaurant-media .film-credit {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
 /* ---------------- FULL-WIDTH PHOTO ---------------- */
 .full-photo {
   width: 100%;
