@@ -4,6 +4,7 @@ import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { QuickSearch } from "@/components/quick-search"
 import { RoomHero } from "@/components/room-hero"
+import { ROOM_GALLERY_IMAGES } from "@/lib/room-gallery-images"
 import { rooms } from "@/lib/content/rooms"
 import { book } from "@/lib/content/book"
 import { isLocale, menu } from "@/lib/i18n"
@@ -33,6 +34,9 @@ function commonDetails(details: string[], lang: "en" | "it" | "fr" | "de") {
     has(/courtyard|corte|\bcour\b|innenhof/i) ? null : COMMON[lang][1],
   ].filter((x): x is string => x !== null)
 }
+
+// The grid photos come as 1280 wide webp copies (same photo, same crop), not as the big camera files.
+const galleryUrl = (src: string) => ROOM_GALLERY_IMAGES[src] ?? src
 
 export default async function RoomDetailPage({
   params,
@@ -95,11 +99,11 @@ export default async function RoomDetailPage({
                 <div
                   key={`${r}-${i}`}
                   className={cls}
-                  style={tilted ? undefined : { backgroundImage: `url('${src}')` }}
+                  style={tilted ? undefined : { backgroundImage: `url('${galleryUrl(src)}')` }}
                   role="img"
                   aria-label={`${room.name}, photo ${r * 2 + i + 2}`}
                 >
-                  {tilted && <div className="room-rows-tilt" style={{ backgroundImage: `url('${src}')` }} />}
+                  {tilted && <div className="room-rows-tilt" style={{ backgroundImage: `url('${galleryUrl(src)}')` }} />}
                 </div>
               )
             })

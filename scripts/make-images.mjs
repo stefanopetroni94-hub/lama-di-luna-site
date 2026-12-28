@@ -3,9 +3,10 @@
 // Needs sharp, which pnpm already installs for Next.js (no new dependency).
 //  1. public/rooms/hero/<name>-<width>.webp   sized copies of the big photo of each room page
 //  2. public/og/<name>.jpg                    1200 x 630 share pictures, one per page picture
-//  3. lib/room-hero-images.ts, lib/og-images.ts   the lists the code reads
+//  3. public/rooms/gallery/<name>.webp        1280 wide copies of the other photos of each room page
+//  4. lib/room-hero-images.ts, lib/room-gallery-images.ts, lib/og-images.ts   the lists the code reads
 import { createRequire } from "node:module"
-import { readdirSync, mkdirSync, writeFileSync, existsSync } from "node:fs"
+import { readdirSync, mkdirSync, writeFileSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 
 const require = createRequire(import.meta.url)
@@ -85,4 +86,21 @@ writeFileSync(
   "lib/room-hero-images.ts",
   `// Written by scripts/make-images.mjs. Big photo of a room page to the widths of its webp copies (public/rooms/hero).\nexport const ROOM_HERO_IMAGES: Record<string, { base: string; widths: number[] }> = ${JSON.stringify(heroes, null, 2)}\n`,
 )
+// The other photos of the room pages (the grid under the text): one 1280 wide copy each.
+const galleries = readFileSync("lib/content/rooms.ts", "utf8").match(/gallery: \[[^\]]*\]/g) ?? []
+const gallery = {}
+mkdirSync("public/rooms/gallery", { recursive: true })
+for (const block of galleries) {
+  for (const src of block.match(/"\/[^"]+\.jpg"/g).map((x) => x.slice(1, -1))) {
+    if (gallery[src]) continue
+    const out = `/rooms/gallery/${stem(src)}.webp`
+    await sharp(join("public", src)).rotate().resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 78, effort: 6 }).toFile(`public${out}`)
+    gallery[src] = out
+  }
+}
+writeFileSync(
+  "lib/room-gallery-images.ts",
+  `// Written by scripts/make-images.mjs. Photo of a room page to its 1280 wide webp copy (public/rooms/gallery).\nexport const ROOM_GALLERY_IMAGES: Record<string, string> = ${JSON.stringify(gallery, null, 2)}\n`,
+)
+console.log("gallery", Object.keys(gallery).length)
 console.log("og", Object.keys(og).length, "heroes", Object.keys(heroes).length)
