@@ -103,7 +103,7 @@ export const exclusive: Record<Locale, ExclusiveContent> = {
     bookingEyebrow: "Enquire about exclusive use",
     bookingTitle: "Reserve the whole masseria",
     bookingText:
-      "Tell us your dates, the size of your party and the kind of gathering you have in mind. We will prepare a tailored proposal for the estate in exclusive use.",
+      "Fill in the form and we will reply with availability and a proposal for your group.",
     bookingCta: "Make an inquiry",
   },
   it: {
@@ -169,7 +169,7 @@ export const exclusive: Record<Locale, ExclusiveContent> = {
     bookingEyebrow: "Richiedi l'uso esclusivo",
     bookingTitle: "Riserva l'intera masseria",
     bookingText:
-      "Indicaci le date, il numero di ospiti e il tipo di incontro che hai in mente. Prepareremo una proposta su misura per la tenuta in uso esclusivo.",
+      "Compila il modulo e ti rispondiamo con la disponibilità e una proposta per il tuo gruppo.",
     bookingCta: "Fai una richiesta",
   },
   fr: {
@@ -235,7 +235,7 @@ export const exclusive: Record<Locale, ExclusiveContent> = {
     bookingEyebrow: "Demandez l'usage exclusif",
     bookingTitle: "Réservez toute la masseria",
     bookingText:
-      "Indiquez-nous vos dates, le nombre de personnes et le type de rencontre que vous imaginez. Nous préparerons une proposition sur mesure pour le domaine en exclusivité.",
+      "Remplissez le formulaire et nous vous répondrons avec nos disponibilités et une proposition pour votre groupe.",
     bookingCta: "Faire une demande",
   },
   de: {
@@ -301,7 +301,7 @@ export const exclusive: Record<Locale, ExclusiveContent> = {
     bookingEyebrow: "Anfrage zur Exklusivnutzung",
     bookingTitle: "Die ganze Masseria reservieren",
     bookingText:
-      "Nennen Sie uns Ihre Reisedaten, die Größe Ihrer Gruppe und die Art des Treffens, das Sie planen. Wir erstellen Ihnen ein maßgeschneidertes Angebot für die Exklusivnutzung des Gutes.",
+      "Füllen Sie das Formular aus, und wir antworten Ihnen mit der Verfügbarkeit und einem Vorschlag für Ihre Gruppe.",
     bookingCta: "Anfrage senden",
   },
 }

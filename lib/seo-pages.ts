@@ -193,14 +193,14 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   retreats: {
     en: {
       title: "Host a Yoga Retreat in Puglia, Whole Masseria | Lama di Luna",
-      description: "Host your yoga, wellness or company retreat in Puglia: the whole masseria for your group, 11 rooms for up to 27 people, a heated yoga room and a pool.",
+      description: "Host your yoga, wellness or company retreat in Puglia: the whole masseria for your group, 11 rooms for up to 27 people, a yoga room with heated floor, a pool.",
     },
     it: {
       title: "Ritiro yoga in Puglia, masseria in esclusiva | Lama di Luna",
-      description: "Organizza il tuo ritiro in Puglia: l'intera masseria per il tuo gruppo, 11 camere fino a 27 persone, sala yoga del 1700 con pavimento riscaldato e piscina.",
+      description: "Organizza il tuo ritiro in Puglia: l'intera masseria per il tuo gruppo, 11 camere per 27 persone, sala yoga del 1700 con pavimento riscaldato e piscina.",
     },
     fr: {
-      title: "Organiser une retraite de yoga, Pouilles | Lama di Luna",
+      title: "Organiser une retraite de yoga dans les Pouilles | Lama di Luna",
       description: "Organisez votre retraite dans les Pouilles : toute la masseria pour votre groupe, 11 chambres jusqu'à 27 personnes, salle de yoga au sol chauffant, piscine.",
     },
     de: {
