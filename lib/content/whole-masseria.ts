@@ -38,7 +38,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
   en: {
     title: "A masseria near Andria, in Puglia, that you can reserve for your group alone",
     intro:
-      "Lama di Luna is a masseria on an organic farm of 210 hectares near Andria, bordering the Alta Murgia National Park. Our family has been here since 1991. You can reserve the whole masseria: the eleven rooms sleep up to 27 people, and the courtyard, the pool, the library, the cinema room and the refectory are for your group alone. Our chefs and our staff, from the concierge to the reception, are there to help you.",
+      "Lama di Luna is a masseria on an organic farm near Andria, bordering the Alta Murgia National Park. Our family has been here since 1991. You can reserve the whole masseria: the eleven rooms sleep up to 27 people, and the courtyard, the pool, the library, the cinema room and the refectory are for your group alone. Our chefs and our staff, from the concierge to the reception, are there to help you.",
     whoTitle: "For families and groups of friends",
     whoText:
       "You can bring grandparents, parents and children together, or come with a group of friends, for a birthday or a reunion. All the rooms open onto the inner courtyard.",
@@ -90,7 +90,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
   it: {
     title: "Una masseria vicino ad Andria, in Puglia, che puoi riservare solo per il tuo gruppo",
     intro:
-      "Lama di Luna è una masseria in un'azienda agricola biologica di 210 ettari vicino ad Andria, al confine con il Parco Nazionale dell'Alta Murgia. La nostra famiglia è qui dal 1991. Puoi riservare l'intera masseria: le undici camere accolgono fino a 27 persone, e la corte interna, la piscina, la biblioteca, la sala cinema e il refettorio sono solo per il tuo gruppo. A tua disposizione ci sono i nostri cuochi e il nostro staff, dal concierge alla reception.",
+      "Lama di Luna è una masseria in un'azienda agricola biologica vicino ad Andria, al confine con il Parco Nazionale dell'Alta Murgia. La nostra famiglia è qui dal 1991. Puoi riservare l'intera masseria: le undici camere accolgono fino a 27 persone, e la corte interna, la piscina, la biblioteca, la sala cinema e il refettorio sono solo per il tuo gruppo. A tua disposizione ci sono i nostri cuochi e il nostro staff, dal concierge alla reception.",
     whoTitle: "Per famiglie e gruppi di amici",
     whoText:
       "Si possono riunire nonni, genitori e bambini, oppure si può venire con un gruppo di amici, per un compleanno o per ritrovarsi dopo tanto tempo. Tutte le camere si affacciano sulla corte interna.",
@@ -142,7 +142,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
   fr: {
     title: "Une masseria près d'Andria, dans les Pouilles, à réserver en entier pour votre groupe",
     intro:
-      "Lama di Luna est une masseria au milieu d'une ferme biologique de 210 hectares près d'Andria, en bordure du Parc national de l'Alta Murgia. Notre famille est ici depuis 1991. Vous pouvez réserver la masseria dans son intégralité : les onze chambres accueillent jusqu'à 27 personnes, et la cour intérieure, la piscine, la bibliothèque, la salle de cinéma et le réfectoire sont réservés à votre groupe. Nos cuisiniers et notre équipe, de la conciergerie à la réception, sont à votre disposition.",
+      "Lama di Luna est une masseria au milieu d'une ferme biologique près d'Andria, en bordure du Parc national de l'Alta Murgia. Notre famille est ici depuis 1991. Vous pouvez réserver la masseria dans son intégralité : les onze chambres accueillent jusqu'à 27 personnes, et la cour intérieure, la piscine, la bibliothèque, la salle de cinéma et le réfectoire sont réservés à votre groupe. Nos cuisiniers et notre équipe, de la conciergerie à la réception, sont à votre disposition.",
     whoTitle: "Pour les familles et les groupes d'amis",
     whoText:
       "Vous pouvez réunir grands-parents, parents et enfants, ou venir entre amis, pour un anniversaire ou des retrouvailles. Toutes les chambres donnent sur la cour intérieure.",
@@ -194,7 +194,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
   de: {
     title: "Eine Masseria bei Andria in Apulien, die Sie ganz für Ihre Gruppe reservieren können",
     intro:
-      "Lama di Luna ist eine Masseria auf einem 210 Hektar großen Biohof bei Andria, am Rand des Nationalparks Alta Murgia. Unsere Familie ist seit 1991 hier. Sie können die Masseria komplett reservieren: Die elf Zimmer bieten Platz für bis zu 27 Personen, und der Innenhof, der Pool, die Bibliothek, der Kinoraum und das Refektorium sind nur für Ihre Gruppe da. Unsere Köche und unser Team, vom Concierge bis zur Rezeption, stehen Ihnen zur Verfügung.",
+      "Lama di Luna ist eine Masseria auf einem Biohof bei Andria, am Rand des Nationalparks Alta Murgia. Unsere Familie ist seit 1991 hier. Sie können die Masseria komplett reservieren: Die elf Zimmer bieten Platz für bis zu 27 Personen, und der Innenhof, der Pool, die Bibliothek, der Kinoraum und das Refektorium sind nur für Ihre Gruppe da. Unsere Köche und unser Team, vom Concierge bis zur Rezeption, stehen Ihnen zur Verfügung.",
     whoTitle: "Für Familien und Freundesgruppen",
     whoText:
       "Hier können Großeltern, Eltern und Kinder zusammenkommen, oder Sie reisen mit Freunden an, zu einem Geburtstag oder einem Wiedersehen. Alle Zimmer öffnen sich zum Innenhof.",
