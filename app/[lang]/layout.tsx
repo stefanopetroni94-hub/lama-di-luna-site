@@ -1,5 +1,4 @@
 import type React from "react"
-import { Analytics } from "@vercel/analytics/next"
 import type { Metadata, Viewport } from "next"
 import { Lora } from "next/font/google"
 import { notFound } from "next/navigation"
@@ -56,12 +55,11 @@ export default async function LangLayout({
   return (
     <html lang={lang} className={lora.variable}>
       <body className="antialiased">
-        {children}
+        <main>{children}</main>
         <CookieConsent locale={lang} />
         <BookingSheet locale={lang} />
         <WhatsAppButton locale={lang} />
         <SiteStats />
-        {process.env.NODE_ENV === "production" && process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
   )
