@@ -76,7 +76,7 @@ export const contact: Record<"en" | "it" | "fr" | "de", ContactContent> = {
     directions:
       "From the A14 motorway, from north or south (15 km in total): exit at Canosa di Puglia and turn right at once for Minervino Murge. After 500 m turn right again towards Minervino Murge. Follow the SR6 for 6 km, then exit for Andria. Follow the SP231 for 3 km and turn right for Montegrosso. In Montegrosso go straight on towards Minervino Murge for 3.5 km: the Lama di Luna sign is on the left.",
     distances: [
-      { place: "Bari Airport (BRI)", distance: "55 min" },
+      { place: "Bari Airport (BRI)", distance: "50 min" },
       { place: "Brindisi Airport (BDS)", distance: "2 h 10 min" },
       { place: "Andria train station", distance: "25 min" },
       { place: "Trani & the Adriatic coast", distance: "35 min" },
@@ -124,7 +124,7 @@ export const contact: Record<"en" | "it" | "fr" | "de", ContactContent> = {
     directions:
       "Dall'autostrada A14, sia da nord che da sud (15 km in tutto): uscita Canosa di Puglia, svoltare subito a destra per Minervino Murge. Dopo 500 m svoltare ancora a destra direzione Minervino Murge. Percorrere la SR6 per 6 km, quindi uscire per Andria. Percorrere la SP231 per 3 km e svoltare a destra per Montegrosso. Giunti a Montegrosso proseguire dritto direzione Minervino Murge per 3,5 km: a sinistra la segnaletica aziendale per Lama di Luna.",
     distances: [
-      { place: "Aeroporto di Bari (BRI)", distance: "55 min" },
+      { place: "Aeroporto di Bari (BRI)", distance: "50 min" },
       { place: "Aeroporto di Brindisi (BDS)", distance: "2 h 10 min" },
       { place: "Stazione di Andria", distance: "25 min" },
       { place: "Trani e la costa adriatica", distance: "35 min" },
@@ -172,7 +172,7 @@ export const contact: Record<"en" | "it" | "fr" | "de", ContactContent> = {
     directions:
       "De l'autoroute A14, du nord comme du sud (15 km au total) : sortie Canosa di Puglia, tourner immédiatement à droite en direction de Minervino Murge. Après 500 m, tourner encore à droite en direction de Minervino Murge. Suivre la SR6 pendant 6 km puis sortir pour Andria. Suivre la SP231 pendant 3 km et tourner à droite pour Montegrosso. À Montegrosso, continuer tout droit en direction de Minervino Murge pendant 3,5 km : le panneau Lama di Luna est sur la gauche.",
     distances: [
-      { place: "Aéroport de Bari (BRI)", distance: "55 min" },
+      { place: "Aéroport de Bari (BRI)", distance: "50 min" },
       { place: "Aéroport de Brindisi (BDS)", distance: "2 h 10 min" },
       { place: "Gare d'Andria", distance: "25 min" },
       { place: "Trani et la côte adriatique", distance: "35 min" },
@@ -220,7 +220,7 @@ export const contact: Record<"en" | "it" | "fr" | "de", ContactContent> = {
     directions:
       "Von der Autobahn A14, aus Norden wie aus Süden (insgesamt 15 km): Ausfahrt Canosa di Puglia, sofort rechts abbiegen Richtung Minervino Murge. Nach 500 m erneut rechts Richtung Minervino Murge. 6 km auf der SR6, dann Ausfahrt Andria. 3 km auf der SP231, dann rechts Richtung Montegrosso. In Montegrosso 3,5 km geradeaus Richtung Minervino Murge: das Schild Lama di Luna steht auf der linken Seite.",
     distances: [
-      { place: "Flughafen Bari (BRI)", distance: "55 Min." },
+      { place: "Flughafen Bari (BRI)", distance: "50 Min." },
       { place: "Flughafen Brindisi (BDS)", distance: "2 Std. 10 Min." },
       { place: "Bahnhof Andria", distance: "25 Min." },
       { place: "Trani und die Adriaküste", distance: "35 Min." },

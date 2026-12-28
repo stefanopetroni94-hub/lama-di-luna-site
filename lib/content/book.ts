@@ -62,7 +62,7 @@ export const book: Record<"en" | "it" | "fr" | "de", BookContent> = {
       { q: "Are children welcome?", a: "Children over 12 are welcome in all rooms. The Family Suite and Masseria Family Suite accept younger children. Cots can be added on request. We don't have a kids' programme but the courtyard, the olive grove and the resident farm animals tend to do the work." },
       { q: "Do you have a pool?", a: "Yes — an outdoor pool, set into the olive grove behind the masseria. Open mid-May to late-September. Sun loungers, shade, and the only Wi-Fi-free zone on the property." },
       { q: "Is dinner available?", a: "By arrangement. The kitchen opens in the evening when there's enough advance notice — typical Murgian and Pugliese recipes, simply made with what the estate has given that day. Tell us when you book and we'll arrange." },
-      { q: "How do I reach the masseria from Bari airport?", a: "A rented car is easiest (about 55 minutes). Private transfer can be arranged — write to us in advance with your flight number and we'll quote. There's no public-transport route that runs to the masseria." },
+      { q: "How do I reach the masseria from Bari airport?", a: "A rented car is easiest (about 50 minutes). Private transfer can be arranged — write to us in advance with your flight number and we'll quote. There's no public-transport route that runs to the masseria." },
       { q: "Do you have Wi-Fi?", a: "Yes, everywhere except the pool. Connection is fast enough for video calls." },
     ],
     trust: [
@@ -107,7 +107,7 @@ export const book: Record<"en" | "it" | "fr" | "de", BookContent> = {
       { q: "I bambini sono benvenuti?", a: "I bambini sopra i 12 anni sono benvenuti in tutte le camere. La Family Suite e la Masseria Family Suite accolgono bambini più piccoli. I lettini si aggiungono su richiesta. Non abbiamo un programma per bambini ma il cortile, l'uliveto e gli animali della fattoria tendono a fare il lavoro." },
       { q: "Avete una piscina?", a: "Sì — una piscina esterna, incastonata nell'uliveto dietro la masseria. Aperta da metà maggio a fine settembre. Lettini, ombra, e l'unica zona senza Wi-Fi della proprietà." },
       { q: "È disponibile la cena?", a: "Su richiesta. La cucina apre la sera quando c'è abbastanza preavviso — ricette tipiche murgiane e pugliesi, fatte semplicemente con ciò che la masseria ha dato quel giorno. Diccelo alla prenotazione e organizziamo." },
-      { q: "Come raggiungo la masseria dall'aeroporto di Bari?", a: "Un'auto a noleggio è la soluzione più facile (circa 55 minuti). Si può organizzare un transfer privato — scrivici in anticipo con il numero del volo e faremo un preventivo. Non c'è un collegamento con i mezzi pubblici fino alla masseria." },
+      { q: "Come raggiungo la masseria dall'aeroporto di Bari?", a: "Un'auto a noleggio è la soluzione più facile (circa 50 minuti). Si può organizzare un transfer privato — scrivici in anticipo con il numero del volo e faremo un preventivo. Non c'è un collegamento con i mezzi pubblici fino alla masseria." },
       { q: "Avete il Wi-Fi?", a: "Sì, ovunque tranne che in piscina. La connessione è abbastanza veloce per le videochiamate." },
     ],
     trust: [
@@ -152,7 +152,7 @@ export const book: Record<"en" | "it" | "fr" | "de", BookContent> = {
       { q: "Les enfants sont-ils les bienvenus ?", a: "Les enfants de plus de 12 ans sont les bienvenus dans toutes les chambres. La Family Suite et la Masseria Family Suite accueillent les plus petits. Des lits bébé peuvent être ajoutés sur demande. Nous n'avons pas de programme pour enfants, mais la cour, l'oliveraie et les animaux de la ferme s'en chargent très bien." },
       { q: "Avez-vous une piscine ?", a: "Oui : une piscine extérieure, nichée dans l'oliveraie derrière la masseria. Ouverte de mi-mai à fin septembre. Transats, ombre, et la seule zone sans Wi-Fi du domaine." },
       { q: "Peut-on dîner sur place ?", a: "Sur demande. La cuisine ouvre le soir lorsque nous sommes prévenus suffisamment à l'avance : recettes typiques de la Murgia et des Pouilles, préparées simplement avec ce que le domaine a donné ce jour-là. Dites-le-nous lors de la réservation et nous organisons tout." },
-      { q: "Comment rejoindre la masseria depuis l'aéroport de Bari ?", a: "Une voiture de location est la solution la plus simple (environ 55 minutes). Un transfert privé peut être organisé : écrivez-nous à l'avance avec votre numéro de vol et nous vous ferons un devis. Aucun transport public ne dessert la masseria." },
+      { q: "Comment rejoindre la masseria depuis l'aéroport de Bari ?", a: "Une voiture de location est la solution la plus simple (environ 50 minutes). Un transfert privé peut être organisé : écrivez-nous à l'avance avec votre numéro de vol et nous vous ferons un devis. Aucun transport public ne dessert la masseria." },
       { q: "Avez-vous le Wi-Fi ?", a: "Oui, partout sauf à la piscine. La connexion est assez rapide pour les appels vidéo." },
     ],
     trust: [
@@ -197,7 +197,7 @@ export const book: Record<"en" | "it" | "fr" | "de", BookContent> = {
       { q: "Sind Kinder willkommen?", a: "Kinder über 12 Jahre sind in allen Zimmern willkommen. Die Family Suite und die Family Suite Masseria nehmen auch jüngere Kinder auf. Kinderbetten stellen wir auf Anfrage bereit. Ein Kinderprogramm haben wir nicht, aber der Innenhof, der Olivenhain und die Tiere des Hofes übernehmen das meist von selbst." },
       { q: "Gibt es einen Pool?", a: "Ja: einen Außenpool im Olivenhain hinter der Masseria. Geöffnet von Mitte Mai bis Ende September. Sonnenliegen, Schatten und die einzige WLAN-freie Zone auf dem Gelände." },
       { q: "Gibt es ein Abendessen?", a: "Auf Anfrage. Die Küche öffnet abends, wenn wir rechtzeitig Bescheid wissen: typische Rezepte aus der Murgia und aus Apulien, schlicht zubereitet mit dem, was das Gut an diesem Tag hervorgebracht hat. Sagen Sie es uns bei der Buchung, und wir organisieren alles." },
-      { q: "Wie erreiche ich die Masseria vom Flughafen Bari?", a: "Am einfachsten mit einem Mietwagen (etwa 55 Minuten). Ein privater Transfer lässt sich organisieren: Schreiben Sie uns vorab Ihre Flugnummer, und wir erstellen Ihnen ein Angebot. Öffentliche Verkehrsmittel fahren nicht bis zur Masseria." },
+      { q: "Wie erreiche ich die Masseria vom Flughafen Bari?", a: "Am einfachsten mit einem Mietwagen (etwa 50 Minuten). Ein privater Transfer lässt sich organisieren: Schreiben Sie uns vorab Ihre Flugnummer, und wir erstellen Ihnen ein Angebot. Öffentliche Verkehrsmittel fahren nicht bis zur Masseria." },
       { q: "Gibt es WLAN?", a: "Ja, überall außer am Pool. Die Verbindung ist schnell genug für Videoanrufe." },
     ],
     trust: [

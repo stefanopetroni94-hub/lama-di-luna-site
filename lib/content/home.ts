@@ -87,7 +87,7 @@ export const home: Record<Locale, HomeContent> = {
     experiencesCta: "Discover experiences",
     whereLabel: "Where We Are",
     mapText: [
-      "Lama di Luna sits at the border of the Alta Murgia National Park, in Contrada Lama di Luna near Andria — twenty minutes from Castel del Monte, fifty-five from Bari airport, and half an hour from the Adriatic coast. An ideal base for visiting Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello and the long Pugliese coast.",
+      "Lama di Luna sits at the border of the Alta Murgia National Park, in Contrada Lama di Luna near Andria — twenty minutes from Castel del Monte, fifty from Bari airport, and half an hour from the Adriatic coast. An ideal base for visiting Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello and the long Pugliese coast.",
     ],
     mapCta: "How to reach us",
     newsletterText: "Subscribe to our newsletter to stay close to the masseria.",
@@ -143,7 +143,7 @@ export const home: Record<Locale, HomeContent> = {
     experiencesCta: "Scopri le esperienze",
     whereLabel: "Dove Siamo",
     mapText: [
-      "Lama di Luna sorge al confine con il Parco Nazionale dell'Alta Murgia, in Contrada Lama di Luna vicino Andria — venti minuti da Castel del Monte, cinquantacinque dall'aeroporto di Bari, mezz'ora dalla costa adriatica.",
+      "Lama di Luna sorge al confine con il Parco Nazionale dell'Alta Murgia, in Contrada Lama di Luna vicino Andria — venti minuti da Castel del Monte, cinquanta dall'aeroporto di Bari, mezz'ora dalla costa adriatica.",
       "Una base ideale per Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello e la lunga costa pugliese.",
     ],
     mapCta: "Come raggiungerci",
@@ -200,7 +200,7 @@ export const home: Record<Locale, HomeContent> = {
     experiencesCta: "Découvrez les expériences",
     whereLabel: "Où nous trouver",
     mapText: [
-      "Lama di Luna se trouve aux portes du Parc national de l'Alta Murgia, dans la Contrada Lama di Luna près d'Andria, à vingt minutes de Castel del Monte, cinquante-cinq de l'aéroport de Bari et une demi-heure de la côte adriatique. Une base idéale pour visiter Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello et la longue côte des Pouilles.",
+      "Lama di Luna se trouve aux portes du Parc national de l'Alta Murgia, dans la Contrada Lama di Luna près d'Andria, à vingt minutes de Castel del Monte, cinquante de l'aéroport de Bari et une demi-heure de la côte adriatique. Une base idéale pour visiter Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello et la longue côte des Pouilles.",
     ],
     mapCta: "Comment venir",
     newsletterText: "Abonnez-vous à notre newsletter pour rester proche de la masseria.",
@@ -256,7 +256,7 @@ export const home: Record<Locale, HomeContent> = {
     experiencesCta: "Erlebnisse entdecken",
     whereLabel: "Wo wir sind",
     mapText: [
-      "Lama di Luna liegt am Rand des Nationalparks Alta Murgia, in der Contrada Lama di Luna bei Andria: zwanzig Minuten von Castel del Monte, fünfundfünfzig vom Flughafen Bari und eine halbe Stunde von der Adriaküste entfernt. Ein idealer Ausgangspunkt für Ausflüge nach Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello und an die lange Küste Apuliens.",
+      "Lama di Luna liegt am Rand des Nationalparks Alta Murgia, in der Contrada Lama di Luna bei Andria: zwanzig Minuten von Castel del Monte, fünfzig vom Flughafen Bari und eine halbe Stunde von der Adriaküste entfernt. Ein idealer Ausgangspunkt für Ausflüge nach Castel del Monte, Trani, Matera, Polignano a Mare, Alberobello und an die lange Küste Apuliens.",
     ],
     mapCta: "Anreise",
     newsletterText: "Abonnieren Sie unseren Newsletter, um der Masseria nahe zu bleiben.",
