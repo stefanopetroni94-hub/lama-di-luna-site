@@ -44,25 +44,3 @@ export function pageMetadata(lang: Locale, path: string, name?: string): Metadat
     ...(image ? { twitter: { card: "summary_large_image" as const, title, description, images: [image] } } : {}),
   }
 }
-
-// schema.org Hotel, on the home page. Facts from the old site's contact page.
-export function hotelSchema(lang: Locale) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Hotel",
-    name: BRAND,
-    url: `${SITE_URL}/${lang}`,
-    description: HOME_DESCRIPTION(lang),
-    email: "info@lamadiluna.com",
-    telephone: "+39 0883569505",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Contrada Lama di Luna, SN, Frazione Montegrosso",
-      addressLocality: "Andria",
-      postalCode: "76123",
-      addressRegion: "BT",
-      addressCountry: "IT",
-    },
-    sameAs: ["https://www.instagram.com/lamadiluna/", "https://www.facebook.com/LamaDiLunaBiomasseria/"],
-  }
-}

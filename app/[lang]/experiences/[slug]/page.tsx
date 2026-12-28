@@ -1,6 +1,7 @@
 import Link from "next/link"
 import type { CSSProperties } from "react"
 import { notFound } from "next/navigation"
+import { PageSchema } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { Scopri } from "@/components/scopri"
@@ -54,6 +55,7 @@ export default async function ExperienceDetailPage({
 
   return (
     <>
+      <PageSchema lang={lang} path={`experiences/${slug}`} name={all[index]?.name} />
       <SiteNav locale={lang} variant="overlay" />
 
       <section className="exp-hero exp-hero--detail" style={heroStyle}>

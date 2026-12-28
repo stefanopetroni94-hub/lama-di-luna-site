@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { experiences, type ExpCard } from "@/lib/content/experiences"
@@ -45,6 +46,7 @@ export default async function ExperiencesPage({ params }: { params: Promise<{ la
 
   return (
     <>
+      <PageSchema lang={lang} path="experiences" />
       <SiteNav locale={lang} variant="solid" />
       <BackLink href={`/${lang}`} label={HOME[lang]} />
 

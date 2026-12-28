@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
@@ -59,6 +60,7 @@ const joined = (s: string) => s.replace(/ (?=[:;?!]|m²)/g, " ")
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
     <>
+      <PageSchema lang={lang} path="stay" />
       {parts.map((p, i) =>
         typeof p === "string" ? (
           <span key={i}>{joined(p)}</span>
@@ -105,29 +107,8 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
   const description = typeof meta.description === "string" ? meta.description : ""
   const og = OG_IMAGES["stay"]
 
-  // Name, address and rooms, the same as the whole masseria page.
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "LodgingBusiness",
-    name: "Lama di Luna Biomasseria",
-    url: `${SITE_URL}/${lang}/stay`,
-    description,
-    ...(og ? { image: `${SITE_URL}${og}` } : {}),
-    numberOfRooms: 11,
-    telephone: "+39 0883569505",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Contrada Lama di Luna, SN, Frazione Montegrosso",
-      addressLocality: "Andria",
-      postalCode: "76123",
-      addressRegion: "BT",
-      addressCountry: "IT",
-    },
-  }
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 

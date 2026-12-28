@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
@@ -31,6 +32,7 @@ const joined = (s: string) => s.replace(/ (?=:)/g, "\u00a0")
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
     <>
+      <PageSchema lang={lang} path="retreats" />
       {parts.map((p, i) =>
         typeof p === "string" ? (
           <span key={i}>{joined(p)}</span>

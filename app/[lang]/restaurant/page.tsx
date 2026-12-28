@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { FilmCredit } from "@/components/film-credit"
@@ -25,6 +26,7 @@ export default async function RestaurantPage({ params }: { params: Promise<{ lan
 
   return (
     <>
+      <PageSchema lang={lang} path="restaurant" />
       <SiteNav locale={lang} variant="solid" />
       <BackLink href={`/${lang}`} label={HOME[lang]} />
 

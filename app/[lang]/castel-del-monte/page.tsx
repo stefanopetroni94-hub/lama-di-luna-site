@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
@@ -69,6 +70,7 @@ const joined = (s: string) => s.replace(/ (?=[:;?!]|m²)/g, " ")
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
     <>
+      <PageSchema lang={lang} path="castel-del-monte" />
       {parts.map((p, i) =>
         typeof p === "string" ? (
           <span key={i}>{joined(p)}</span>
@@ -105,22 +107,6 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "LodgingBusiness",
-        name: "Lama di Luna Biomasseria",
-        url,
-        description,
-        ...(og ? { image: `${SITE_URL}${og}` } : {}),
-        numberOfRooms: 11,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Contrada Lama di Luna, SN, Frazione Montegrosso",
-          addressLocality: "Andria",
-          postalCode: "76123",
-          addressRegion: "BT",
-          addressCountry: "IT",
-        },
-      },
       {
         "@type": "FAQPage",
         mainEntity: c.questions.map((x) => ({

@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
@@ -23,6 +24,7 @@ export default async function FarmPage({ params }: { params: Promise<{ lang: str
 
   return (
     <>
+      <PageSchema lang={lang} path="farm" />
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 

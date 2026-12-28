@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { QuickSearch } from "@/components/quick-search"
@@ -45,6 +46,7 @@ export default async function RoomsPage({ params }: { params: Promise<{ lang: st
 
   return (
     <>
+      <PageSchema lang={lang} path="rooms" extra={rooms[lang].list.map((r) => hotelRoom(lang, r.slug)).filter((x): x is NonNullable<typeof x> => x !== null)} />
       <SiteNav locale={lang} variant="solid" />
       <BackLink href={`/${lang}`} label={HOME[lang]} />
 

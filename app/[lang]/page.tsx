@@ -15,7 +15,8 @@ import { wholeMasseria } from "@/lib/content/whole-masseria"
 import { RoomPhotos } from "@/components/room-photos"
 import { book } from "@/lib/content/book"
 import type { Metadata } from "next"
-import { hotelSchema, pageMetadata } from "@/lib/seo"
+import { pageMetadata } from "@/lib/seo"
+import { HomeSchema } from "@/lib/schema"
 
 // photos in a room's gallery that are the same picture as the cover shown on the home page (under another file name),
 // so they are left out of the swipe on the phone
@@ -59,7 +60,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hotelSchema(lang)) }} />
+      <HomeSchema lang={lang} />
       <SiteNav locale={lang} variant="overlay" />
 
       <section className="hero hero--home">

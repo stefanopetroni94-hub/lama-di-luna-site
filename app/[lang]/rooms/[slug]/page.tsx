@@ -1,6 +1,7 @@
 import { LazyPic } from "@/components/lazy-pic"
 import { notFound } from "next/navigation"
 import { BackLink } from "@/components/back-link"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { QuickSearch } from "@/components/quick-search"
@@ -64,6 +65,7 @@ export default async function RoomDetailPage({
 
   return (
     <>
+      <PageSchema lang={lang} path={`rooms/${slug}`} name={room.name} extra={[hotelRoom(lang, slug)].filter((x): x is NonNullable<typeof x> => x !== null)} />
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}/rooms`} label={menu[lang].find((m) => m.slug === "rooms")?.label ?? menu[lang][1].label} tone="light" />
 

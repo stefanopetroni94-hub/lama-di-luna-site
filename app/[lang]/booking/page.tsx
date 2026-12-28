@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
@@ -34,6 +35,7 @@ export default async function BookingPage({
 
   return (
     <>
+      <PageSchema lang={lang} path="booking" />
       <SiteNav locale={lang} variant="solid" />
       <BackLink href={`/${lang}`} label={HOME[lang]} />
 

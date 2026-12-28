@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { foundUs } from "@/lib/content/found-us"
@@ -29,6 +30,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
 
   return (
     <>
+      <PageSchema lang={lang} path="contact" />
       <SiteNav locale={lang} variant="solid" />
       <BackLink href={`/${lang}`} label={HOME[lang]} />
 

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import Link from "next/link"
@@ -92,6 +93,7 @@ export default async function StoryPage({ params }: { params: Promise<{ lang: st
 
   return (
     <>
+      <PageSchema lang={lang} path="story" />
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
