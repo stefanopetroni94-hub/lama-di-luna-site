@@ -9,6 +9,8 @@ import { RetreatForm } from "@/components/retreat-form"
 import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
+import { Scopri } from "@/components/scopri"
+import { retreats } from "@/lib/content/retreats"
 import { OG_IMAGES } from "@/lib/og-images"
 
 // The page for a family or a group of friends who want the whole masseria. One address in every language.
@@ -206,6 +208,9 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
             <p>
               <Parts parts={c.aroundText} lang={lang} />
             </p>
+            <div>
+              <Scopri href={`/${lang}/retreats`}>{retreats[lang].linkFromWhole}</Scopri>
+            </div>
           </div>
         </div>
       </section>

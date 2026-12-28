@@ -192,20 +192,20 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   },
   retreats: {
     en: {
-      title: "Yoga & Wellness Retreats in Puglia | Lama di Luna",
-      description: "Take the whole masseria for a yoga, wellness or company retreat or a family gathering: eleven rooms for up to 27 people, with the pool and the refectory.",
+      title: "Host a Yoga Retreat in Puglia, Whole Masseria | Lama di Luna",
+      description: "Host your yoga, wellness or company retreat in Puglia: the whole masseria for your group, 11 rooms for up to 27 people, a yoga room with heated floor, a pool.",
     },
     it: {
-      title: "Ritiri yoga e benessere in Puglia | Lama di Luna",
-      description: "Riserva l'intera masseria per un ritiro yoga, benessere o aziendale o per la famiglia: undici camere fino a 27 persone, con piscina e refettorio.",
+      title: "Ritiro yoga in Puglia, masseria in esclusiva | Lama di Luna",
+      description: "Organizza il tuo ritiro in Puglia: l'intera masseria per il tuo gruppo, 11 camere per 27 persone, sala yoga del 1700 con pavimento riscaldato e piscina.",
     },
     fr: {
-      title: "Retraites yoga et bien-être, Pouilles | Lama di Luna",
-      description: "Toute la masseria pour une retraite de yoga ou d'entreprise, ou une réunion de famille : onze chambres jusqu'à 27 personnes, piscine et réfectoire.",
+      title: "Organiser une retraite de yoga dans les Pouilles | Lama di Luna",
+      description: "Organisez votre retraite dans les Pouilles : toute la masseria pour votre groupe, 11 chambres jusqu'à 27 personnes, salle de yoga au sol chauffant, piscine.",
     },
     de: {
-      title: "Yoga & Wellness Retreats in Apulien | Lama di Luna",
-      description: "Die ganze Masseria für Yoga, Wellness, Firmenretreats oder Familientreffen: elf Zimmer für bis zu 27 Personen, mit Pool und Refektorium ganz für Sie.",
+      title: "Yoga-Retreat in Apulien, ganze Masseria | Lama di Luna",
+      description: "Ihr Retreat in Apulien: die ganze Masseria für Ihre Gruppe, 11 Zimmer für bis zu 27 Personen, Yogaraum mit Fußbodenheizung und Pool.",
     },
   },
   stay: {
