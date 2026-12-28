@@ -8,10 +8,11 @@ import { STAT_EVENT, type Stat } from "@/lib/stat"
 
 // Counts visits without cookies and without personal details. Nothing is stored on the visitor's device:
 // the visit number lives only while the page is open. Refusing "Statistics" in the cookie panel switches it off.
-// Everything goes to our own address, /_ld/e, and never what a visitor types.
-const ENDPOINT = "/_ld/e"
+// Everything goes to our own address, ld.lamadiluna.com, and never what a visitor types.
+const ENDPOINT = "https://ld.lamadiluna.com/e"
 const CONSENT_KEY = "ldl-cookie-consent"
 const STAFF_KEY = "ldl-staff"
+const STAFF_WORD = "murgia-7f3k9"
 
 const ENGINE_STEPS: Record<string, string> = {
   view_item_list: "booking_rooms_seen",
@@ -24,13 +25,23 @@ type Landing = { v: string; r: string; u: { s: string; m: string; c: string } }
 let landing: Landing | null = null
 let load = 0
 
+// Only the name of the site someone came from, never the full address.
+function cameFrom() {
+  try {
+    const u = new URL(document.referrer)
+    return `${u.protocol}//${u.hostname}/`
+  } catch {
+    return ""
+  }
+}
+
 function visit(): Landing {
   if (landing) return landing
   const q = new URLSearchParams(window.location.search)
   const id = Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("")
   landing = {
     v: id,
-    r: document.referrer,
+    r: cameFrom(),
     u: { s: q.get("utm_source") ?? "", m: q.get("utm_medium") ?? "", c: q.get("utm_campaign") ?? "" },
   }
   return landing
@@ -82,10 +93,10 @@ export function SiteStats() {
 
   // Each page: seen, 10 seconds of attention, half read, read to the end, time spent.
   useEffect(() => {
-    // ?staff=1 marks this device as ours, ?staff=0 undoes it, so our own visits are left out of the numbers.
+    // ?staff=<the word above> marks this device as ours, ?staff=0 undoes it, so our own visits are left out of the numbers.
     const staff = new URLSearchParams(window.location.search).get("staff")
     try {
-      if (staff === "1") window.localStorage.setItem(STAFF_KEY, "1")
+      if (staff === STAFF_WORD) window.localStorage.setItem(STAFF_KEY, "1")
       if (staff === "0") window.localStorage.removeItem(STAFF_KEY)
     } catch {}
 
@@ -122,11 +133,13 @@ export function SiteStats() {
     }
     window.addEventListener("scroll", onScroll, { passive: true })
     document.addEventListener("visibilitychange", onHide)
+    window.addEventListener("pagehide", leave) // Safari on iPhone, tab closed
     return () => {
       leave()
       window.clearInterval(tick)
       window.removeEventListener("scroll", onScroll)
       document.removeEventListener("visibilitychange", onHide)
+      window.removeEventListener("pagehide", leave)
     }
   }, [pathname])
 
@@ -167,8 +180,9 @@ export function SiteStats() {
     // The booking engine tells the page around it about each step (Amenitiz article 674383).
     const onEngine = (e: MessageEvent) => {
       if (e.origin !== engineOrigin || e.data?.source !== "amenitiz-booking-engine") return
-      const step = ENGINE_STEPS[String(e.data.event ?? e.data.name ?? e.data.type ?? "")]
-      if (!step) return
+      const key = String(e.data.event ?? e.data.name ?? e.data.type ?? "")
+      if (!Object.hasOwn(ENGINE_STEPS, key)) return
+      const step = ENGINE_STEPS[key]
       const box = e.data.ecommerce ?? e.data.data?.ecommerce ?? e.data.data ?? e.data.payload ?? e.data
       if (step !== "booking_paid") return send(step)
       send(step, {
@@ -179,17 +193,25 @@ export function SiteStats() {
       })
     }
 
-    document.addEventListener("click", onClick, true)
+    // counting must never disturb the page
+    const safe = <T,>(f: (e: T) => void) => (e: T) => {
+      try {
+        f(e)
+      } catch {}
+    }
+    const click = safe(onClick)
+    const engine = safe(onEngine)
+    document.addEventListener("click", click, true)
     document.addEventListener("focusin", onFocus)
     window.addEventListener(OPEN_BOOKING_EVENT, onBooking)
     window.addEventListener(STAT_EVENT, onStat)
-    window.addEventListener("message", onEngine)
+    window.addEventListener("message", engine)
     return () => {
-      document.removeEventListener("click", onClick, true)
+      document.removeEventListener("click", click, true)
       document.removeEventListener("focusin", onFocus)
       window.removeEventListener(OPEN_BOOKING_EVENT, onBooking)
       window.removeEventListener(STAT_EVENT, onStat)
-      window.removeEventListener("message", onEngine)
+      window.removeEventListener("message", engine)
     }
   }, [])
 
