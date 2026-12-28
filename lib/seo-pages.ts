@@ -21,7 +21,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     },
     de: {
       title: "Masseria Puglia: Hotel, Agrotourismus Lama di Luna",
-      description: "Eine Bio Masseria im Norden Apuliens: 11 Zimmer, Olivenhaine und Weinberge, Abendessen in Die Veranda und ein Pool mit Blick auf die Olivenfelder.",
+      description: "Eine biologische Masseria im Norden Apuliens: 11 Zimmer, Olivenhaine, Abendessen im Restaurant Die Veranda und ein Pool mit Blick auf die Olivenfelder.",
     },
   },
   rooms: {
@@ -75,7 +75,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     },
     de: {
       title: "Aktiver Biobauernhof in Apulien | Lama di Luna",
-      description: "Ein Biobauernhof mit Oliven und Mandelhainen, Weinbergen und Kirschgärten am Rand des Nationalparks Alta Murgia, geführt von der Familie Petroni.",
+      description: "Ein Biobauernhof mit Olivenhainen, Mandelhainen, Weinbergen und Kirschgärten am Rand des Nationalparks Alta Murgia, geführt von der Familie Petroni.",
     },
   },
   story: {
@@ -197,11 +197,11 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     },
     it: {
       title: "Ritiri yoga e benessere in Puglia | Lama di Luna",
-      description: "Riserva l'intera masseria per un ritiro yoga, benessere o aziendale o per una riunione di famiglia: undici camere per 27 persone, con piscina e refettorio.",
+      description: "Riserva l'intera masseria per un ritiro yoga, benessere o aziendale o per la famiglia: undici camere fino a 27 persone, con piscina e refettorio.",
     },
     fr: {
       title: "Retraites yoga et bien-être, Pouilles | Lama di Luna",
-      description: "Toute la masseria pour une retraite de yoga ou d'entreprise, ou une réunion de famille : onze chambres pour 27 personnes, avec la piscine et le réfectoire.",
+      description: "Toute la masseria pour une retraite de yoga ou d'entreprise, ou une réunion de famille : onze chambres jusqu'à 27 personnes, piscine et réfectoire.",
     },
     de: {
       title: "Yoga & Wellness Retreats in Apulien | Lama di Luna",
@@ -230,7 +230,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     en: { title: "Family Suite Masseria with Private Sauna | Lama di Luna", description: "Large stone rooms with two separate bedrooms, a jacuzzi bathtub, an open fireplace and a private sauna. Sleeps 4, 50 m²." },
     it: { title: "Family Suite Masseria con sauna privata | Lama di Luna", description: "Ampie camere di pietra con due camere da letto separate, vasca idromassaggio, camino aperto e sauna privata. Per 4 persone, 50 m²." },
     fr: { title: "Family Suite Masseria avec sauna privé | Lama di Luna", description: "De grandes pièces de pierre avec deux chambres séparées, baignoire jacuzzi, cheminée ouverte et sauna privé. Pour 4 personnes, 50 m²." },
-    de: { title: "Family Suite Masseria mit privater Sauna | Lama di Luna", description: "Große Räume aus Stein mit zwei getrennten Schlafzimmern, Jacuzzi Badewanne, offenem Kamin und privater Sauna. Für 4 Personen, 50 m²." },
+    de: { title: "Family Suite Masseria mit privater Sauna | Lama di Luna", description: "Große Räume aus Stein mit zwei getrennten Schlafzimmern, Whirlpoolbadewanne, offenem Kamin und privater Sauna. Für 4 Personen, 50 m²." },
   },
   "rooms/suite-deluxe-masseria": {
     en: { title: "Suite Deluxe Masseria with Mini Pool | Lama di Luna", description: "A mini pool in the room, a private hammam in a cave, a vaulted stone ceiling and a panoramic terrace over the olive groves. Sleeps 3, 60 m²." },
@@ -242,13 +242,13 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     en: { description: "A tour of the farm from irrigation to harvest, with the olive varieties grown here, ending on the veranda with a tasting of our extra virgin oils." },
     it: { description: "Un tour dell'azienda dall'irrigazione alla raccolta, con le varietà di olivo coltivate qui, e sulla veranda la degustazione dei nostri oli extravergine." },
     fr: { description: "Une visite de la ferme, de l'irrigation à la récolte, avec les variétés d'oliviers d'ici, et sur la véranda une dégustation de nos huiles extra vierges." },
-    de: { description: "Eine Führung über den Hof, von der Bewässerung bis zur Ernte, mit den Olivensorten des Gutes, und auf der Veranda eine Verkostung unserer Olivenöle extra." },
+    de: { description: "Eine Führung über den Hof, von der Bewässerung bis zur Ernte, mit den Olivensorten des Gutes, und auf der Veranda eine Verkostung nativer Olivenöle extra." },
   },
   "experiences/cooking-class": {
     en: { description: "An hour with our cooks making orecchiette, strascinati and cavatelli by hand, then eating them with a sauce of the estate's organic tomatoes." },
-    it: { description: "Un'ora con le nostre cuoche per fare a mano orecchiette, strascinati e cavatelli, poi da mangiare con il sugo dei pomodori biologici dell'orto." },
+    it: { description: "Un'ora con le nostre cuoche per fare a mano orecchiette, strascinati e cavatelli, da mangiare poi con il sugo dei pomodori biologici dell'orto." },
     fr: { description: "Une heure avec nos cuisinières pour faire à la main orecchiette, strascinati et cavatelli, puis les goûter avec une sauce de tomates bio du potager." },
-    de: { description: "Eine Stunde mit unseren Köchinnen: Orecchiette, Strascinati und Cavatelli von Hand formen und mit einer Sauce aus den Bio Tomaten unseres Gartens essen." },
+    de: { description: "Eine Stunde mit unseren Köchinnen: Orecchiette, Strascinati und Cavatelli von Hand formen und mit einer Sauce aus den Biotomaten unseres Gartens essen." },
   },
   "experiences/massages": {
     en: { description: "On request, a relaxing or energising massage of one hour in a quiet corner of the masseria, given by a massage therapist who comes to Lama di Luna." },
@@ -257,10 +257,10 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     de: { description: "Auf Anfrage eine entspannende oder belebende Massage von einer Stunde in einer ruhigen Ecke der Masseria, im Voraus zu buchen bei Lama di Luna." },
   },
   "experiences/bicycle-ride": {
-    en: { description: "Pedal bicycles for our guests: ride the small roads of the estate, the olive rows of the Andria plain or the quiet road toward Castel del Monte." },
-    it: { description: "Biciclette a pedali per gli ospiti: le stradine della tenuta, i filari d'ulivo della piana di Andria o la strada poco trafficata verso Castel del Monte." },
-    fr: { description: "Des vélos pour les hôtes : les petits chemins du domaine, les rangs d'oliviers de la plaine d'Andria ou la route peu fréquentée vers Castel del Monte." },
-    de: { description: "Fahrräder für unsere Gäste: auf den kleinen Wegen des Gutes, zwischen den Olivenreihen bei Andria oder auf der ruhigen Straße nach Castel del Monte." },
+    en: { description: "Pedal bicycles to rent for our guests: ride the small roads of the estate, the olive rows of the Andria plain or the quiet road toward Castel del Monte." },
+    it: { description: "Biciclette a noleggio per gli ospiti: le stradine della tenuta, i filari d'ulivo della piana di Andria o la strada poco trafficata verso Castel del Monte." },
+    fr: { description: "Des vélos à louer pour les hôtes : les chemins du domaine, les rangs d'oliviers de la plaine d'Andria ou la route peu fréquentée vers Castel del Monte." },
+    de: { description: "Fahrräder zum Mieten für Gäste: auf den kleinen Wegen des Gutes, zwischen den Olivenreihen bei Andria oder auf der ruhigen Straße nach Castel del Monte." },
   },
   "experiences/cinema-room": {
     en: { description: "A cinema room with over 900 DVDs of classic Italian and international films in an old bookcase, for guests staying at the masseria." },
@@ -270,20 +270,20 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   },
   "experiences/yoga": {
     en: { description: "Yoga in the indoor room with a heated floor or on the grass by the pool. Mats and equipment provided, on your own or with a teacher." },
-    it: { description: "Yoga nella sala interna con pavimento riscaldato o sul prato accanto alla piscina. Tappetini e attrezzatura inclusi, da soli o con un'insegnante." },
-    fr: { description: "Du yoga dans la salle intérieure au sol chauffé ou sur l'herbe près de la piscine. Tapis et matériel fournis, seul ou avec une enseignante." },
+    it: { description: "Yoga nella sala interna con pavimento riscaldato o sul prato accanto alla piscina. Tappetini e attrezzatura inclusi, da soli o con un maestro." },
+    fr: { description: "Du yoga dans la salle intérieure au sol chauffé ou sur l'herbe près de la piscine. Tapis et matériel fournis, seul ou avec un professeur." },
     de: { description: "Yoga im Innenraum mit beheiztem Boden oder auf dem Rasen am Pool. Matten und Zubehör sind vorhanden, allein oder mit einer Lehrerin." },
   },
   "experiences/infinity-pool": {
     en: { description: "A salt water infinity pool shaped like a lake, with sun loungers and a lawn, looking out over the olive trees of Andria. For guests staying overnight." },
     it: { description: "Una piscina a sfioro a forma di lago, con acqua salata, lettini e prato, affacciata sugli olivi monumentali di Andria. Per gli ospiti che pernottano." },
-    fr: { description: "Une piscine à débordement en forme de lac, à l'eau salée, avec transats et pelouse, face aux oliviers monumentaux d'Andria. Pour les hôtes de la nuit." },
+    fr: { description: "Une piscine à débordement en forme de lac, à l'eau salée, avec transats et pelouse, face aux oliviers d'Andria. Réservée aux hôtes qui dorment sur place." },
     de: { description: "Ein Infinity Pool in Form eines Sees mit Salzwasser, Liegen und Rasen, mit Blick auf die monumentalen Olivenbäume von Andria. Für Übernachtungsgäste." },
   },
   "experiences/estate-walk": {
     en: { description: "Walk the small roads between olive groves, vineyards and almond groves, or out into the National Park, among foxes, hawks and the flowers of spring." },
     it: { description: "Si cammina sulle stradine tra uliveti, vigneti e mandorleti, o nel Parco Nazionale, tra volpi, falchi e i fiori di primavera della Murgia." },
-    fr: { description: "Promenez vous sur les petits chemins entre oliveraies, vignes et amanderaies, ou dans le Parc national, parmi renards, buses et fleurs de printemps." },
+    fr: { description: "On se promène sur les petits chemins entre oliveraies, vignes et amanderaies, ou dans le Parc national, parmi renards, buses et fleurs de printemps." },
     de: { description: "Spazieren Sie auf kleinen Wegen zwischen Olivenhainen, Weinbergen und Mandelhainen oder im Nationalpark, vorbei an Füchsen, Bussarden und Frühlingsblumen." },
   },
   "experiences/golf": {
@@ -302,6 +302,6 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     en: { description: "Rides on gentle horses through holm oak and pine woods in the Alta Murgia National Park, with riding stables nearby. Children are welcome." },
     it: { description: "Passeggiate su cavalli docili tra lecci e pinete nel Parco Nazionale dell'Alta Murgia, con maneggi vicini. I bambini sono i benvenuti." },
     fr: { description: "Des balades sur des chevaux doux dans les bois de chênes verts et de pins du Parc national de l'Alta Murgia, avec des centres équestres proches." },
-    de: { description: "Ausritte auf sanften Pferden durch Steineichen und Pinienwälder im Nationalpark Alta Murgia, mit Reitställen in der Nähe. Kinder sind willkommen." },
+    de: { description: "Ausritte auf sanften Pferden durch Steineichenwälder und Pinienwälder im Nationalpark Alta Murgia, mit Reitställen in der Nähe. Kinder sind willkommen." },
   },
 }

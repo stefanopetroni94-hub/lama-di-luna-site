@@ -13,7 +13,9 @@ const require = createRequire(import.meta.url)
 const sharpDir = readdirSync("node_modules/.pnpm").find((d) => d.startsWith("sharp@"))
 const sharp = require(join(process.cwd(), "node_modules/.pnpm", sharpDir, "node_modules/sharp"))
 
-const POOL = process.env.POOL_SOURCE || "/Users/stefano/.cache/lama-wt/pool-src.jpg" // the infinity pool photo is hosted outside the repo
+// the infinity pool photo is hosted outside the repo: this is the address the site itself uses for it (IMG.wine in lib/content/experiences.ts)
+const POOL_URL = "https://res.cloudinary.com/amenitiz/image/upload/w_1200,q_auto:best,f_auto,c_fill/v1748365479/bao85el3tzzrazwmnjtl.jpg"
+const POOL = process.env.POOL_SOURCE || Buffer.from(await (await fetch(POOL_URL)).arrayBuffer())
 const W = (f) => `/whatsapp/${f}.jpg`
 const HOME_PIC = "/lamadiluna-courtyard-stars.jpg"
 
@@ -80,11 +82,11 @@ for (const [page, src] of Object.entries(PAGES)) {
   for (const w of widths) {
     await sharp(join("public", src)).rotate().resize({ width: w }).webp({ quality: 74, effort: 6 }).toFile(`public${base}-${w}.webp`)
   }
-  heroes[src] = { base, widths: [...new Set(widths)] }
+  heroes[src] = { base, widths: [...new Set(widths)], ratio: Math.round((meta.width / meta.height) * 1000) / 1000 }
 }
 writeFileSync(
   "lib/room-hero-images.ts",
-  `// Written by scripts/make-images.mjs. Big photo of a room page to the widths of its webp copies (public/rooms/hero).\nexport const ROOM_HERO_IMAGES: Record<string, { base: string; widths: number[] }> = ${JSON.stringify(heroes, null, 2)}\n`,
+  `// Written by scripts/make-images.mjs. Big photo of a room page to the widths of its webp copies (public/rooms/hero) and its width / height.\nexport const ROOM_HERO_IMAGES: Record<string, { base: string; widths: number[]; ratio: number }> = ${JSON.stringify(heroes, null, 2)}\n`,
 )
 // The other photos of the room pages (the grid under the text): one 1280 wide copy each.
 const galleries = readFileSync("lib/content/rooms.ts", "utf8").match(/gallery: \[[^\]]*\]/g) ?? []
