@@ -15,6 +15,9 @@ const langOf = (path) => (path.startsWith("fr/") ? "fr" : path.startsWith("it/")
 const pages = {
   // old path: new path
   "": "/en",
+  // Old home page files. Straight to /en, because / itself is only another hop to /en.
+  "index.html": "/en",
+  "index2.html": "/en",
   rooms: "/en/rooms",
   "it/camere": "/it/rooms",
   "fr/chambres": "/fr/rooms",
