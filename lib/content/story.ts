@@ -47,7 +47,7 @@ export const story: Record<Locale, StoryContent> = {
     heroEyebrow: "The Story",
     statementTitle: "An 18th-century masseria, restored with bioarchitecture while preserving the history of the estate",
     statementBody: [
-      "Lama di Luna sits in the heart of the Alta Murgia National Park. Its name means Valley of the Moon — lama for valley, luna for moon and fertility. The masseria grew over two centuries, from the late 1700s to the late 1800s, and was restored between 2000 and 2003 with mortar, lime, and the same red earth that gave the surrounding fields their colour. What the masseria looks like today is not a reconstruction. It is what was already here, kept honest.",
+      "Lama di Luna sits on the edge of the Alta Murgia National Park. Its name means Valley of the Moon — lama for valley, luna for moon and fertility. The masseria grew over two centuries, from the late 1700s to the late 1800s, and was restored between 2000 and 2003 with mortar, lime, and the same red earth that gave the surrounding fields their colour. What the masseria looks like today is not a reconstruction. It is what was already here, kept honest.",
     ],
     buildingLabel: "The Masseria",
     chapters: [
@@ -153,7 +153,7 @@ export const story: Record<Locale, StoryContent> = {
     heroEyebrow: "La Storia",
     statementTitle: "Una masseria del XVIII secolo, restaurata con la bioarchitettura nel rispetto della storia della tenuta",
     statementBody: [
-      "Lama di Luna sorge nel cuore del Parco Nazionale dell'Alta Murgia. Il suo nome significa Valle della Luna — lama per valle, luna per luna e fertilità. La masseria è cresciuta nell'arco di due secoli, dalla fine del Settecento alla fine dell'Ottocento, ed è stata restaurata tra il 2000 e il 2003 con calce, malta e la stessa terra rossa che ha dato il colore ai campi circostanti. Quello che la masseria è oggi non è una ricostruzione. È quello che c'era, mantenuto con onestà.",
+      "Lama di Luna sorge ai margini del Parco Nazionale dell'Alta Murgia. Il suo nome significa Valle della Luna — lama per valle, luna per luna e fertilità. La masseria è cresciuta nell'arco di due secoli, dalla fine del Settecento alla fine dell'Ottocento, ed è stata restaurata tra il 2000 e il 2003 con calce, malta e la stessa terra rossa che ha dato il colore ai campi circostanti. Quello che la masseria è oggi non è una ricostruzione. È quello che c'era, mantenuto con onestà.",
     ],
     buildingLabel: "La Masseria",
     chapters: [
@@ -259,7 +259,7 @@ export const story: Record<Locale, StoryContent> = {
     heroEyebrow: "L'Histoire",
     statementTitle: "Une masseria du XVIIIe siècle, restaurée avec la bioarchitecture dans le respect de l'histoire du domaine",
     statementBody: [
-      "Lama di Luna se trouve au cœur du Parc national de l'Alta Murgia. Son nom signifie Vallée de la Lune : lama pour vallée, luna pour la lune et la fertilité. La masseria s'est agrandie pendant deux siècles, de la fin des années 1700 à la fin des années 1800, et a été restaurée entre 2000 et 2003 avec du mortier, de la chaux et la même terre rouge qui donne leur couleur aux champs alentour. Ce qu'est la masseria aujourd'hui n'est pas une reconstruction. C'est ce qui était déjà là, préservé avec honnêteté.",
+      "Lama di Luna se trouve en bordure du Parc national de l'Alta Murgia. Son nom signifie Vallée de la Lune : lama pour vallée, luna pour la lune et la fertilité. La masseria s'est agrandie pendant deux siècles, de la fin des années 1700 à la fin des années 1800, et a été restaurée entre 2000 et 2003 avec du mortier, de la chaux et la même terre rouge qui donne leur couleur aux champs alentour. Ce qu'est la masseria aujourd'hui n'est pas une reconstruction. C'est ce qui était déjà là, préservé avec honnêteté.",
     ],
     buildingLabel: "La Masseria",
     chapters: [
@@ -365,7 +365,7 @@ export const story: Record<Locale, StoryContent> = {
     heroEyebrow: "Die Geschichte",
     statementTitle: "Eine Masseria aus dem 18. Jahrhundert, mit Baubiologie restauriert und mit Respekt vor der Geschichte des Gutes",
     statementBody: [
-      "Lama di Luna liegt im Herzen des Nationalparks Alta Murgia. Der Name bedeutet Tal des Mondes: Lama für Tal, Luna für den Mond und die Fruchtbarkeit. Die Masseria ist über zwei Jahrhunderte gewachsen, vom Ende des 18. bis zum Ende des 19. Jahrhunderts, und wurde zwischen 2000 und 2003 mit Mörtel, Kalk und derselben roten Erde restauriert, die den Feldern ringsum ihre Farbe gibt. Was die Masseria heute ist, ist keine Rekonstruktion. Es ist das, was schon da war, ehrlich bewahrt.",
+      "Lama di Luna liegt am Rand des Nationalparks Alta Murgia. Der Name bedeutet Tal des Mondes: Lama für Tal, Luna für den Mond und die Fruchtbarkeit. Die Masseria ist über zwei Jahrhunderte gewachsen, vom Ende des 18. bis zum Ende des 19. Jahrhunderts, und wurde zwischen 2000 und 2003 mit Mörtel, Kalk und derselben roten Erde restauriert, die den Feldern ringsum ihre Farbe gibt. Was die Masseria heute ist, ist keine Rekonstruktion. Es ist das, was schon da war, ehrlich bewahrt.",
     ],
     buildingLabel: "Die Masseria",
     chapters: [

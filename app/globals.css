@@ -2559,6 +2559,35 @@ footer {
 .booking-sheet-close:hover {
   opacity: 0.6;
 }
+/* one quiet line for the dead ends: no room on the dates, or more than 4 people */
+.booking-help {
+  margin-top: 1rem;
+  font-family: var(--serif);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.booking-help a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.booking-help a:hover {
+  opacity: 0.7;
+}
+.booking-sheet-help {
+  flex: none;
+  margin: 0;
+  padding: 0.6rem 2.5rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+  .booking-sheet-help {
+    padding: 0.6rem 1rem;
+  }
+}
 /* the top of the Amenitiz page (their logo and menu) is cut off */
 .booking-sheet-body {
   --crop: 130px;
@@ -4785,6 +4814,10 @@ html:has(#enquire) {
 /* ---------------- CONTACT PAGE ---------------- */
 .contact-section {
   padding: 4rem 0 6rem;
+}
+/* where the quiet booking line lands: the form title stays clear of the fixed menu bar */
+#write {
+  scroll-margin-top: 5.5rem;
 }
 .contact-grid {
   display: grid;
