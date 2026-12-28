@@ -1,5 +1,15 @@
+import { stat } from "@/lib/stat"
+
 // Shared by the contact and newsletter forms: posts to /api/lead.
 export async function sendLead(fields: Record<string, string>): Promise<boolean> {
+  const ok = await post(fields)
+  // only which form it was and whether it went through, never what was written
+  const kind = /^(WEDDING|RETREAT) ENQUIRY/.exec(fields.message ?? "")?.[1].toLowerCase() ?? fields.type ?? "contact"
+  stat(ok ? "enquiry_sent" : "enquiry_failed", { kind })
+  return ok
+}
+
+async function post(fields: Record<string, string>): Promise<boolean> {
   try {
     const res = await fetch("/api/lead", {
       method: "POST",

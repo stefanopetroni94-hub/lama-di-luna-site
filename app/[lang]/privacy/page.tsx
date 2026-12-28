@@ -39,6 +39,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         ],
       },
       {
+        title: "How we count visits",
+        body: [
+          "To understand which pages are useful we count visits ourselves, without cookies and without storing anything on your device. We record the page, the country, the type of device, the site you came from and steps such as opening the booking calendar. Your IP address is shortened before it is used and is never stored, and the daily code we use to count visitors cannot be traced back to you once the day is over. When a booking is completed, we record its number and value. We keep these records for 26 months at most, in the European Union, and use them only for statistics on this site. The legal basis is our legitimate interest in improving the site (Article 6(1)(f) GDPR). You can switch this off at any time by refusing Statistics in the cookie settings.",
+        ],
+      },
+      {
         title: "How long we keep your data",
         body: [
           "We keep your data for the time needed to answer your request and manage the related communication. If a booking follows, we keep the data required by law for accounting and tax purposes.",
@@ -78,6 +84,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         title: "Perché usiamo i tuoi dati e su quale base",
         body: [
           "Usiamo i tuoi dati solo per leggere e rispondere alla tua richiesta e per darle seguito, per esempio inviandoti informazioni su un soggiorno. La base giuridica è il tuo consenso, dato spuntando la casella prima di inviare il modulo, e la necessità di rispondere alla tua richiesta prima di un'eventuale prenotazione (art. 6, par. 1, lett. a e b del GDPR).",
+        ],
+      },
+      {
+        title: "Come contiamo le visite",
+        body: [
+          "Per capire quali pagine sono utili contiamo le visite da soli, senza cookie e senza salvare nulla sul tuo dispositivo. Registriamo la pagina, il paese, il tipo di dispositivo, il sito da cui arrivi e passaggi come l'apertura del calendario di prenotazione. Il tuo indirizzo IP viene accorciato prima dell'uso e non viene mai conservato, e il codice giornaliero con cui contiamo i visitatori non può più essere ricondotto a te una volta finita la giornata. Quando una prenotazione viene completata, ne registriamo il numero e il valore. Conserviamo questi dati per 26 mesi al massimo, nell'Unione Europea, e li usiamo solo per le statistiche di questo sito. La base giuridica è il nostro legittimo interesse a migliorare il sito (art. 6, par. 1, lett. f del GDPR). Puoi disattivare il conteggio in qualsiasi momento rifiutando le Statistiche nelle impostazioni dei cookie.",
         ],
       },
       {
@@ -123,6 +135,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         ],
       },
       {
+        title: "Comment nous comptons les visites",
+        body: [
+          "Pour comprendre quelles pages sont utiles, nous comptons les visites nous-mêmes, sans cookies et sans rien enregistrer sur votre appareil. Nous relevons la page, le pays, le type d'appareil, le site d'où vous venez et des étapes comme l'ouverture du calendrier de réservation. Votre adresse IP est raccourcie avant d'être utilisée et n'est jamais conservée, et le code quotidien qui nous sert à compter les visiteurs ne permet plus de remonter jusqu'à vous une fois la journée terminée. Lorsqu'une réservation est finalisée, nous relevons son numéro et son montant. Nous conservons ces données 26 mois au maximum, dans l'Union européenne, et uniquement pour les statistiques de ce site. La base juridique est notre intérêt légitime à améliorer le site (article 6, paragraphe 1, point f du RGPD). Vous pouvez désactiver ce comptage à tout moment en refusant les Statistiques dans les paramètres des cookies.",
+        ],
+      },
+      {
         title: "Durée de conservation",
         body: [
           "Nous conservons vos données le temps nécessaire pour répondre à votre demande et gérer les échanges qui en découlent. Si une réservation suit, nous conservons les données exigées par la loi à des fins comptables et fiscales.",
@@ -162,6 +180,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         title: "Wofür wir Ihre Daten verwenden und auf welcher Grundlage",
         body: [
           "Wir verwenden Ihre Daten nur, um Ihre Anfrage zu lesen, zu beantworten und weiter zu bearbeiten, zum Beispiel um Ihnen Informationen zu einem Aufenthalt zu senden. Rechtsgrundlage ist Ihre Einwilligung, die Sie durch das Ankreuzen des Kästchens vor dem Absenden des Formulars erteilen, sowie die Notwendigkeit, Ihre Anfrage vor einer möglichen Buchung zu beantworten (Art. 6 Abs. 1 lit. a und b DSGVO).",
+        ],
+      },
+      {
+        title: "Wie wir Besuche zählen",
+        body: [
+          "Um zu verstehen, welche Seiten nützlich sind, zählen wir die Besuche selbst, ohne Cookies und ohne etwas auf Ihrem Gerät zu speichern. Wir erfassen die Seite, das Land, die Art des Geräts, die Website, von der Sie kommen, und Schritte wie das Öffnen des Buchungskalenders. Ihre IP-Adresse wird vor der Verwendung gekürzt und nie gespeichert, und der tägliche Code, mit dem wir Besucher zählen, lässt sich nach Ende des Tages nicht mehr zu Ihnen zurückverfolgen. Wird eine Buchung abgeschlossen, erfassen wir ihre Nummer und ihren Wert. Wir bewahren diese Daten höchstens 26 Monate in der Europäischen Union auf und verwenden sie nur für die Statistik dieser Website. Rechtsgrundlage ist unser berechtigtes Interesse, die Website zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Sie können die Zählung jederzeit abschalten, indem Sie in den Cookie-Einstellungen die Statistiken ablehnen.",
         ],
       },
       {

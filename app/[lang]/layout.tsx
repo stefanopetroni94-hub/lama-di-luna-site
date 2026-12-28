@@ -5,6 +5,7 @@ import { Lora } from "next/font/google"
 import { notFound } from "next/navigation"
 import { CookieConsent } from "@/components/cookie-consent"
 import { BookingSheet } from "@/components/booking-sheet"
+import { SiteStats } from "@/components/site-stats"
 import { WhatsAppButton } from "@/components/whatsapp-button"
 import { isLocale, locales } from "@/lib/i18n"
 import "../globals.css"
@@ -59,6 +60,7 @@ export default async function LangLayout({
         <CookieConsent locale={lang} />
         <BookingSheet locale={lang} />
         <WhatsAppButton locale={lang} />
+        <SiteStats />
         {process.env.NODE_ENV === "production" && process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
