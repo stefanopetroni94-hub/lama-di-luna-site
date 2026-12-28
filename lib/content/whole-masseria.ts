@@ -84,7 +84,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     ],
     enquireTitle: "Reserve the whole masseria",
     enquireText: "To reserve the whole masseria, tell us your dates, how many of you there are and the kind of gathering you have in mind.",
-    linkFromRetreats: "Reserve the whole masseria",
+    linkFromRetreats: "The whole masseria for families and friends",
     linkFromRooms: "Reserve the whole masseria, with all the rooms",
   },
   it: {
@@ -136,7 +136,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     ],
     enquireTitle: "Riserva l'intera masseria",
     enquireText: "Per avere la masseria in esclusiva, indicaci le date, quante persone siete e per quale occasione vi ritrovate.",
-    linkFromRetreats: "Riserva l'intera masseria",
+    linkFromRetreats: "L'intera masseria per famiglie e amici",
     linkFromRooms: "Riserva l'intera masseria, con tutte le camere",
   },
   fr: {
@@ -188,7 +188,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     ],
     enquireTitle: "Réservez toute la masseria",
     enquireText: "Pour avoir la masseria entière, indiquez-nous vos dates, le nombre de personnes et l'occasion qui vous réunit.",
-    linkFromRetreats: "Réservez toute la masseria",
+    linkFromRetreats: "Toute la masseria pour les familles et les amis",
     linkFromRooms: "Réservez toute la masseria, avec toutes les chambres",
   },
   de: {
@@ -240,7 +240,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     ],
     enquireTitle: "Die ganze Masseria reservieren",
     enquireText: "Wenn Sie die ganze Masseria reservieren möchten, nennen Sie uns Ihre Reisedaten, die Zahl der Personen und den Anlass.",
-    linkFromRetreats: "Die ganze Masseria reservieren",
+    linkFromRetreats: "Die ganze Masseria für Familien und Freunde",
     linkFromRooms: "Die ganze Masseria mit allen Zimmern reservieren",
   },
 }

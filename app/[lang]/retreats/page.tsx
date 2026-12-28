@@ -10,7 +10,10 @@ import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { Scopri } from "@/components/scopri"
-import { wholeMasseria } from "@/lib/content/whole-masseria"
+import { wholeMasseria, type TextPart } from "@/lib/content/whole-masseria"
+import { retreats } from "@/lib/content/retreats"
+import Link from "next/link"
+import type { Locale } from "@/lib/i18n"
 
 // The page lives at /{lang}/retreats. (/{lang}/exclusive now sends visitors to /{lang}/whole-masseria.)
 // Its share picture comes from pageMetadata, like every other page.
@@ -20,10 +23,30 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata(lang, "retreats")
 }
 
+// Keeps a colon (French writes a space before it) on the same line as the word before it.
+const joined = (s: string) => s.replace(/ (?=:)/g, "\u00a0")
+
+function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
+  return (
+    <>
+      {parts.map((p, i) =>
+        typeof p === "string" ? (
+          <span key={i}>{joined(p)}</span>
+        ) : (
+          <Link key={i} href={`/${lang}/${p.path}`} className="title-link whole-link">
+            {p.text}
+          </Link>
+        ),
+      )}
+    </>
+  )
+}
+
 export default async function RetreatsPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   if (!isLocale(lang)) notFound()
   const c = exclusive[lang]
+  const r = retreats[lang]
   const meta = pageMetadata(lang, "retreats")
   const description = typeof meta.description === "string" ? meta.description : ""
 
@@ -83,62 +106,134 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         </div>
       </section>
 
+      <div className="section-label exclusive-label">
+        <h2>{r.practice.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.practice.text} lang={lang} />
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="story-split">
         <div
           className="story-split-img"
           role="img"
-          aria-label={{ en: "A partner yoga class in the stone hall", it: "Una lezione di yoga in coppia nella sala di pietra", fr: "Un cours de yoga à deux dans la salle en pierre", de: "Partneryoga im steinernen Saal" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_170231_948891278295936.jpg')",
-            backgroundPosition: "center 45%",
-          }}
+          aria-label={r.alt.partner}
+          style={{ backgroundImage: "url('/whatsapp/20261016_170231_948891278295936.jpg')", backgroundPosition: "center 45%" }}
         />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "Red cabbage salad with grilled courgettes", it: "Insalata di cavolo rosso con zucchine grigliate", fr: "Salade de chou rouge aux courgettes grillées", de: "Rotkohlsalat mit gegrillten Zucchini" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_171639_1125112026602459.jpg')",
-            backgroundPosition: "center 55%",
-          }}
-        />
+        <div className="story-split-img story-split-img--tilt" role="img" aria-label={r.alt.prayer}>
+          <div
+            className="story-split-tilt"
+            style={{ backgroundImage: "url('/whatsapp/20261016_170301_1640209704278679.jpg')", backgroundPosition: "center 32%" }}
+          />
+        </div>
       </section>
 
       <section>
         <div
           className="full-photo"
           role="img"
-          aria-label={{ en: "Two people in tree pose at sunset", it: "Due persone in posizione dell'albero al tramonto", fr: "Deux personnes dans la posture de l'arbre au coucher du soleil", de: "Zwei Personen in der Baumhaltung bei Sonnenuntergang" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_170402_1043492342046071.jpg')",
-            backgroundPosition: "center 45%",
-          }}
+          aria-label={r.alt.tree}
+          style={{ backgroundImage: "url('/whatsapp/20261016_170402_1043492342046071.jpg')", backgroundPosition: "center 45%" }}
         />
       </section>
 
-      <section className="story-split">
-        <div
-          className="story-split-img story-split-img--tilt"
-          role="img"
-          aria-label={{ en: "Yoga prayer pose in the terracotta vaulted hall", it: "Preghiera yoga nella sala con la volta di terracotta", fr: "Posture de la prière en yoga dans la salle voûtée en terre cuite", de: "Gebetshaltung im Yoga im Saal mit Terrakottagewölbe" }[lang]}
-        >
-          <div
-            className="story-split-tilt"
-            style={{
-              backgroundImage: "url('/whatsapp/20261016_170301_1640209704278679.jpg')",
-              backgroundPosition: "center 32%",
-            }}
-          />
+      <div className="section-label exclusive-label">
+        <h2>{r.sleep.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.sleep.text} lang={lang} />
+            </p>
+          </div>
         </div>
+      </section>
+
+      <div className="section-label exclusive-label">
+        <h2>{r.eat.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.eat.text} lang={lang} />
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
         <div
-          className="story-split-img"
+          className="full-photo"
           role="img"
-          aria-label={{ en: "Meditation circle on the lawn", it: "Meditazione in cerchio sul prato", fr: "Méditation en cercle sur la pelouse", de: "Meditation im Kreis auf dem Rasen" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_170251_1143278934896797.jpg')",
-            backgroundPosition: "40% center",
-          }}
+          aria-label={r.alt.salad}
+          style={{ backgroundImage: "url('/whatsapp/20261016_171639_1125112026602459.jpg')", backgroundPosition: "center 55%" }}
         />
+      </section>
+
+      <div className="section-label exclusive-label">
+        <h2>{r.between.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.between.text} lang={lang} />
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div
+          className="full-photo"
+          role="img"
+          aria-label={r.alt.circle}
+          style={{ backgroundImage: "url('/whatsapp/20261016_170251_1143278934896797.jpg')", backgroundPosition: "40% center" }}
+        />
+      </section>
+
+      <div className="section-label exclusive-label">
+        <h2>{r.getting.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.getting.text} lang={lang} />
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div className="section-label exclusive-label">
+        <h2>{r.before.title}</h2>
+      </div>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <p>
+              <Parts parts={r.before.text} lang={lang} />
+            </p>
+          </div>
+        </div>
+      </section>
+      <section className="exclusive-text">
+        <div className="statement-inner">
+          <div className="statement-body">
+            <a href="#enquire" className="scopri">
+              {c.bookingCta}
+              <span className="diamond" />
+            </a>
+          </div>
+        </div>
       </section>
 
       <div className="section-label exclusive-label">
