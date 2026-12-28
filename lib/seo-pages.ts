@@ -38,7 +38,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Les anciens logis des colons, murs de pierre épais et cheminée. Coloni, Murgia, deux suites familiales et une suite deluxe, sur la cour intérieure.",
     },
     de: {
-      title: "Zimmer und Suiten in einer Masseria in Apulien | Lama di Luna",
+      title: "Zimmer und Suiten in der Masseria, Apulien | Lama di Luna",
       description: "Zimmer, die einst Siedlerwohnungen waren, mit dicken Steinmauern und Kamin. Coloni, Murgia, zwei Familiensuiten und eine Deluxe Suite zum Innenhof.",
     },
   },
@@ -288,7 +288,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   },
   "experiences/golf": {
     en: { description: "Two flags 80 metres apart in the meadow by the masseria, with clubs and balls for a few shots, on your own or with Pietro at sunset." },
-    it: { description: "Due bandierine a 80 metri di distanza nel prato accanto alla masseria, con mazze e palline per qualche colpo, da soli o con Pietro al tramonto." },
+    it: { title: "Golf Practice sul prato | Lama di Luna", description: "Due bandierine a 80 metri di distanza nel prato accanto alla masseria, con mazze e palline per qualche colpo, da soli o con Pietro al tramonto." },
     fr: { description: "Deux drapeaux à 80 mètres l'un de l'autre dans le pré près de la masseria, avec clubs et balles, seul ou avec Pietro au coucher du soleil." },
     de: { description: "Zwei Fahnen im Abstand von 80 Metern auf der Wiese neben der Masseria, mit Schlägern und Bällen, allein oder mit Pietro bei Sonnenuntergang." },
   },
