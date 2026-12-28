@@ -33,6 +33,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           />
         </a>
         <Link href={`/${locale}/stay`}>{stay[locale].linkFromFooter}</Link>
+        <Link href={`/${locale}/whole-masseria`}>{f.wholeMasseria}</Link>
+        <Link href={`/${locale}/castel-del-monte`}>{f.castelDelMonte}</Link>
         <Link href={`/${locale}/privacy`}>{f.privacy}</Link>
         <CookieLink label={f.cookies} />
       </div>

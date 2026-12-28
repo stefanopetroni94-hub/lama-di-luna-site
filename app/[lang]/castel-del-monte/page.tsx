@@ -8,6 +8,8 @@ import { BookLink } from "@/components/book-link"
 import { HOME, chrome, isLocale, type Locale } from "@/lib/i18n"
 import { castelDelMonte, type TextPart } from "@/lib/content/castel-del-monte"
 import { bookingUrl } from "@/lib/booking"
+import { Scopri } from "@/components/scopri"
+import { wholeMasseria } from "@/lib/content/whole-masseria"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { OG_IMAGES } from "@/lib/og-images"
@@ -220,6 +222,9 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
                 </li>
               ))}
             </ul>
+            <div>
+              <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRooms}</Scopri>
+            </div>
           </div>
         </div>
       </section>

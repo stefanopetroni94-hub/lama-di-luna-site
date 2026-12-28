@@ -11,6 +11,7 @@ import { QuickSearch } from "@/components/quick-search"
 import { chrome, isLocale } from "@/lib/i18n"
 import { home } from "@/lib/content/home"
 import { rooms } from "@/lib/content/rooms"
+import { wholeMasseria } from "@/lib/content/whole-masseria"
 import { RoomPhotos } from "@/components/room-photos"
 import { book } from "@/lib/content/book"
 import type { Metadata } from "next"
@@ -34,6 +35,14 @@ const HOME_LINKS = {
     fr: { title: "Retraites à Lama di Luna", text: "Yoga, bien-être, réunions d'entreprise et de famille : réservez toute la masseria.", cta: "Découvrir nos retraites" },
     de: { title: "Retreats in Lama di Luna", text: "Yoga, Wellness, Firmentreffen und Familientreffen: reservieren Sie die ganze Masseria.", cta: "Retreats entdecken" },
   },
+}
+
+// One quiet passage that leads to the whole masseria page. The sentence is the one that page already says; the picture is one of its own.
+const HOME_WHOLE = {
+  en: { label: "The whole masseria", text: "You can reserve the whole masseria: the eleven rooms sleep up to 27 people, and the courtyard, the pool, the library, the cinema room and the refectory are for your group alone.", alt: "Guests sitting together on the lawn of the masseria" },
+  it: { label: "L'intera masseria", text: "Puoi riservare l'intera masseria: le undici camere accolgono fino a 27 persone, e la corte interna, la piscina, la biblioteca, la sala cinema e il refettorio sono solo per il tuo gruppo.", alt: "Ospiti seduti insieme sul prato della masseria" },
+  fr: { label: "Toute la masseria", text: "Vous pouvez réserver la masseria dans son intégralité : les onze chambres accueillent jusqu'à 27 personnes, et la cour intérieure, la piscine, la bibliothèque, la salle de cinéma et le réfectoire sont réservés à votre groupe.", alt: "Des hôtes assis ensemble sur la pelouse de la masseria" },
+  de: { label: "Die ganze Masseria", text: "Sie können die Masseria komplett reservieren: Die elf Zimmer bieten Platz für bis zu 27 Personen, und der Innenhof, der Pool, die Bibliothek, der Kinoraum und das Refektorium sind nur für Ihre Gruppe da.", alt: "Gäste sitzen gemeinsam auf dem Rasen der Masseria" },
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -146,6 +155,23 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
                 backgroundPosition: "13% 64%",
               }}
             />
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="text-image">
+          <div className="image-block image-block--zoom">
+            <div style={{ backgroundImage: "url('/whatsapp/20261016_172717_1032419336533992.jpg')", backgroundPosition: "45% center" }} role="img" aria-label={HOME_WHOLE[lang].alt} />
+          </div>
+          <div className="text-block">
+            <div className="room-name" style={{ marginBottom: "1rem" }}>
+              <Link href={`/${lang}/whole-masseria`} className="title-link">
+                {HOME_WHOLE[lang].label}
+              </Link>
+            </div>
+            <p>{HOME_WHOLE[lang].text.replace(/ (?=:)/g, "\u00a0")}</p>
+            <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRooms}</Scopri>
           </div>
         </div>
       </section>

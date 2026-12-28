@@ -7,6 +7,8 @@ import { QuickSearch } from "@/components/quick-search"
 import { RoomHero } from "@/components/room-hero"
 import { ROOM_GALLERY_IMAGES } from "@/lib/room-gallery-images"
 import { rooms } from "@/lib/content/rooms"
+import { wholeMasseria } from "@/lib/content/whole-masseria"
+import { Scopri } from "@/components/scopri"
 import { book } from "@/lib/content/book"
 import { isLocale, menu } from "@/lib/i18n"
 import type { Metadata } from "next"
@@ -109,6 +111,10 @@ export default async function RoomDetailPage({
             })
           )}
         </section>
+
+        <div className="rooms-cta rooms-cta--whole">
+          <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRooms}</Scopri>
+        </div>
       </article>
 
       <SiteFooter locale={lang} />
