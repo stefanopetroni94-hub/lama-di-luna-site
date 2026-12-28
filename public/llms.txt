@@ -1,0 +1,46 @@
+# Lama di Luna Biomasseria
+
+> Lama di Luna is an organic masseria (farm stay) near Andria in northern Puglia, Italy, on the edge of the Alta Murgia National Park. It has 11 guest rooms, a farm to table restaurant called The Veranda, a pool above the olive fields, and can be reserved whole for a group of up to 27 people. The family farms the land. The site is in English, Italian, French and German.
+
+## Facts
+
+- Address: Contrada Lama di Luna, SN, Frazione Montegrosso, 76123 Andria (BT), Puglia, Italy
+- Phone: +39 0883 569505
+- Email: info@lamadiluna.com
+- Rooms: 11 guest rooms, in 5 room types: Coloni, Murgia, Family Suite, Family Suite Masseria, Suite Deluxe Masseria
+- Whole masseria: all 11 rooms for one group, up to 27 people sleeping on the estate
+- Restaurant: The Veranda, farm to table, reserved for guests staying at the masseria. Dinner is a fixed menu that changes every day
+- Pool: a panoramic pool overlooking the olive fields
+- Castel del Monte: about 20 minutes by car. Andria: about 25 minutes by car
+- Retreats: yoga, wellness, company and family retreats, with the whole masseria for your group
+- Weddings: the whole masseria can be reserved for a wedding
+- Instagram: https://www.instagram.com/lamadiluna/
+- Facebook: https://www.facebook.com/LamaDiLunaBiomasseria/
+
+## English pages
+
+- [Home](https://www.lamadiluna.com/en)
+- [Rooms](https://www.lamadiluna.com/en/rooms)
+- [Whole masseria for families and groups](https://www.lamadiluna.com/en/whole-masseria)
+- [Retreats](https://www.lamadiluna.com/en/retreats)
+- [Weddings](https://www.lamadiluna.com/en/weddings)
+- [Farm stay](https://www.lamadiluna.com/en/stay)
+- [Staying near Castel del Monte](https://www.lamadiluna.com/en/castel-del-monte)
+- [The Veranda restaurant](https://www.lamadiluna.com/en/restaurant)
+- [The farm](https://www.lamadiluna.com/en/farm)
+- [Experiences](https://www.lamadiluna.com/en/experiences)
+- [Our story](https://www.lamadiluna.com/en/story)
+- [Contact](https://www.lamadiluna.com/en/contact)
+- [Book](https://www.lamadiluna.com/en/booking)
+
+## Other languages
+
+Every page above exists with the same address in Italian (/it/), French (/fr/) and German (/de/).
+
+- [Italiano](https://www.lamadiluna.com/it)
+- [Français](https://www.lamadiluna.com/fr)
+- [Deutsch](https://www.lamadiluna.com/de)
+
+## Sitemap
+
+- [sitemap.xml](https://www.lamadiluna.com/sitemap.xml)
