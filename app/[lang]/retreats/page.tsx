@@ -11,17 +11,11 @@ import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 
 // The page lives at /{lang}/retreats; the old /{lang}/exclusive address sends visitors here.
-const OG_IMAGE = "/whatsapp/20261127_144026_951361567912638.jpg"
-
+// Its share picture comes from pageMetadata, like every other page.
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
   if (!isLocale(lang)) return {}
-  const base = pageMetadata(lang, "retreats")
-  return {
-    ...base,
-    // the full address of the photo, not a short one that would point to localhost
-    openGraph: { ...base.openGraph, images: [`${SITE_URL}${OG_IMAGE}`] },
-  }
+  return pageMetadata(lang, "retreats")
 }
 
 export default async function RetreatsPage({ params }: { params: Promise<{ lang: string }> }) {
