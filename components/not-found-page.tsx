@@ -1,6 +1,6 @@
 "use client"
 
-import { usePathname } from "next/navigation"
+import { useEffect, useState } from "react"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { Scopri } from "@/components/scopri"
@@ -18,8 +18,15 @@ const LINKS = ["rooms", "weddings", "whole-masseria", "retreats", "contact"]
 
 /** The 404 page, in the language of the address when it starts with one (/it/..., /fr/...), English otherwise. */
 export function NotFoundPage() {
-  const first = (usePathname() || "").split("/")[1] ?? ""
-  const lang: Locale = isLocale(first) ? first : "en"
+  // The page is built once, in English. In the browser it switches to the language of the address when there is one.
+  const [lang, setLang] = useState<Locale>("en")
+  useEffect(() => {
+    const first = window.location.pathname.split("/")[1] ?? ""
+    if (isLocale(first)) {
+      setLang(first)
+      document.documentElement.lang = first
+    }
+  }, [])
   const t = TEXT[lang]
   return (
     <>

@@ -72,7 +72,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // app/global-not-found.tsx: the 404 page for addresses that are not under a language
+  // app/global-not-found.tsx: the 404 page for every address that matches no page
   experimental: {
     globalNotFound: true,
   },

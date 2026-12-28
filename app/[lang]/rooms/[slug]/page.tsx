@@ -12,9 +12,15 @@ import { rooms } from "@/lib/content/rooms"
 import { wholeMasseria } from "@/lib/content/whole-masseria"
 import { Scopri } from "@/components/scopri"
 import { book } from "@/lib/content/book"
-import { isLocale, menu } from "@/lib/i18n"
+import { isLocale, locales, menu } from "@/lib/i18n"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
+
+// only the real rooms exist; any other slug is a 404 (app/global-not-found.tsx)
+export const dynamicParams = false
+export function generateStaticParams() {
+  return locales.flatMap((lang) => rooms[lang].list.map((r) => ({ lang, slug: r.slug })))
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }): Promise<Metadata> {
   const { lang, slug } = await params

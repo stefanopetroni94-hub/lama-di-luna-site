@@ -10,9 +10,19 @@ import { experienceDetails, experienceFacts } from "@/lib/content/experience-det
 import { oliveHarvest } from "@/lib/content/olive-harvest"
 import { retreats } from "@/lib/content/retreats"
 import { castelDelMonte } from "@/lib/content/castel-del-monte"
-import { chrome, isLocale } from "@/lib/i18n"
+import { chrome, isLocale, locales } from "@/lib/i18n"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
+
+// only the real experiences exist; any other slug is a 404 (app/global-not-found.tsx)
+export const dynamicParams = false
+export function generateStaticParams() {
+  return locales.flatMap((lang) =>
+    [...experiences[lang].onEstate, ...experiences[lang].inRegion]
+      .filter((c) => c.slug !== "#")
+      .map((c) => ({ lang, slug: c.slug })),
+  )
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }): Promise<Metadata> {
   const { lang, slug } = await params

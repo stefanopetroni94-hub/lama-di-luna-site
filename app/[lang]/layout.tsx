@@ -37,6 +37,9 @@ export const viewport: Viewport = {
 }
 
 
+// an address that does not start with one of the four languages is no page at all: it ends in app/global-not-found.tsx
+export const dynamicParams = false
+
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }))
 }
