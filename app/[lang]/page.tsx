@@ -1,5 +1,7 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { altFor } from "@/lib/photo-alt"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { Scopri } from "@/components/scopri"
@@ -64,6 +66,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <SiteNav locale={lang} variant="overlay" />
 
       <section className="hero hero--home">
+        <Photo className="hero-img hero-img--home" priority src="/hero-masseria-centered.jpg" alt={altFor("/hero-masseria-centered.jpg", lang)} />
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
@@ -88,6 +91,8 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           {c.rooms.map((room) => (
             <Link href={`/${lang}/rooms/${room.slug}`} className="room-card" key={room.name}>
               <RoomPhotos
+                name={room.name}
+                alts={[altFor(room.img, lang)]}
                 images={[
                   room.img,
                   ...(rooms[lang].list.find((r) => r.slug === room.slug)?.gallery ?? []).filter(
@@ -115,7 +120,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <section>
         <div className="text-image reverse">
           <div className="image-block image-block--zoom">
-            <div style={{ backgroundImage: `url('${c.kitchenImg}')` }} />
+            <Photo src={c.kitchenImg} alt={altFor(c.kitchenImg, lang)} />
           </div>
           <div className="text-block">
             <div className="room-name" style={{ marginBottom: "1rem" }}>
@@ -132,7 +137,9 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       </section>
 
       <section>
-        <div className="full-photo" style={{ backgroundImage: `url('${c.fullPhoto}')` }} />
+        <div className="full-photo photo-wrap">
+          <Photo src={c.fullPhoto} alt={altFor(c.fullPhoto, lang)} />
+        </div>
       </section>
 
       <section>
@@ -149,12 +156,13 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
             <Scopri href={`/${lang}/experiences`}>{c.experiencesCta}</Scopri>
           </div>
           <div className="image-block image-block--zoom">
-            <div
-              style={{
-                backgroundImage: `url('${c.experiencesImg}')`,
-                backgroundSize: "294%",
-                backgroundPosition: "13% 64%",
-              }}
+            {/* a zoomed detail of the photo: 294 percent wide, placed like the old background (13 percent across, 64 percent down; the photo is 3:2) */}
+            <img
+              src={c.experiencesImg}
+              alt={altFor(c.experiencesImg, lang)}
+              loading="lazy"
+              decoding="async"
+              style={{ position: "absolute", width: "294%", maxWidth: "none", height: "auto", left: "-25.22%", top: "-36.35%" }}
             />
           </div>
         </div>
@@ -163,7 +171,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <section>
         <div className="text-image">
           <div className="image-block image-block--zoom">
-            <div style={{ backgroundImage: "url('/whatsapp/20261016_172717_1032419336533992.jpg')", backgroundPosition: "45% center" }} role="img" aria-label={HOME_WHOLE[lang].alt} />
+            <Photo src="/whatsapp/20261016_172717_1032419336533992.jpg" alt={HOME_WHOLE[lang].alt} position="45% center" />
           </div>
           <div className="text-block">
             <div className="room-name" style={{ marginBottom: "1rem" }}>
@@ -178,27 +186,11 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       </section>
 
       <section className="story-split home-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "Prickly pears with ripe fruit", it: "Fichi d'India con i frutti maturi", fr: "Figuiers de Barbarie aux fruits mûrs", de: "Feigenkakteen mit reifen Früchten" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261015_140200_2206459426566152.jpg')",
-            backgroundPosition: "center 60%",
-          }}
-        />
-        <div
-          className="story-split-img story-split-img--tilt"
-          role="img"
-          aria-label={{ en: "The large sitting room with the fire lit", it: "Il grande salotto con il camino acceso", fr: "Le grand salon avec la cheminée allumée", de: "Der große Salon mit brennendem Kamin" }[lang]}
-        >
-          <div
-            className="story-split-tilt"
-            style={{
-              backgroundImage: "url('/whatsapp/20261015_132439_1101982209358279.jpg')",
-              backgroundPosition: "50% 45%",
-            }}
-          />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261015_140200_2206459426566152.jpg" alt={{ en: "Prickly pears with ripe fruit", it: "Fichi d'India con i frutti maturi", fr: "Figuiers de Barbarie aux fruits mûrs", de: "Feigenkakteen mit reifen Früchten" }[lang]} position="center 60%" />
+        </div>
+        <div className="story-split-img story-split-img--tilt">
+          <Photo className="story-split-tilt" src="/whatsapp/20261015_132439_1101982209358279.jpg" alt={{ en: "The large sitting room with the fire lit", it: "Il grande salotto con il camino acceso", fr: "Le grand salon avec la cheminée allumée", de: "Der große Salon mit brennendem Kamin" }[lang]} position="50% 45%" />
         </div>
       </section>
 

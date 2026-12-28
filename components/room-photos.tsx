@@ -1,10 +1,11 @@
 "use client"
 
 import { useRef, useState } from "react"
+import { Photo } from "@/components/photo"
 
 /** The photo of a room card on the home page. The photos of the room slide sideways: with the finger on a phone, like on
  *  Instagram, and with two round arrows on a computer. Small dots under the photo show which one it is. */
-export function RoomPhotos({ images }: { images: string[] }) {
+export function RoomPhotos({ images, name, alts = [] }: { images: string[]; name: string; alts?: string[] }) {
   const track = useRef<HTMLDivElement>(null)
   const [current, setCurrent] = useState(0)
   const n = images.length
@@ -31,8 +32,10 @@ export function RoomPhotos({ images }: { images: string[] }) {
           if (el && el.clientWidth) setCurrent(Math.round(el.scrollLeft / el.clientWidth))
         }}
       >
-        {images.map((src) => (
-          <div key={src} className="room-img room-slide" style={{ backgroundImage: `url('${src}')` }} />
+        {images.map((src, i) => (
+          <div key={src} className="room-img room-slide photo-wrap">
+            <Photo src={src} alt={alts[i] || `${name}, photo ${i + 1}`} />
+          </div>
         ))}
       </div>
       {images.length > 1 ? (

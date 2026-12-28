@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
@@ -124,7 +125,8 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
-      <section className="hero hero--cdm" role="img" aria-label={ALT.hero[lang]}>
+      <section className="hero hero--cdm">
+        <Photo className="hero-img hero-img--cdm" priority src="/whatsapp/20261013_154528_1242395578095023.jpg" alt={ALT.hero[lang]} />
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
@@ -149,7 +151,9 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
       </section>
 
       <figure className="cdm-figure">
-        <div className="full-photo cdm-castle" role="img" aria-label={ALT.castle[lang]} />
+        <div className="full-photo cdm-castle photo-wrap">
+          <Photo src="/castel-del-monte.jpg" alt={ALT.castle[lang]} />
+        </div>
         <figcaption className="cdm-credit">
           {joined(c.photoWord)}{" "}
           <a href={CASTLE_PHOTO.source} target="_blank" rel="noopener noreferrer">
@@ -174,12 +178,9 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
       </section>
 
       <section>
-        <div
-          className="full-photo cdm-horse"
-          role="img"
-          aria-label={ALT.horse[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261016_172701_1655107209547771.jpg')" }}
-        />
+        <div className="full-photo cdm-horse photo-wrap">
+          <Photo src="/whatsapp/20261016_172701_1655107209547771.jpg" alt={ALT.horse[lang]} />
+        </div>
       </section>
 
       <Heading>{c.backTitle}</Heading>
@@ -216,18 +217,12 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
       </section>
 
       <section className="story-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.coloni[lang]}
-          style={{ backgroundImage: "url('/rooms/coloni-1.jpg')", backgroundPosition: "center 55%" }}
-        />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.murgia[lang]}
-          style={{ backgroundImage: "url('/rooms/murgia-1.jpg')", backgroundPosition: "35% center" }}
-        />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/rooms/coloni-1.jpg" alt={ALT.coloni[lang]} position="center 55%" />
+        </div>
+        <div className="story-split-img photo-wrap">
+          <Photo src="/rooms/murgia-1.jpg" alt={ALT.murgia[lang]} position="35% center" />
+        </div>
       </section>
 
       <Heading>{c.questionsTitle}</Heading>

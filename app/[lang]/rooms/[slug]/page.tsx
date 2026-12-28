@@ -2,6 +2,7 @@ import { LazyPic } from "@/components/lazy-pic"
 import { notFound } from "next/navigation"
 import { BackLink } from "@/components/back-link"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
+import { altFor } from "@/lib/photo-alt"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { QuickSearch } from "@/components/quick-search"
@@ -69,7 +70,7 @@ export default async function RoomDetailPage({
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}/rooms`} label={menu[lang].find((m) => m.slug === "rooms")?.label ?? menu[lang][1].label} tone="light" />
 
-      <RoomHero src={hero ?? room.img} label={room.name} />
+      <RoomHero src={hero ?? room.img} label={altFor(hero ?? room.img, lang) || room.name} />
 
       <article className="room-detail room-detail--hero">
         <header className="room-detail-header">
@@ -101,13 +102,8 @@ export default async function RoomDetailPage({
               const tilted = src.includes("124829_2560467817806327")
               const cls = `room-rows-img${row.length === 1 ? " room-rows-img--wide" : ""}${tilted ? " room-rows-img--tilt" : ""}`
               return (
-                <div
-                  key={`${r}-${i}`}
-                  className={cls}
-                  role="img"
-                  aria-label={`${room.name}, photo ${r * 2 + i + 2}`}
-                >
-                  <LazyPic className={tilted ? "room-rows-pic room-rows-tilt" : "room-rows-pic"} src={galleryUrl(src)} />
+                <div key={`${r}-${i}`} className={cls}>
+                  <LazyPic className={tilted ? "room-rows-pic room-rows-tilt" : "room-rows-pic"} src={galleryUrl(src)} alt={`${room.name}, photo ${r * 2 + i + 2}`} />
                 </div>
               )
             })

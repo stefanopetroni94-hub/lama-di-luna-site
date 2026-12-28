@@ -1,5 +1,8 @@
 import { notFound } from "next/navigation"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
+import { altFor } from "@/lib/photo-alt"
+import { RETREATS_HERO } from "@/lib/retreats-hero-images"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
@@ -78,6 +81,14 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
       <section className="exp-hero exp-hero--exclusive">
+        <Photo
+          className="hero-img hero-img--exclusive"
+          priority
+          src={`${RETREATS_HERO.base}-1080.webp`}
+          srcSet={RETREATS_HERO.widths.map((w) => `${RETREATS_HERO.base}-${w}.webp ${w}w`).join(", ")}
+          sizes={`max(100vw, calc(max(95vh, 600px) * ${RETREATS_HERO.ratio}))`}
+          alt={altFor(RETREATS_HERO.src, lang)}
+        />
         <h1 className="sr-only">{c.title}</h1>
       </section>
 
@@ -124,27 +135,18 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       </section>
 
       <section className="story-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={r.alt.partner}
-          style={{ backgroundImage: "url('/whatsapp/20261016_170231_948891278295936.jpg')", backgroundPosition: "center 45%" }}
-        />
-        <div className="story-split-img story-split-img--tilt" role="img" aria-label={r.alt.prayer}>
-          <div
-            className="story-split-tilt"
-            style={{ backgroundImage: "url('/whatsapp/20261016_170301_1640209704278679.jpg')", backgroundPosition: "center 32%" }}
-          />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_170231_948891278295936.jpg" alt={r.alt.partner} position="center 45%" />
+        </div>
+        <div className="story-split-img story-split-img--tilt">
+          <Photo className="story-split-tilt" src="/whatsapp/20261016_170301_1640209704278679.jpg" alt={r.alt.prayer} position="center 32%" />
         </div>
       </section>
 
       <section>
-        <div
-          className="full-photo"
-          role="img"
-          aria-label={r.alt.tree}
-          style={{ backgroundImage: "url('/whatsapp/20261016_170402_1043492342046071.jpg')", backgroundPosition: "center 45%" }}
-        />
+        <div className="full-photo photo-wrap">
+          <Photo src="/whatsapp/20261016_170402_1043492342046071.jpg" alt={r.alt.tree} position="center 45%" />
+        </div>
       </section>
 
       <div className="section-label exclusive-label">
@@ -174,12 +176,9 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       </section>
 
       <section>
-        <div
-          className="full-photo"
-          role="img"
-          aria-label={r.alt.salad}
-          style={{ backgroundImage: "url('/whatsapp/20261016_171639_1125112026602459.jpg')", backgroundPosition: "center 55%" }}
-        />
+        <div className="full-photo photo-wrap">
+          <Photo src="/whatsapp/20261016_171639_1125112026602459.jpg" alt={r.alt.salad} position="center 55%" />
+        </div>
       </section>
 
       <div className="section-label exclusive-label">
@@ -196,12 +195,9 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       </section>
 
       <section>
-        <div
-          className="full-photo"
-          role="img"
-          aria-label={r.alt.circle}
-          style={{ backgroundImage: "url('/whatsapp/20261016_170251_1143278934896797.jpg')", backgroundPosition: "40% center" }}
-        />
+        <div className="full-photo photo-wrap">
+          <Photo src="/whatsapp/20261016_170251_1143278934896797.jpg" alt={r.alt.circle} position="40% center" />
+        </div>
       </section>
 
       <div className="section-label exclusive-label">
@@ -262,57 +258,27 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       </section>
 
       <section className="story-split exclusive-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "Two women drinking spritz and rosé at sunset", it: "Due donne bevono spritz e rosato al tramonto", fr: "Deux femmes buvant un spritz et du rosé au coucher du soleil", de: "Zwei Frauen trinken Spritz und Rosé bei Sonnenuntergang" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_172602_1427118046225898.jpg')",
-            backgroundPosition: "45% center",
-          }}
-        />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "The red setter in front of the stone house", it: "Il setter rosso davanti alla casa di pietra", fr: "Le setter roux devant la maison en pierre", de: "Der rote Setter vor dem Steinhaus" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_173131_1811619126525486.jpg')",
-            backgroundPosition: "45% center",
-          }}
-        />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_172602_1427118046225898.jpg" alt={{ en: "Two women drinking spritz and rosé at sunset", it: "Due donne bevono spritz e rosato al tramonto", fr: "Deux femmes buvant un spritz et du rosé au coucher du soleil", de: "Zwei Frauen trinken Spritz und Rosé bei Sonnenuntergang" }[lang]} position="45% center" />
+        </div>
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_173131_1811619126525486.jpg" alt={{ en: "The red setter in front of the stone house", it: "Il setter rosso davanti alla casa di pietra", fr: "Le setter roux devant la maison en pierre", de: "Der rote Setter vor dem Steinhaus" }[lang]} position="45% center" />
+        </div>
       </section>
 
       <section>
-        <div
-          className="full-photo"
-          role="img"
-          aria-label={{ en: "The pizza maker tossing dough in front of the wood-fired oven", it: "Il pizzaiolo lancia l'impasto davanti al forno a legna", fr: "Le pizzaïolo fait tourner la pâte devant le four à bois", de: "Der Pizzabäcker wirbelt den Teig vor dem Holzofen" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_175033_1666387138399659.jpg')",
-            backgroundPosition: "center 40%",
-          }}
-        />
+        <div className="full-photo photo-wrap">
+          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={{ en: "The pizza maker tossing dough in front of the wood-fired oven", it: "Il pizzaiolo lancia l'impasto davanti al forno a legna", fr: "Le pizzaïolo fait tourner la pâte devant le four à bois", de: "Der Pizzabäcker wirbelt den Teig vor dem Holzofen" }[lang]} position="center 40%" />
+        </div>
       </section>
 
       <section className="story-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "Two children stroking a horse at sunset", it: "Due bambini accarezzano un cavallo al tramonto", fr: "Deux enfants caressent un cheval au coucher du soleil", de: "Zwei Kinder streicheln bei Sonnenuntergang ein Pferd" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_172701_1655107209547771.jpg')",
-            backgroundPosition: "55% center",
-          }}
-        />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={{ en: "Guests sitting on the lawn", it: "Gli ospiti seduti sul prato", fr: "Les invités assis sur la pelouse", de: "Gäste sitzen auf dem Rasen" }[lang]}
-          style={{
-            backgroundImage: "url('/whatsapp/20261016_172717_1032419336533992.jpg')",
-            backgroundPosition: "45% center",
-          }}
-        />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_172701_1655107209547771.jpg" alt={{ en: "Two children stroking a horse at sunset", it: "Due bambini accarezzano un cavallo al tramonto", fr: "Deux enfants caressent un cheval au coucher du soleil", de: "Zwei Kinder streicheln bei Sonnenuntergang ein Pferd" }[lang]} position="55% center" />
+        </div>
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_172717_1032419336533992.jpg" alt={{ en: "Guests sitting on the lawn", it: "Gli ospiti seduti sul prato", fr: "Les invités assis sur la pelouse", de: "Gäste sitzen auf dem Rasen" }[lang]} position="45% center" />
+        </div>
       </section>
 
       <section className="wd-section wd-section--alt" id="enquire">

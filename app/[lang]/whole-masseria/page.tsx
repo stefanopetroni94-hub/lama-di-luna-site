@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
@@ -83,7 +84,8 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
-      <section className="hero hero--whole" role="img" aria-label={ALT.hero[lang]}>
+      <section className="hero hero--whole">
+        <Photo className="hero-img hero-img--whole" priority src="/hero-masseria-centered.jpg" alt={ALT.hero[lang]} />
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
@@ -97,18 +99,12 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
       </section>
 
       <section className="story-split farm-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.children[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261016_172701_1655107209547771.jpg')", backgroundPosition: "55% center" }}
-        />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.lawn[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261016_172717_1032419336533992.jpg')", backgroundPosition: "45% center" }}
-        />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_172701_1655107209547771.jpg" alt={ALT.children[lang]} position="55% center" />
+        </div>
+        <div className="story-split-img photo-wrap">
+          <Photo src="/whatsapp/20261016_172717_1032419336533992.jpg" alt={ALT.lawn[lang]} position="45% center" />
+        </div>
       </section>
 
       <div className="section-label exclusive-label">
@@ -145,12 +141,9 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
       </section>
 
       <section>
-        <div
-          className="full-photo whole-pizza"
-          role="img"
-          aria-label={ALT.pizza[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261016_175033_1666387138399659.jpg')" }}
-        />
+        <div className="full-photo whole-pizza photo-wrap">
+          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={ALT.pizza[lang]} />
+        </div>
       </section>
 
       <div className="section-label exclusive-label">

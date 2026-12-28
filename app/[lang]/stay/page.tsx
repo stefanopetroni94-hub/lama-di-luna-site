@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
@@ -112,7 +113,8 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
-      <section className="hero hero--stay" role="img" aria-label={ALT.hero[lang]}>
+      <section className="hero hero--stay">
+        <Photo className="hero-img hero-img--stay" priority src="/pool-sunset.jpg" alt={ALT.hero[lang]} />
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 
@@ -145,30 +147,21 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
       </section>
 
       <section className="story-split">
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.coloni[lang]}
-          style={{ backgroundImage: "url('/rooms/coloni-1.jpg')", backgroundPosition: "center 55%" }}
-        />
-        <div
-          className="story-split-img"
-          role="img"
-          aria-label={ALT.murgia[lang]}
-          style={{ backgroundImage: "url('/rooms/murgia-1.jpg')", backgroundPosition: "35% center" }}
-        />
+        <div className="story-split-img photo-wrap">
+          <Photo src="/rooms/coloni-1.jpg" alt={ALT.coloni[lang]} position="center 55%" />
+        </div>
+        <div className="story-split-img photo-wrap">
+          <Photo src="/rooms/murgia-1.jpg" alt={ALT.murgia[lang]} position="35% center" />
+        </div>
       </section>
 
       <Heading>{c.dayTitle}</Heading>
       <Text paras={c.dayText} lang={lang} />
 
       <section>
-        <div
-          className="full-photo stay-dinner"
-          role="img"
-          aria-label={ALT.dinner[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261013_140321_1096551306575408.jpg')" }}
-        />
+        <div className="full-photo stay-dinner photo-wrap">
+          <Photo src="/whatsapp/20261013_140321_1096551306575408.jpg" alt={ALT.dinner[lang]} />
+        </div>
       </section>
 
       <Heading>{c.eatTitle}</Heading>

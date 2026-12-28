@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react"
 // A picture that only starts to load when it is about one screen height from view,
 // so the first picture of the page does not share the line with the ones far below.
 // Without script the plain img inside noscript shows it.
-export function LazyPic({ src, className }: { src: string; className?: string }) {
+export function LazyPic({ src, className, alt = "" }: { src: string; className?: string; alt?: string }) {
   const ref = useRef<HTMLImageElement>(null)
   const [on, setOn] = useState(false)
 
@@ -32,10 +32,10 @@ export function LazyPic({ src, className }: { src: string; className?: string })
   return (
     <>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img ref={ref} className={className} src={on ? src : undefined} alt="" aria-hidden="true" decoding="async" />
+      <img ref={ref} className={className} src={on ? src : undefined} alt={alt} decoding="async" />
       <noscript>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={className} src={src} alt="" aria-hidden="true" />
+        <img className={className} src={src} alt={alt} />
       </noscript>
     </>
   )

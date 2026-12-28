@@ -16,8 +16,8 @@ export function RoomHero({ src, label }: { src: string; label: string }) {
   const fallback = `${set.base}-${set.widths.includes(1080) ? 1080 : set.widths[set.widths.length - 1]}.webp`
   preload(fallback, { as: "image", imageSrcSet: srcSet, imageSizes: sizes, fetchPriority: "high", type: "image/webp" })
   return (
-    <section className="room-hero" role="img" aria-label={label}>
-      <img className="room-hero-img" src={fallback} srcSet={srcSet} sizes={sizes} alt="" fetchPriority="high" decoding="async" />
+    <section className="room-hero">
+      <img className="room-hero-img" src={fallback} srcSet={srcSet} sizes={sizes} alt={label} fetchPriority="high" decoding="async" />
     </section>
   )
 }

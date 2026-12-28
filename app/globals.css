@@ -198,12 +198,27 @@ a {
   background-repeat: no-repeat;
   background-position: center;
 }
-/* hero photos live on a layer of their own so the vintage filter does not touch the text */
-.hero--home::before {
-  content: "";
+/* hero photos live on a layer of their own so the vintage filter does not touch the text.
+   On the home, whole masseria, stay, Castel del Monte and retreats pages that layer is a real img (.hero-img). */
+.hero-img {
   position: absolute;
   inset: 0;
-  background: url("/hero-masseria-centered.jpg") center 58% / cover no-repeat;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-img--home,
+.hero-img--whole {
+  object-position: center 58%;
+}
+.hero-img--stay {
+  object-position: center 60%;
+}
+.hero-img--cdm {
+  object-position: center 55%;
+}
+.hero-img--exclusive {
+  object-position: center 55%;
 }
 .hero--story {
   min-height: 640px;
@@ -226,31 +241,19 @@ a {
   inset: 0;
   background: url("/whatsapp/20261013_160234_1420116389557636.jpg") center 65% / cover no-repeat;
 }
-.hero--whole::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("/hero-masseria-centered.jpg") center 58% / cover no-repeat;
-}
-.hero--stay::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("/pool-sunset.jpg") center 60% / cover no-repeat;
-}
 /* on a phone keep the pool in the picture */
 @media (max-width: 767px) {
-  .hero--stay::before {
-    background-position: 24% 60%;
+  .hero-img--stay {
+    object-position: 24% 60%;
   }
 }
 /* vintage magazine look, deeper blacks, on every photo of the site */
+.hero-img,
 .hero--home::before,
 .hero--story::before,
 .hero--farm::before,
 .hero--whole::before,
 .hero--stay::before,
-.hero--cdm::before,
 .exp-hero::before,
 .room-img,
 .room-hero,
@@ -1805,6 +1808,38 @@ a.shop-card-name:hover {
   text-align: left;
 }
 
+/* a real img that fills its box like a cover background (components/photo.tsx) */
+.photo-wrap {
+  position: relative;
+  overflow: hidden;
+}
+.cover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.image-block--zoom > .cover-img {
+  transition: transform 0.7s ease;
+}
+.image-block--zoom:hover > .cover-img {
+  transform: scale(1.02);
+}
+.image-block--zoom > img {
+  transition: transform 0.7s ease;
+}
+.image-block--zoom:hover > img {
+  transform: scale(1.02);
+}
+.hero-img.cover-img {
+  position: absolute;
+}
+.story-split-tilt.cover-img {
+  object-position: inherit;
+}
+
 /* ---------------- FULL-WIDTH PHOTO ---------------- */
 .full-photo {
   width: 100%;
@@ -2899,8 +2934,10 @@ footer {
 }
 /* this photo is already level, so no rotation is needed */
 .exp-hero--exclusive::before {
-  background: url("/whatsapp/20261127_144026_951361567912638.jpg") center 55% / cover no-repeat;
-  /* the same vintage filter as the other photos, with the exposure raised because the photo is dark */
+  display: none;
+}
+/* the same vintage filter as the other photos, with the exposure raised because the photo is dark */
+.hero-img.hero-img--exclusive {
   filter: sepia(0.28) contrast(1.18) saturate(0.82) brightness(1.18);
 }
 .exp-hero::after {
@@ -4138,12 +4175,12 @@ html:has(#enquire) {
   }
 }
 /* whole masseria page: on a phone the crop moves right, so the pizza maker's face stays whole */
-.full-photo.whole-pizza {
-  background-position: center 40%;
+.full-photo.whole-pizza .cover-img {
+  object-position: center 40%;
 }
 @media (max-width: 700px) {
-  .full-photo.whole-pizza {
-    background-position: 72% 40%;
+  .full-photo.whole-pizza .cover-img {
+    object-position: 72% 40%;
   }
 }
 .farm-split {
@@ -5857,27 +5894,20 @@ html:has(#enquire) {
 .hero--cdm {
   min-height: 640px;
 }
-.hero--cdm::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("/whatsapp/20261013_154528_1242395578095023.jpg") center 55% / cover no-repeat;
-}
 .hero--cdm::after {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.32) 100%);
 }
 /* upright screens: the dog stands left of the middle, keep it whole */
 @media (max-aspect-ratio: 1/1) {
-  .hero--cdm::before {
-    background-position: 20% 55%;
+  .hero-img--cdm {
+    object-position: 20% 55%;
   }
 }
 .cdm-figure {
   margin: 0;
 }
-.full-photo.cdm-castle {
-  background-image: url("/castel-del-monte.jpg");
-  background-position: center 60%;
+.full-photo.cdm-castle .cover-img {
+  object-position: center 60%;
 }
 .cdm-credit {
   margin-top: 0.7rem;
@@ -5891,8 +5921,8 @@ html:has(#enquire) {
 }
 /* the wide photo turns upright at 900 px: keep the castle, left of the middle, in frame */
 @media (max-width: 900px) {
-  .full-photo.cdm-castle {
-    background-position: 21% center;
+  .full-photo.cdm-castle .cover-img {
+    object-position: 21% center;
   }
 }
 @media (max-width: 700px) {
