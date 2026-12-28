@@ -7,6 +7,7 @@ import { Scopri } from "@/components/scopri"
 import { experiences } from "@/lib/content/experiences"
 import { experienceDetails, experienceFacts } from "@/lib/content/experience-details"
 import { oliveHarvest } from "@/lib/content/olive-harvest"
+import { castelDelMonte } from "@/lib/content/castel-del-monte"
 import { chrome, isLocale } from "@/lib/i18n"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
@@ -68,6 +69,11 @@ export default async function ExperienceDetailPage({
             <div className="room-detail-copy">
               <p>{body.join(" ")}</p>
               <Scopri href={`/${lang}/contact`}>{o.bookingCta}</Scopri>
+              {slug === "bicycle-ride" && (
+                <div className="cdm-from-link">
+                  <Scopri href={`/${lang}/castel-del-monte`}>{castelDelMonte[lang].linkFromBicycle}</Scopri>
+                </div>
+              )}
             </div>
             <aside className="room-detail-aside">
               <div className="room-detail-facts">
