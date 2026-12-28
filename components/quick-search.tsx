@@ -19,9 +19,9 @@ function isoDay(d: Date) {
   return `${d.getFullYear()}-${m}-${day}`
 }
 
-function nextDay(iso: string) {
+function nextDay(iso: string, days = 1) {
   const [y, m, d] = iso.split("-").map(Number)
-  return isoDay(new Date(y, m - 1, d + 1))
+  return isoDay(new Date(y, m - 1, d + days))
 }
 
 export function QuickSearch({ labels }: { labels: Labels }) {
@@ -54,8 +54,8 @@ export function QuickSearch({ labels }: { labels: Labels }) {
           onChange={(e) => {
             const v = e.target.value
             setCheckIn(v)
-            // keep check out after check in
-            if (v && (!checkOut || checkOut <= v)) setCheckOut(nextDay(v))
+            // the search opens on 2 nights: check out follows check in by 2 nights, one night can still be chosen by hand
+            if (v) setCheckOut(nextDay(v, 2))
           }}
         />
       </div>
