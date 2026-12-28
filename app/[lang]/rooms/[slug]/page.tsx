@@ -3,6 +3,7 @@ import { BackLink } from "@/components/back-link"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { QuickSearch } from "@/components/quick-search"
+import { RoomHero } from "@/components/room-hero"
 import { rooms } from "@/lib/content/rooms"
 import { book } from "@/lib/content/book"
 import { isLocale, menu } from "@/lib/i18n"
@@ -59,12 +60,7 @@ export default async function RoomDetailPage({
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}/rooms`} label={menu[lang].find((m) => m.slug === "rooms")?.label ?? menu[lang][1].label} tone="light" />
 
-      <section
-        className="room-hero"
-        role="img"
-        aria-label={room.name}
-        style={{ backgroundImage: `url('${hero ?? room.img}')` }}
-      />
+      <RoomHero src={hero ?? room.img} label={room.name} />
 
       <article className="room-detail room-detail--hero">
         <header className="room-detail-header">
