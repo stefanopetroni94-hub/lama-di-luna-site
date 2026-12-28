@@ -32,6 +32,7 @@ const PAGES = {
   story: W("20261030_075504_982971887620842"),
   experiences: W("20261028_065214_1516459033640755"),
   retreats: W("20261127_144026_951361567912638"),
+  "castel-del-monte": W("20261013_154528_1242395578095023"),
   contact: HOME_PIC,
   booking: HOME_PIC,
   privacy: HOME_PIC,

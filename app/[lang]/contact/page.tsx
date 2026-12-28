@@ -9,6 +9,8 @@ import { HOME, isLocale } from "@/lib/i18n"
 import { contact } from "@/lib/content/contact"
 import { book } from "@/lib/content/book"
 import { home } from "@/lib/content/home"
+import { castelDelMonte } from "@/lib/content/castel-del-monte"
+import { Scopri } from "@/components/scopri"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
 
@@ -67,6 +69,9 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
         </p>
         <div className="find-us-title">{c.directionsTitle}</div>
         <p>{c.directions}</p>
+        <div className="cdm-from-link">
+          <Scopri href={`/${lang}/castel-del-monte`}>{castelDelMonte[lang].linkFromContact}</Scopri>
+        </div>
       </section>
 
       <section className="map-wrap">

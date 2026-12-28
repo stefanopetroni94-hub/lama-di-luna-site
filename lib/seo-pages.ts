@@ -208,6 +208,24 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Die ganze Masseria für Yoga, Wellness, Firmenretreats oder Familientreffen: elf Zimmer für bis zu 27 Personen, mit Pool und Refektorium ganz für Sie.",
     },
   },
+  "castel-del-monte": {
+    en: {
+      title: "Masseria near Castel del Monte, Puglia | Lama di Luna",
+      description: "Where to stay near Castel del Monte, Puglia: an organic masseria 20 minutes by car from the castle and 25 from Andria, with eleven rooms and a pool.",
+    },
+    it: {
+      title: "Masseria vicino a Castel del Monte, Andria | Lama di Luna",
+      description: "Agriturismo biologico in Puglia, a 20 minuti di macchina da Castel del Monte e 25 da Andria: undici camere in masseria, piscina e ristorante per gli ospiti.",
+    },
+    fr: {
+      title: "Masseria près de Castel del Monte, Pouilles | Lama di Luna",
+      description: "Où dormir près de Castel del Monte, dans les Pouilles : une masseria biologique à 20 minutes en voiture du château, avec onze chambres et une piscine.",
+    },
+    de: {
+      title: "Masseria bei Castel del Monte, Apulien | Lama di Luna",
+      description: "Übernachten bei Castel del Monte in Apulien: eine Bio-Masseria, 20 Autominuten vom Kastell und 25 von Andria, mit elf Zimmern, Pool und Restaurant.",
+    },
+  },
   "rooms/coloni": {
     en: { title: "Coloni Double Room | Lama di Luna", description: "Once a settler's home: thick stone walls, an open fireplace, pine and olive wood beds and a window onto the courtyard. Sleeps 2, 25 m²." },
     it: { title: "Camera doppia Coloni | Lama di Luna", description: "Un tempo casa dei coloni: spessi muri di pietra, camino aperto, letti in pino e legno d'ulivo, finestra sulla corte interna. Per 2 persone, 25 m²." },
