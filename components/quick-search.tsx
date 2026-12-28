@@ -66,7 +66,8 @@ export function QuickSearch({ labels }: { labels: Labels }) {
             const v = e.target.value
             setCheckIn(v)
             // the search opens on 2 nights: check out follows check in by 2 nights, one night can still be chosen by hand
-            if (v) setCheckOut(nextDay(v, 2))
+            // and an emptied check in empties check out
+            setCheckOut(v ? nextDay(v, 2) : "")
           }}
         />
       </div>
