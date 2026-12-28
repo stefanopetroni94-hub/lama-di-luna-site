@@ -200,7 +200,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Organizza il tuo ritiro in Puglia: l'intera masseria per il tuo gruppo, 11 camere per 27 persone, sala yoga del 1700 con pavimento riscaldato e piscina.",
     },
     fr: {
-      title: "Organiser une retraite de yoga dans les Pouilles | Lama di Luna",
+      title: "Retraite de yoga dans les Pouilles | Lama di Luna",
       description: "Organisez votre retraite dans les Pouilles : toute la masseria pour votre groupe, 11 chambres jusqu'à 27 personnes, salle de yoga au sol chauffant, piscine.",
     },
     de: {
@@ -228,7 +228,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   },
   "whole-masseria": {
     en: {
-      title: "Whole Masseria in Puglia for Families & Groups | Lama di Luna",
+      title: "Whole Masseria in Puglia for Family & Friends | Lama di Luna",
       description: "Reserve an entire masseria in Puglia for your family or group of friends: eleven rooms for up to 27 people, with the pool, courtyard and refectory.",
     },
     it: {
@@ -236,7 +236,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Una masseria in esclusiva in Puglia per famiglie e gruppi di amici: undici camere per un massimo di 27 persone, con piscina, corte interna e refettorio.",
     },
     fr: {
-      title: "Masseria entière pour groupes dans les Pouilles | Lama di Luna",
+      title: "Masseria entière pour groupes, Pouilles | Lama di Luna",
       description: "Une masseria entière dans les Pouilles pour une famille ou un groupe d'amis : onze chambres pour 27 personnes maximum, avec piscine, cour et réfectoire.",
     },
     de: {
