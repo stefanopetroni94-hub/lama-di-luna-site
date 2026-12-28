@@ -1,3 +1,4 @@
+import { LazyPic } from "@/components/lazy-pic"
 import { notFound } from "next/navigation"
 import { BackLink } from "@/components/back-link"
 import { SiteNav } from "@/components/site-nav"
@@ -99,11 +100,10 @@ export default async function RoomDetailPage({
                 <div
                   key={`${r}-${i}`}
                   className={cls}
-                  style={tilted ? undefined : { backgroundImage: `url('${galleryUrl(src)}')` }}
                   role="img"
                   aria-label={`${room.name}, photo ${r * 2 + i + 2}`}
                 >
-                  {tilted && <div className="room-rows-tilt" style={{ backgroundImage: `url('${galleryUrl(src)}')` }} />}
+                  <LazyPic className={tilted ? "room-rows-pic room-rows-tilt" : "room-rows-pic"} src={galleryUrl(src)} />
                 </div>
               )
             })

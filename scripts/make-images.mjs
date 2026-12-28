@@ -19,6 +19,10 @@ const POOL = process.env.POOL_SOURCE || Buffer.from(await (await fetch(POOL_URL)
 const W = (f) => `/whatsapp/${f}.jpg`
 const HOME_PIC = "/lamadiluna-courtyard-stars.jpg"
 
+// crop anchor where the centre cuts a head off
+// story: portrait, head sits at 23 to 45 percent of the height, so cut the window from 14 percent down
+const TOP_FRAC = { story: 0.14 }
+
 // page path (after /lang) -> picture already used on that page
 const PAGES = {
   "": HOME_PIC,
@@ -60,7 +64,12 @@ for (const [page, src] of Object.entries(PAGES)) {
   if (!done.has(out)) {
     done.add(out)
     const input = src === "POOL" ? POOL : join("public", src)
-    await sharp(input).rotate().resize(1200, 630, { fit: "cover", position: "centre" }).jpeg({ quality: 80, mozjpeg: true }).toFile(out)
+    let img = sharp(input).rotate()
+    if (TOP_FRAC[page] !== undefined) {
+      const full = await img.resize({ width: 1200 }).toBuffer({ resolveWithObject: true })
+      img = sharp(full.data).extract({ left: 0, top: Math.round(full.info.height * TOP_FRAC[page]), width: 1200, height: 630 })
+    } else img = img.resize(1200, 630, { fit: "cover", position: "centre" })
+    await img.jpeg({ quality: 80, mozjpeg: true }).toFile(out)
   }
   og[page] = `/og/${name}.jpg`
 }

@@ -53,7 +53,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     },
     fr: {
       title: "La Véranda, restaurant de la ferme à la table | Lama di Luna",
-      description: "Un menu unique qui change chaque jour, avec huile, vin et légumes du domaine et des producteurs locaux. Dîner à huit heures, pour les hôtes de la masseria.",
+      description: "Un menu unique qui change chaque jour, avec huile, vin et légumes du domaine et de producteurs locaux. Dîner à vingt heures, pour les hôtes de la masseria.",
     },
     de: {
       title: "Die Veranda, Farm to Table Restaurant | Lama di Luna",
@@ -215,16 +215,16 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     de: { title: "Doppelzimmer Coloni | Lama di Luna", description: "Einst das Zuhause von Siedlern: dicke Steinmauern, offener Kamin, Betten aus Pinie und Olivenholz, Fenster zum Innenhof. Für 2 Personen, 25 m²." },
   },
   "rooms/murgia": {
-    en: { title: "Murgia Double Room | Lama di Luna", description: "Whitewashed stone, a vaulted ceiling of terracotta cylinders, a brass bed and east light on the inner courtyard. Sleeps 2, 35 m², open fireplace." },
+    en: { title: "Murgia Double Room | Lama di Luna", description: "Whitewashed stone, a ceiling of terracotta cylinders, a brass bed, natural sheepskin and linen. Sleeps 2, 35 m², open fireplace." },
     it: { title: "Camera doppia Murgia | Lama di Luna", description: "Pietra bianca, soffitto a volta in cilindri di terracotta, letto in ottone e luce da est. Per 2 persone, 35 m², con camino aperto." },
     fr: { title: "Chambre double Murgia | Lama di Luna", description: "Pierre blanchie, plafond voûté en cylindres de terre cuite, lit en laiton et lumière de l'est. Pour 2 personnes, 35 m², avec cheminée ouverte." },
-    de: { title: "Doppelzimmer Murgia | Lama di Luna", description: "Weiß gekalkter Stein, eine Gewölbedecke aus Zylindern aus Terrakotta, ein Messingbett und Morgenlicht. Für 2 Personen, 35 m², mit offenem Kamin." },
+    de: { title: "Doppelzimmer Murgia | Lama di Luna", description: "Weiß gekalkter Stein, eine Decke aus Terrakotta-Zylindern, ein Messingbett, Schaffell und Leinen. Für 2 Personen, 35 m², mit offenem Kamin." },
   },
   "rooms/family-suite": {
     en: { title: "Family Suite, Two Connecting Rooms | Lama di Luna", description: "Two large connecting rooms with a shared bathroom, a jacuzzi bathtub and a door onto the courtyard for the children. Sleeps 4, 54 m²." },
     it: { title: "Family Suite, due camere comunicanti | Lama di Luna", description: "Due grandi camere comunicanti con bagno in comune, vasca idromassaggio e una porta sulla corte per i bambini. Per 4 persone, 54 m²." },
     fr: { title: "Family Suite, deux chambres communicantes | Lama di Luna", description: "Deux grandes chambres communicantes avec salle de bain commune, baignoire jacuzzi et une porte sur la cour pour les enfants. Pour 4 personnes, 54 m²." },
-    de: { title: "Family Suite, zwei verbundene Zimmer | Lama di Luna", description: "Zwei große verbundene Zimmer mit gemeinsamem Bad mit Jacuzzi und einer Tür zum Innenhof für die Kinder. Für 4 Personen, 54 m²." },
+    de: { title: "Family Suite, zwei verbundene Zimmer | Lama di Luna", description: "Zwei große verbundene Zimmer mit gemeinsamem Bad, Dusche und Jacuzzi-Wanne und einer Tür zum Innenhof für die Kinder. Für 4 Personen, 54 m²." },
   },
   "rooms/masseria": {
     en: { title: "Family Suite Masseria with Private Sauna | Lama di Luna", description: "Large stone rooms with two separate bedrooms, a jacuzzi bathtub, an open fireplace and a private sauna. Sleeps 4, 50 m²." },
@@ -251,10 +251,10 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     de: { description: "Eine Stunde mit unseren Köchinnen: Orecchiette, Strascinati und Cavatelli von Hand formen und mit einer Sauce aus den Biotomaten unseres Gartens essen." },
   },
   "experiences/massages": {
-    en: { description: "On request, a relaxing or energising massage of one hour in a quiet corner of the masseria, given by a massage therapist who comes to Lama di Luna." },
-    it: { description: "Su richiesta, un massaggio rilassante o energizzante di un'ora in un angolo tranquillo della masseria, da prenotare in anticipo a Lama di Luna." },
-    fr: { description: "Sur demande, un massage relaxant ou tonifiant d'une heure dans un coin tranquille de la masseria, à réserver à l'avance à Lama di Luna." },
-    de: { description: "Auf Anfrage eine entspannende oder belebende Massage von einer Stunde in einer ruhigen Ecke der Masseria, im Voraus zu buchen bei Lama di Luna." },
+    en: { description: "On request, a relaxing or energising massage of one hour in a historic part of the masseria, given by a massage therapist who comes to Lama di Luna." },
+    it: { description: "Su richiesta, un massaggio rilassante o energizzante di un'ora in una parte storica della masseria, da prenotare in anticipo a Lama di Luna." },
+    fr: { description: "Sur demande, un massage relaxant ou tonifiant d'une heure dans une partie historique de la masseria, à réserver à l'avance à Lama di Luna." },
+    de: { description: "Auf Anfrage eine entspannende oder belebende Massage von einer Stunde in einem historischen Teil der Masseria, im Voraus zu buchen bei Lama di Luna." },
   },
   "experiences/bicycle-ride": {
     en: { description: "Pedal bicycles to rent for our guests: ride the small roads of the estate, the olive rows of the Andria plain or the quiet road toward Castel del Monte." },
@@ -301,7 +301,7 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   "experiences/horse-riding": {
     en: { description: "Rides on gentle horses through holm oak and pine woods in the Alta Murgia National Park, with riding stables nearby. Children are welcome." },
     it: { description: "Passeggiate su cavalli docili tra lecci e pinete nel Parco Nazionale dell'Alta Murgia, con maneggi vicini. I bambini sono i benvenuti." },
-    fr: { description: "Des balades sur des chevaux doux dans les bois de chênes verts et de pins du Parc national de l'Alta Murgia, avec des centres équestres proches." },
+    fr: { description: "Des balades sur des chevaux dociles dans les bois de chênes verts et de pins du Parc national de l'Alta Murgia, avec des centres équestres proches." },
     de: { description: "Ausritte auf sanften Pferden durch Steineichenwälder und Pinienwälder im Nationalpark Alta Murgia, mit Reitställen in der Nähe. Kinder sind willkommen." },
   },
 }
