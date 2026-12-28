@@ -238,6 +238,12 @@ a {
   inset: 0;
   background: url("/pool-sunset.jpg") center 60% / cover no-repeat;
 }
+/* on a phone keep the pool in the picture */
+@media (max-width: 767px) {
+  .hero--stay::before {
+    background-position: 24% 60%;
+  }
+}
 /* vintage magazine look, deeper blacks, on every photo of the site */
 .hero--home::before,
 .hero--story::before,
