@@ -46,7 +46,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     sleepText: "The rooms were once the homes of the settlers, with thick stone walls, and they all have a fireplace.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Sleeps 2", size: "25 m²", fact: "Pine and olive wood beds, and a window onto the inner courtyard" },
-      { slug: "murgia", name: "Murgia", sleeps: "Sleeps 2", size: "35 m²", fact: "A brass bed from the 1800s under a vaulted ceiling" },
+      { slug: "murgia", name: "Murgia", sleeps: "Sleeps 2", size: "32 m²", fact: "A brass bed from the 1800s under a vaulted ceiling" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Sleeps 4", size: "54 m²", fact: "Two connecting rooms, with a door straight onto the courtyard" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Sleeps 4", size: "50 m²", fact: "Two separate bedrooms in the oldest part of the masseria, with a private sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Sleeps 3", size: "60 m²", fact: "A mini pool in the room, a hammam in a stone cave and a panoramic terrace" },
@@ -98,7 +98,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     sleepText: "Le camere erano un tempo le case dei coloni, con spessi muri di pietra, e tutte hanno il camino.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Per 2 persone", size: "25 m²", fact: "Letti in pino e legno d'ulivo, e una finestra sulla corte interna" },
-      { slug: "murgia", name: "Murgia", sleeps: "Per 2 persone", size: "35 m²", fact: "Un letto in ottone dell'Ottocento sotto un soffitto a volta" },
+      { slug: "murgia", name: "Murgia", sleeps: "Per 2 persone", size: "32 m²", fact: "Un letto in ottone dell'Ottocento sotto un soffitto a volta" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Per 4 persone", size: "54 m²", fact: "Due camere comunicanti, con una porta che dà direttamente sulla corte" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Per 4 persone", size: "50 m²", fact: "Due camere da letto separate nella parte più antica della masseria, con una sauna privata" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Per 3 persone", size: "60 m²", fact: "Una mini piscina in camera, un bagno turco in una grotta di pietra e una terrazza panoramica" },
@@ -150,7 +150,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     sleepText: "Les chambres étaient autrefois les logis des colons, avec d'épais murs de pierre, et elles ont toutes une cheminée.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Pour 2 personnes", size: "25 m²", fact: "Des lits en pin et en bois d'olivier, et une fenêtre sur la cour intérieure" },
-      { slug: "murgia", name: "Murgia", sleeps: "Pour 2 personnes", size: "35 m²", fact: "Un lit en laiton du XIXe siècle sous un plafond voûté" },
+      { slug: "murgia", name: "Murgia", sleeps: "Pour 2 personnes", size: "32 m²", fact: "Un lit en laiton du XIXe siècle sous un plafond voûté" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Pour 4 personnes", size: "54 m²", fact: "Deux chambres communicantes, avec une porte qui donne directement sur la cour" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Pour 4 personnes", size: "50 m²", fact: "Deux chambres séparées dans la partie la plus ancienne de la masseria, avec un sauna privé" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Pour 3 personnes", size: "60 m²", fact: "Une mini-piscine dans la chambre, un hammam dans une grotte de pierre et une terrasse panoramique" },
@@ -202,7 +202,7 @@ export const wholeMasseria: Record<Locale, WholeMasseriaContent> = {
     sleepText: "Die Zimmer waren früher die Wohnungen der Siedler, mit dicken Steinmauern, und alle haben einen Kamin.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Für 2 Personen", size: "25 m²", fact: "Betten aus Pinien- und Olivenholz und ein Fenster zum Innenhof" },
-      { slug: "murgia", name: "Murgia", sleeps: "Für 2 Personen", size: "35 m²", fact: "Ein Messingbett aus dem 19. Jahrhundert unter einer Gewölbedecke" },
+      { slug: "murgia", name: "Murgia", sleeps: "Für 2 Personen", size: "32 m²", fact: "Ein Messingbett aus dem 19. Jahrhundert unter einer Gewölbedecke" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Für 4 Personen", size: "54 m²", fact: "Zwei verbundene Zimmer, mit einer Tür direkt zum Innenhof" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Für 4 Personen", size: "50 m²", fact: "Zwei getrennte Schlafzimmer im ältesten Teil der Masseria, mit privater Sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Für 3 Personen", size: "60 m²", fact: "Ein Minipool im Zimmer, ein Hammam in einer Steingrotte und eine Panoramaterrasse" },

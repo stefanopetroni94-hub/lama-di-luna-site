@@ -68,7 +68,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       "All the rooms have a fireplace. Coloni and Murgia are for couples, the Family Suites are for parents travelling with children, and the Suite Deluxe Masseria has room for three.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Sleeps 2", size: "25 m²", fact: "Thick stone walls that keep it cool in summer" },
-      { slug: "murgia", name: "Murgia", sleeps: "Sleeps 2", size: "35 m²", fact: "Windows facing east and a ceiling of terracotta cylinders" },
+      { slug: "murgia", name: "Murgia", sleeps: "Sleeps 2", size: "32 m²", fact: "Windows facing east and a ceiling of terracotta cylinders" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Sleeps 4", size: "54 m²", fact: "Two connecting rooms and a door that opens straight onto the courtyard" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Sleeps 4", size: "50 m²", fact: "Two separate bedrooms and a private sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Sleeps 3", size: "60 m²", fact: "A panoramic terrace over the olive groves" },
@@ -130,7 +130,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       "Tutte le camere hanno il camino. Coloni e Murgia sono per le coppie, le Family Suite per chi viaggia con i bambini, e nella Suite Deluxe Masseria si dorme in tre.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Per 2 persone", size: "25 m²", fact: "Spessi muri di pietra che la tengono fresca d'estate" },
-      { slug: "murgia", name: "Murgia", sleeps: "Per 2 persone", size: "35 m²", fact: "Finestre a est e un soffitto in cilindri di terracotta" },
+      { slug: "murgia", name: "Murgia", sleeps: "Per 2 persone", size: "32 m²", fact: "Finestre a est e un soffitto in cilindri di terracotta" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Per 4 persone", size: "54 m²", fact: "Due camere comunicanti e una porta che dà direttamente sulla corte" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Per 4 persone", size: "50 m²", fact: "Due camere da letto separate e una sauna privata" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Per 3 persone", size: "60 m²", fact: "Una terrazza panoramica sugli uliveti" },
@@ -192,7 +192,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       "Toutes les chambres ont une cheminée. Coloni et Murgia conviennent aux couples, les Family Suites à ceux qui voyagent avec des enfants, et la Suite Deluxe Masseria accueille trois personnes.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Pour 2 personnes", size: "25 m²", fact: "D'épais murs de pierre qui la gardent fraîche en été" },
-      { slug: "murgia", name: "Murgia", sleeps: "Pour 2 personnes", size: "35 m²", fact: "Des fenêtres à l'est et un plafond en cylindres de terre cuite" },
+      { slug: "murgia", name: "Murgia", sleeps: "Pour 2 personnes", size: "32 m²", fact: "Des fenêtres à l'est et un plafond en cylindres de terre cuite" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Pour 4 personnes", size: "54 m²", fact: "Deux chambres communicantes et une porte qui donne directement sur la cour" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Pour 4 personnes", size: "50 m²", fact: "Deux chambres séparées et un sauna privé" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Pour 3 personnes", size: "60 m²", fact: "Une terrasse panoramique sur les oliveraies" },
@@ -254,7 +254,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       "Alle Zimmer haben einen Kamin. Coloni und Murgia eignen sich für Paare, die Family Suites für alle, die mit Kindern reisen. In der Suite Deluxe Masseria können drei Personen schlafen.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Für 2 Personen", size: "25 m²", fact: "Dicke Steinmauern, die es im Sommer kühl halten" },
-      { slug: "murgia", name: "Murgia", sleeps: "Für 2 Personen", size: "35 m²", fact: "Fenster nach Osten und eine Decke aus Terrakotta-Zylindern" },
+      { slug: "murgia", name: "Murgia", sleeps: "Für 2 Personen", size: "32 m²", fact: "Fenster nach Osten und eine Decke aus Terrakotta-Zylindern" },
       { slug: "family-suite", name: "Family Suite", sleeps: "Für 4 Personen", size: "54 m²", fact: "Zwei verbundene Zimmer und eine Tür, die direkt in den Innenhof führt" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Für 4 Personen", size: "50 m²", fact: "Zwei getrennte Schlafzimmer und eine private Sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Für 3 Personen", size: "60 m²", fact: "Eine Panoramaterrasse mit Blick über die Olivenhaine" },

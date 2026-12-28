@@ -84,7 +84,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Named for the Alta Murgia National Park — the wild uplands whose silence belongs to it. East-facing windows keep the light soft and even through the day, falling across whitewashed stone and a vaulted ceiling.",
           "A brass bed from the 1800s, a ceiling of terracotta cylinders, a natural sheepskin on the beds, and natural linen throughout. A room made for slow mornings and long, unhurried rest.",
         ],
-        details: ["Sleeps 2, 35 m²", "Vaulted ceiling", "Brass bed from the 1800s", "Bathtub, AC, TV, minibar, wifi"],
+        details: ["Sleeps 2, 32 m²", "Vaulted ceiling", "Brass bed from the 1800s", "Bathtub, AC, TV, minibar, wifi"],
         img: IMG.masseria,
         gallery: [
           "/rooms/murgia-1.jpg",
@@ -208,7 +208,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Chiamata come il Parco Nazionale dell'Alta Murgia — gli altopiani selvaggi il cui silenzio le appartiene. Le finestre a est mantengono la luce morbida e uniforme durante il giorno, posandosi sulla pietra imbiancata e su una volta a botte.",
           "Un letto in ottone dell'Ottocento, soffitto in cilindri di terracotta, un montone naturale sui letti e lino naturale ovunque. Una camera fatta per mattine lente e riposo lungo e senza fretta.",
         ],
-        details: ["Per 2, 35 m²", "Volta a botte", "Letto in ottone dell'Ottocento", "Vasca da bagno, aria condizionata, TV, minibar, wifi"],
+        details: ["Per 2, 32 m²", "Volta a botte", "Letto in ottone dell'Ottocento", "Vasca da bagno, aria condizionata, TV, minibar, wifi"],
         img: IMG.masseria,
         gallery: [
           "/rooms/murgia-1.jpg",
@@ -332,7 +332,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Baptisée d'après le Parc national de l'Alta Murgia, ces hauts plateaux sauvages dont elle partage le silence. Les fenêtres orientées à l'est gardent une lumière douce et égale tout au long de la journée, qui glisse sur la pierre blanchie à la chaux et sur le plafond voûté.",
           "Un lit en laiton du XIXe siècle, un plafond en cylindres de terre cuite, une peau de mouton naturelle sur les lits et du lin naturel partout. Une chambre faite pour les matins lents et le repos sans hâte.",
         ],
-        details: ["Pour 2, 35 m²", "Plafond voûté", "Lit en laiton du XIXe siècle", "Baignoire, climatisation, TV, minibar, wifi"],
+        details: ["Pour 2, 32 m²", "Plafond voûté", "Lit en laiton du XIXe siècle", "Baignoire, climatisation, TV, minibar, wifi"],
         img: IMG.masseria,
         gallery: [
           "/rooms/murgia-1.jpg",
@@ -456,7 +456,7 @@ export const rooms: Record<"en" | "it" | "fr" | "de", RoomsContent> = {
           "Benannt nach dem Nationalpark Alta Murgia, der wilden Hochebene, deren Stille es teilt. Die nach Osten gerichteten Fenster lassen das Licht den ganzen Tag weich und gleichmäßig über weiß gekalkten Stein und ein Gewölbe fallen.",
           "Ein Messingbett aus dem 19. Jahrhundert, eine Decke aus Terrakotta-Zylindern, ein naturbelassenes Schaffell auf den Betten und überall naturbelassenes Leinen. Ein Zimmer für langsame Morgen und lange, ungestörte Ruhe.",
         ],
-        details: ["Für 2 Personen, 35 m²", "Gewölbedecke", "Messingbett aus dem 19. Jahrhundert", "Badewanne, Klimaanlage, TV, Minibar, WLAN"],
+        details: ["Für 2 Personen, 32 m²", "Gewölbedecke", "Messingbett aus dem 19. Jahrhundert", "Badewanne, Klimaanlage, TV, Minibar, WLAN"],
         img: IMG.masseria,
         gallery: [
           "/rooms/murgia-1.jpg",

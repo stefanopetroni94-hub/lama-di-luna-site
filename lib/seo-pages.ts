@@ -251,10 +251,10 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     de: { title: "Doppelzimmer Coloni | Lama di Luna", description: "Einst das Zuhause von Siedlern: dicke Steinmauern, offener Kamin, Betten aus Pinie und Olivenholz, Fenster zum Innenhof. Für 2 Personen, 25 m²." },
   },
   "rooms/murgia": {
-    en: { title: "Murgia Double Room | Lama di Luna", description: "Whitewashed stone, a ceiling of terracotta cylinders, a brass bed, natural sheepskin and linen. Sleeps 2, 35 m², open fireplace." },
-    it: { title: "Camera doppia Murgia | Lama di Luna", description: "Pietra bianca, soffitto a volta in cilindri di terracotta, letto in ottone e luce da est. Per 2 persone, 35 m², con camino aperto." },
-    fr: { title: "Chambre double Murgia | Lama di Luna", description: "Pierre blanchie, plafond voûté en cylindres de terre cuite, lit en laiton et lumière de l'est. Pour 2 personnes, 35 m², avec cheminée ouverte." },
-    de: { title: "Doppelzimmer Murgia | Lama di Luna", description: "Weiß gekalkter Stein, eine Decke aus Terrakotta-Zylindern, ein Messingbett, Schaffell und Leinen. Für 2 Personen, 35 m², mit offenem Kamin." },
+    en: { title: "Murgia Double Room | Lama di Luna", description: "Whitewashed stone, a ceiling of terracotta cylinders, a brass bed, natural sheepskin and linen. Sleeps 2, 32 m², open fireplace." },
+    it: { title: "Camera doppia Murgia | Lama di Luna", description: "Pietra bianca, soffitto a volta in cilindri di terracotta, letto in ottone e luce da est. Per 2 persone, 32 m², con camino aperto." },
+    fr: { title: "Chambre double Murgia | Lama di Luna", description: "Pierre blanchie, plafond voûté en cylindres de terre cuite, lit en laiton et lumière de l'est. Pour 2 personnes, 32 m², avec cheminée ouverte." },
+    de: { title: "Doppelzimmer Murgia | Lama di Luna", description: "Weiß gekalkter Stein, eine Decke aus Terrakotta-Zylindern, ein Messingbett, Schaffell und Leinen. Für 2 Personen, 32 m², mit offenem Kamin." },
   },
   "rooms/family-suite": {
     en: { title: "Family Suite, Two Connecting Rooms | Lama di Luna", description: "Two large connecting rooms with a shared bathroom, a jacuzzi bathtub and a door onto the courtyard for the children. Sleeps 4, 54 m²." },
