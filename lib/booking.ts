@@ -19,8 +19,9 @@ function validStay(stay?: Stay): stay is Stay {
 // With a valid stay, Amenitiz opens straight on the available rooms
 // (start_date, end_date, adults, children: the params its own engine reads).
 // Without one, it opens on its date picker.
-export function engineUrl(stay?: { start_date?: string; end_date?: string; adults?: string }) {
-  const base = `${BOOKING_HOST}/booking/room`
+// The engine opens in the language of the page when a locale is given (/en, /it, /fr, /de addresses of the engine).
+export function engineUrl(stay?: { start_date?: string; end_date?: string; adults?: string }, locale?: Locale) {
+  const base = `${BOOKING_HOST}${locale ? `/${locale}` : ""}/booking/room`
   if (!stay?.start_date || !stay.end_date || stay.end_date <= stay.start_date) {
     return `${base}#DatesGuests-BE`
   }

@@ -18,12 +18,12 @@ export function BookingSheet({ locale }: { locale: Locale }) {
   useEffect(() => {
     const onOpen = (e: Event) => {
       const stay = (e as CustomEvent<Stay | undefined>).detail
-      setSrc(engineUrl(stay))
+      setSrc(engineUrl(stay, locale))
       setOpen(true)
     }
     window.addEventListener(OPEN_BOOKING_EVENT, onOpen)
     return () => window.removeEventListener(OPEN_BOOKING_EVENT, onOpen)
-  }, [])
+  }, [locale])
 
   useEffect(() => {
     if (!open) return
