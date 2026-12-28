@@ -210,16 +210,16 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   },
   "whole-masseria": {
     en: {
-      title: "Whole Masseria in Puglia for Groups, Families | Lama di Luna",
+      title: "Whole Masseria in Puglia for Families & Groups | Lama di Luna",
       description: "Reserve an entire masseria in Puglia for your family or group of friends: eleven rooms for up to 27 people, with the pool, courtyard and refectory.",
     },
     it: {
       title: "Masseria in esclusiva in Puglia per gruppi | Lama di Luna",
-      description: "Una masseria in esclusiva in Puglia per famiglie e gruppi di amici: undici camere fino a 27 persone, con piscina, corte interna e refettorio.",
+      description: "Una masseria in esclusiva in Puglia per famiglie e gruppi di amici: undici camere per un massimo di 27 persone, con piscina, corte interna e refettorio.",
     },
     fr: {
-      title: "Masseria entière pour groupes, Pouilles | Lama di Luna",
-      description: "Une masseria entière dans les Pouilles pour une famille ou un groupe d'amis : onze chambres jusqu'à 27 personnes, avec piscine, cour et réfectoire.",
+      title: "Masseria entière pour groupes dans les Pouilles | Lama di Luna",
+      description: "Une masseria entière dans les Pouilles pour une famille ou un groupe d'amis : onze chambres pour 27 personnes maximum, avec piscine, cour et réfectoire.",
     },
     de: {
       title: "Ganze Masseria für Gruppen in Apulien | Lama di Luna",

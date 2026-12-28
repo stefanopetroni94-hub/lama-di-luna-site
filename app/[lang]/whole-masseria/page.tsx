@@ -22,37 +22,40 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 // Plain descriptions of the photos, in the words people search with, in every language.
 const ALT: Record<string, Record<Locale, string>> = {
   hero: {
-    en: "Long tables set for dinner under string lights in the courtyard of the masseria in Puglia",
-    it: "Lunghe tavole apparecchiate per la cena sotto le luci nella corte della masseria in Puglia",
-    fr: "De longues tables dressées pour le dîner sous des guirlandes dans la cour de la masseria dans les Pouilles",
-    de: "Lange Tische für das Abendessen unter Lichterketten im Hof der Masseria in Apulien",
+    en: "The whole masseria in Puglia from above, with its courtyard among the olive groves",
+    it: "L'intera masseria in Puglia vista dall'alto, con la corte tra gli uliveti",
+    fr: "Toute la masseria dans les Pouilles vue du ciel, avec sa cour au milieu des oliveraies",
+    de: "Die ganze Masseria in Apulien von oben, mit dem Innenhof zwischen den Olivenhainen",
   },
   children: {
     en: "Two children stroking a horse at sunset near the masseria in Puglia",
     it: "Due bambini accarezzano un cavallo al tramonto vicino alla masseria in Puglia",
-    fr: "Deux enfants caressent un cheval au coucher du soleil près de la masseria dans les Pouilles",
+    fr: "Deux enfants caressent un cheval au coucher du soleil près de la masseria, dans les Pouilles",
     de: "Zwei Kinder streicheln bei Sonnenuntergang ein Pferd nahe der Masseria in Apulien",
   },
   lawn: {
     en: "Guests sitting together on the lawn of the masseria",
-    it: "Gli ospiti seduti insieme sul prato della masseria",
-    fr: "Les invités assis ensemble sur la pelouse de la masseria",
+    it: "Ospiti seduti insieme sul prato della masseria",
+    fr: "Des hôtes assis ensemble sur la pelouse de la masseria",
     de: "Gäste sitzen gemeinsam auf dem Rasen der Masseria",
   },
   pizza: {
     en: "The pizza maker tossing dough in front of the wood-fired oven",
     it: "Il pizzaiolo lancia l'impasto davanti al forno a legna",
-    fr: "Le pizzaïolo fait tourner la pâte devant le four à bois",
-    de: "Der Pizzabäcker wirbelt den Teig vor dem Holzofen",
+    fr: "Le pizzaïolo lance la pâte devant le four à bois",
+    de: "Der Pizzabäcker wirft den Teig vor dem Holzofen in die Luft",
   },
 }
+
+// Keeps a colon (French writes a space before it) and "m²" on the same line as the word or number before them.
+const joined = (s: string) => s.replace(/ (?=:|m²)/g, "\u00a0")
 
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
     <>
       {parts.map((p, i) =>
         typeof p === "string" ? (
-          <span key={i}>{p}</span>
+          <span key={i}>{joined(p)}</span>
         ) : (
           <Link key={i} href={`/${lang}/${p.path}`} className="title-link whole-link">
             {p.text}
@@ -81,10 +84,13 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
     ...(og ? { image: `${SITE_URL}${og}` } : {}),
     numberOfRooms: 11,
     maximumAttendeeCapacity: 27,
+    telephone: "+39 0883569505",
     address: {
       "@type": "PostalAddress",
+      streetAddress: "Contrada Lama di Luna, SN, Frazione Montegrosso",
       addressLocality: "Andria",
-      addressRegion: "Puglia",
+      postalCode: "76123",
+      addressRegion: "BT",
       addressCountry: "IT",
     },
   }
@@ -103,7 +109,7 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
         <div className="statement-inner">
           <h1>{c.title}</h1>
           <div className="statement-body">
-            <p>{c.intro}</p>
+            <p>{joined(c.intro)}</p>
           </div>
         </div>
       </section>
@@ -147,7 +153,7 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
                   <Link href={`/${lang}/rooms/${r.slug}`} className="title-link whole-link">
                     {r.name}
                   </Link>
-                  . {r.sleeps}, {r.size}. {r.fact}
+                  . {r.sleeps}, {joined(r.size)}. {r.fact}
                 </li>
               ))}
             </ul>
@@ -158,10 +164,10 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
 
       <section>
         <div
-          className="full-photo"
+          className="full-photo whole-pizza"
           role="img"
           aria-label={ALT.pizza[lang]}
-          style={{ backgroundImage: "url('/whatsapp/20261016_175033_1666387138399659.jpg')", backgroundPosition: "center 40%" }}
+          style={{ backgroundImage: "url('/whatsapp/20261016_175033_1666387138399659.jpg')" }}
         />
       </section>
 

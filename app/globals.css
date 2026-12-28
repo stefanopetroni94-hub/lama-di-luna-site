@@ -229,7 +229,7 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("/whatsapp/20261016_161421_1628140715574615.jpg") center 55% / cover no-repeat;
+  background: url("/hero-masseria-centered.jpg") center 58% / cover no-repeat;
 }
 /* vintage magazine look, deeper blacks, on every photo of the site */
 .hero--home::before,
@@ -4105,6 +4105,15 @@ html:has(#enquire) {
   .full-photo.farm-photo {
     background-size: cover;
     background-position: 45% 40%;
+  }
+}
+/* whole masseria page: on a phone the crop moves right, so the pizza maker's face stays whole */
+.full-photo.whole-pizza {
+  background-position: center 40%;
+}
+@media (max-width: 700px) {
+  .full-photo.whole-pizza {
+    background-position: 72% 40%;
   }
 }
 .farm-split {
