@@ -5,12 +5,12 @@ import { useEffect, useRef } from "react"
 import { OPEN_BOOKING_EVENT } from "@/components/booking-sheet"
 import { engineUrl } from "@/lib/booking"
 import { STAT_EVENT, type Stat } from "@/lib/stat"
+import { statisticsAllowed, visit } from "@/lib/visit"
 
 // Counts visits without cookies and without personal details. Nothing is stored on the visitor's device:
 // the visit number lives only while the page is open. Refusing "Statistics" in the cookie panel switches it off.
 // Everything goes to our own address, ld.lamadiluna.com, and never what a visitor types.
 const ENDPOINT = "https://ld.lamadiluna.com/e"
-const CONSENT_KEY = "ldl-cookie-consent"
 const STAFF_KEY = "ldl-staff"
 const STAFF_WORD = "murgia-7f3k9"
 
@@ -21,31 +21,7 @@ const ENGINE_STEPS: Record<string, string> = {
   purchase: "booking_paid",
 }
 
-type Landing = { v: string; r: string; u: { s: string; m: string; c: string } }
-let landing: Landing | null = null
 let load = 0
-
-// Only the name of the site someone came from, never the full address.
-function cameFrom() {
-  try {
-    const u = new URL(document.referrer)
-    return `${u.protocol}//${u.hostname}/`
-  } catch {
-    return ""
-  }
-}
-
-function visit(): Landing {
-  if (landing) return landing
-  const q = new URLSearchParams(window.location.search)
-  const id = Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("")
-  landing = {
-    v: id,
-    r: cameFrom(),
-    u: { s: q.get("utm_source") ?? "", m: q.get("utm_medium") ?? "", c: q.get("utm_campaign") ?? "" },
-  }
-  return landing
-}
 
 function read(key: string) {
   try {
@@ -57,12 +33,7 @@ function read(key: string) {
 
 function allowed() {
   if (window.location.hostname !== "www.lamadiluna.com" || navigator.webdriver) return false
-  try {
-    const choice = JSON.parse(read(CONSENT_KEY) ?? "null")
-    return !(choice && choice.statistics === false)
-  } catch {
-    return true
-  }
+  return statisticsAllowed()
 }
 
 function send(name: string, props?: Stat["props"], path = window.location.pathname) {
@@ -100,6 +71,9 @@ export function SiteStats() {
       if (staff === "0") window.localStorage.removeItem(STAFF_KEY)
     } catch {}
 
+    try {
+      visit() // remember the first page, in memory only
+    } catch {}
     send("pageview", { load: ++load })
 
     const here = window.location.pathname

@@ -24,7 +24,7 @@ export async function POST(req: Request) {
     secret: SECRET,
     type,
     lang: clip(body.lang, 5),
-    page: clip(body.page, 300),
+    page: clip(body.page, 400),
     name: clip(body.name, 100),
     surname: clip(body.surname, 100),
     email: clip(body.email, 200),
