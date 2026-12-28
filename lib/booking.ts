@@ -46,3 +46,13 @@ export function bookingUrl(locale: Locale, stay?: Stay) {
   })
   return `${base}?${q}`
 }
+
+// First day the engine takes bookings: 23 April 2027. Read from the Amenitiz engine on 28 Dec 2026
+// (20 to 22 April closed, 23 to 25 April open), not confirmed by the family. Used only to start the
+// date pickers there while today is before it. Once today passes it, the pickers start on today
+// and this constant has no effect. No closing day is written: the engine says when it is closed.
+const FIRST_OPEN_DAY = "2027-04-23"
+
+export function firstBookableDay(today: string) {
+  return today < FIRST_OPEN_DAY ? FIRST_OPEN_DAY : today
+}

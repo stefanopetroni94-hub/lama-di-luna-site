@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { useEffect, useState } from "react"
+import { BookingHelp } from "@/components/booking-help"
 import { engineUrl } from "@/lib/booking"
 import { chrome, type Locale } from "@/lib/i18n"
 
@@ -50,6 +51,7 @@ export function BookingSheet({ locale }: { locale: Locale }) {
           {t.close}
         </button>
       </div>
+      <BookingHelp locale={locale} className="booking-sheet-help" />
       <div className="booking-sheet-body">
         {src ? <iframe className="booking-sheet-frame" src={src} title={t.book} /> : null}
       </div>
