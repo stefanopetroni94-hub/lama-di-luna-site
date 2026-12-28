@@ -51,6 +51,19 @@ const pages = {
   ),
 }
 
+// Addresses typed or linked without a language. One 308 hop straight to the English page (the default language).
+// /exclusive goes straight to whole-masseria, which is where /en/exclusive ends, so it is still one hop.
+const bare = [
+  "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "farm", "story",
+  "restaurant", "experiences", "booking", "privacy",
+]
+const bareRedirects = [
+  ...bare.map((p) => ({ source: `/${p}`, destination: `/en/${p}`, permanent: true })),
+  { source: "/exclusive", destination: "/en/whole-masseria", permanent: true },
+  { source: "/rooms/:slug", destination: "/en/rooms/:slug", permanent: true },
+  { source: "/experiences/:slug", destination: "/en/experiences/:slug", permanent: true },
+]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   typescript: {
@@ -60,11 +73,14 @@ const nextConfig = {
     unoptimized: true,
   },
   async redirects() {
-    return Object.entries(pages).map(([source, destination]) => ({
-      source: `/${source}`,
-      destination,
-      permanent: true,
-    }))
+    return [
+      ...Object.entries(pages).map(([source, destination]) => ({
+        source: `/${source}`,
+        destination,
+        permanent: true,
+      })),
+      ...bareRedirects,
+    ]
   },
 }
 
