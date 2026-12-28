@@ -72,6 +72,10 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // app/global-not-found.tsx: the 404 page for addresses that are not under a language
+  experimental: {
+    globalNotFound: true,
+  },
   async redirects() {
     return [
       ...Object.entries(pages).map(([source, destination]) => ({
