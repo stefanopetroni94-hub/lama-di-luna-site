@@ -1,16 +1,25 @@
 import { stat } from "@/lib/stat"
+import { requestSource } from "@/lib/visit"
 
 // Shared by the contact and newsletter forms: posts to /api/lead.
 export async function sendLead(fields: Record<string, string>): Promise<boolean> {
-  const ok = await post(fields)
-  // only which form it was and whether it went through, never what was written
+  // only which form it was, never what was written
   const kind = /^(WEDDING|RETREAT|WHOLE MASSERIA) ENQUIRY/.exec(fields.message ?? "")?.[1].toLowerCase().replace(" ", "-") ?? fields.type ?? "contact"
+  const ok = await post(fields, kind)
   // the hidden field is only ever filled by a machine
   if (!fields.website) stat(ok ? "enquiry_sent" : "enquiry_failed", { kind })
   return ok
 }
 
-async function post(fields: Record<string, string>): Promise<boolean> {
+// The page column of the family's sheet: the page, the type of request and where it came from.
+// The email does not show it. The wedding form stays as Agostino made it: page only.
+function pageNote(kind: string) {
+  const page = window.location.pathname
+  if (kind === "wedding" || kind === "newsletter") return page
+  return [page, `type: ${kind}`, requestSource()].filter(Boolean).join(" | ")
+}
+
+async function post(fields: Record<string, string>, kind: string): Promise<boolean> {
   try {
     const res = await fetch("/api/lead", {
       method: "POST",
@@ -18,7 +27,7 @@ async function post(fields: Record<string, string>): Promise<boolean> {
       body: JSON.stringify({
         ...fields,
         lang: document.documentElement.lang,
-        page: window.location.pathname,
+        page: pageNote(kind),
       }),
     })
     return res.ok
