@@ -2071,7 +2071,9 @@ footer {
 }
 .footer-links {
   display: flex;
-  gap: 1.8rem;
+  /* must wrap: one long row made every page wider than the phone and cut off the Book button */
+  flex-wrap: wrap;
+  gap: 1rem 1.8rem;
   align-items: center;
   padding-left: 5rem;
   }
@@ -5568,7 +5570,8 @@ html:has(#enquire) {
   footer {
     flex-direction: column;
     align-items: flex-start;
-    padding: 2rem 1.3rem;
+    /* room at the end for the round cookie and WhatsApp buttons, they covered the CIN code */
+    padding: 2rem 1.3rem 5.5rem;
   }
   .hero-video {
     aspect-ratio: 4/5;
@@ -5766,3 +5769,21 @@ html:has(#enquire) {
 .cart-pay:disabled { opacity: .4; cursor: default; }
 .cart-empty { text-align: center; padding: 2rem 1rem 6rem; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
 @media (max-width: 800px) { .cart { grid-template-columns: 1fr; gap: 2rem; } .cart-line { grid-template-columns: 56px 1fr auto; } .cart-line-price { grid-column: 2 / 4; text-align: right; } }
+
+/* long German words break on phones instead of widening the page and cutting off the Book button */
+@media (max-width: 900px) {
+  .page-header h1,
+  .privacy-page h2,
+  .perk h3 {
+    overflow-wrap: anywhere;
+  }
+  .page-header h1:lang(de),
+  .privacy-page h2:lang(de),
+  .perk h3:lang(de) {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    /* at least 8 letters after the break: Bestpreis-garantie, not Bestpreisga-rantie */
+    -webkit-hyphenate-limit-after: 8;
+    hyphenate-limit-chars: 12 4 8;
+  }
+}
