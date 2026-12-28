@@ -208,6 +208,24 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Die ganze Masseria für Yoga, Wellness, Firmenretreats oder Familientreffen: elf Zimmer für bis zu 27 Personen, mit Pool und Refektorium ganz für Sie.",
     },
   },
+  stay: {
+    en: {
+      title: "Farm Stay in Puglia with Pool, near Andria | Lama di Luna",
+      description: "An organic farm stay (agriturismo) in northern Puglia near Andria: 11 rooms, a pool over the olive trees, dinner at The Veranda and breakfast in the old refectory.",
+    },
+    it: {
+      title: "Agriturismo in Puglia con piscina vicino ad Andria",
+      description: "Agriturismo biologico nel nord della Puglia, vicino ad Andria: 11 camere, una piscina sugli ulivi, la cena alla Veranda e la colazione nell'antico refettorio.",
+    },
+    fr: {
+      title: "Agritourisme dans les Pouilles avec piscine, près d'Andria",
+      description: "Un agritourisme biologique dans le nord des Pouilles, près d'Andria : 11 chambres, une piscine face aux oliviers, le dîner à La Véranda et le petit déjeuner dans l'ancien réfectoire.",
+    },
+    de: {
+      title: "Agriturismo in Apulien mit Pool bei Andria | Lama di Luna",
+      description: "Ein biologischer Agriturismo im Norden Apuliens bei Andria: 11 Zimmer, ein Pool mit Blick auf die Olivenbäume, Abendessen in Die Veranda und Frühstück im alten Refektorium.",
+    },
+  },
   "whole-masseria": {
     en: {
       title: "Whole Masseria in Puglia for Families & Groups | Lama di Luna",

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { CookieLink } from "@/components/cookie-link"
 import { chrome, type Locale } from "@/lib/i18n"
+import { stay } from "@/lib/content/stay"
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const f = chrome[locale].footer
@@ -31,6 +32,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/tripadvisor.svg)", maskImage: "url(/logos/tripadvisor.svg)" }}
           />
         </a>
+        <Link href={`/${locale}/stay`}>{stay[locale].linkFromFooter}</Link>
         <Link href={`/${locale}/privacy`}>{f.privacy}</Link>
         <CookieLink label={f.cookies} />
       </div>

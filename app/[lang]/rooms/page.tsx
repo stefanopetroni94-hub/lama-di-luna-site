@@ -11,6 +11,7 @@ import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
 import { Scopri } from "@/components/scopri"
 import { wholeMasseria } from "@/lib/content/whole-masseria"
+import { stay } from "@/lib/content/stay"
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -65,6 +66,7 @@ export default async function RoomsPage({ params }: { params: Promise<{ lang: st
 
         <div className="rooms-cta rooms-cta--whole">
           <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRooms}</Scopri>
+          <Scopri href={`/${lang}/stay`}>{stay[lang].linkFromRooms}</Scopri>
         </div>
       </div>
 
