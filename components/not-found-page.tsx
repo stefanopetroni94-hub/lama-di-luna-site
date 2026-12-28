@@ -14,7 +14,7 @@ const TEXT: Record<Locale, { title: string; text: string }> = {
 }
 
 // Where a lost visitor most likely wants to go.
-const LINKS = ["rooms", "weddings", "whole-masseria", "retreats", "contact"]
+const LINKS = ["rooms", "weddings", "retreats", "contact"]
 
 /** The 404 page, in the language of the address when it starts with one (/it/..., /fr/...), English otherwise. */
 export function NotFoundPage() {
