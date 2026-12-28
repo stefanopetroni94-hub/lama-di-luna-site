@@ -7,6 +7,7 @@ export const OG_IMAGES: Record<string, string> = {
   "story": "/og/whatsapp-20261030_075504_982971887620842.jpg",
   "experiences": "/og/whatsapp-20261028_065214_1516459033640755.jpg",
   "retreats": "/og/whatsapp-20261127_144026_951361567912638.jpg",
+  "whole-masseria": "/og/whatsapp-20261016_161421_1628140715574615.jpg",
   "contact": "/og/lamadiluna-courtyard-stars.jpg",
   "booking": "/og/lamadiluna-courtyard-stars.jpg",
   "privacy": "/og/lamadiluna-courtyard-stars.jpg",

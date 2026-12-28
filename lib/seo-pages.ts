@@ -208,6 +208,24 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Die ganze Masseria für Yoga, Wellness, Firmenretreats oder Familientreffen: elf Zimmer für bis zu 27 Personen, mit Pool und Refektorium ganz für Sie.",
     },
   },
+  "whole-masseria": {
+    en: {
+      title: "Whole Masseria in Puglia for Groups, Families | Lama di Luna",
+      description: "Reserve an entire masseria in Puglia for your family or group of friends: eleven rooms for up to 27 people, with the pool, courtyard and refectory.",
+    },
+    it: {
+      title: "Masseria in esclusiva in Puglia per gruppi | Lama di Luna",
+      description: "Una masseria in esclusiva in Puglia per famiglie e gruppi di amici: undici camere fino a 27 persone, con piscina, corte interna e refettorio.",
+    },
+    fr: {
+      title: "Masseria entière pour groupes, Pouilles | Lama di Luna",
+      description: "Une masseria entière dans les Pouilles pour une famille ou un groupe d'amis : onze chambres jusqu'à 27 personnes, avec piscine, cour et réfectoire.",
+    },
+    de: {
+      title: "Ganze Masseria für Gruppen in Apulien | Lama di Luna",
+      description: "Eine ganze Masseria in Apulien für Familien und Freundesgruppen: elf Zimmer für bis zu 27 Personen, mit Pool, Innenhof und Refektorium.",
+    },
+  },
   "rooms/coloni": {
     en: { title: "Coloni Double Room | Lama di Luna", description: "Once a settler's home: thick stone walls, an open fireplace, pine and olive wood beds and a window onto the courtyard. Sleeps 2, 25 m²." },
     it: { title: "Camera doppia Coloni | Lama di Luna", description: "Un tempo casa dei coloni: spessi muri di pietra, camino aperto, letti in pino e legno d'ulivo, finestra sulla corte interna. Per 2 persone, 25 m²." },

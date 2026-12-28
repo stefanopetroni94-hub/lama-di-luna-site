@@ -9,6 +9,8 @@ import { BackLink } from "@/components/back-link"
 import { HOME, isLocale, type Locale } from "@/lib/i18n"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
+import { Scopri } from "@/components/scopri"
+import { wholeMasseria } from "@/lib/content/whole-masseria"
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -60,6 +62,10 @@ export default async function RoomsPage({ params }: { params: Promise<{ lang: st
             <RoomCard key={room.slug} room={room} c={c} lang={lang} />
           ))}
         </section>
+
+        <div className="rooms-cta rooms-cta--whole">
+          <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRooms}</Scopri>
+        </div>
       </div>
 
       <SiteFooter locale={lang} />

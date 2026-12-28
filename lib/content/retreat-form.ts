@@ -11,6 +11,9 @@ export type RetreatFormLabels = {
   types: string[]
   retreatLabel: string
   retreats: string[]
+  // only the whole masseria page uses these: the one choice that replaces the two retreat choices
+  occasionLabel: string
+  occasions: string[]
   more: string
   select: string
   privacyBefore: string
@@ -32,6 +35,8 @@ export const retreatForm: Record<Locale, RetreatFormLabels> = {
     types: ["Retreat", "Company meeting", "Family gathering", "Something else"],
     retreatLabel: "Type of retreat",
     retreats: ["Yoga", "Wellness", "Mindfulness", "Business", "Food & wine", "Personal growth", "Something else"],
+    occasionLabel: "Type of gathering",
+    occasions: ["Family gathering", "Friends", "Birthday or anniversary", "Company meeting", "Something else"],
     more: "Tell us more",
     select: "Select",
     privacyBefore: "I have read and accept the ",
@@ -51,6 +56,8 @@ export const retreatForm: Record<Locale, RetreatFormLabels> = {
     types: ["Ritiro", "Riunione aziendale", "Riunione di famiglia", "Altro"],
     retreatLabel: "Che tipo di ritiro",
     retreats: ["Yoga", "Benessere", "Mindfulness", "Aziendale", "Enogastronomia", "Crescita personale", "Altro"],
+    occasionLabel: "Tipo di incontro",
+    occasions: ["Riunione di famiglia", "Amici", "Compleanno o anniversario", "Riunione aziendale", "Altro"],
     more: "Raccontaci di più",
     select: "Seleziona",
     privacyBefore: "Ho letto e accetto la ",
@@ -70,6 +77,8 @@ export const retreatForm: Record<Locale, RetreatFormLabels> = {
     types: ["Retraite", "Réunion d'entreprise", "Réunion de famille", "Autre"],
     retreatLabel: "Type de retraite",
     retreats: ["Yoga", "Bien-être", "Pleine conscience", "Entreprise", "Gastronomie et vin", "Développement personnel", "Autre"],
+    occasionLabel: "Type de rencontre",
+    occasions: ["Réunion de famille", "Amis", "Anniversaire ou fête", "Réunion d'entreprise", "Autre"],
     more: "Dites-nous en plus",
     select: "Sélectionner",
     privacyBefore: "J'ai lu et j'accepte la ",
@@ -89,6 +98,8 @@ export const retreatForm: Record<Locale, RetreatFormLabels> = {
     types: ["Retreat", "Firmentreffen", "Familientreffen", "Etwas anderes"],
     retreatLabel: "Art des Retreats",
     retreats: ["Yoga", "Wellness", "Achtsamkeit", "Firmen-Retreat", "Kulinarik und Wein", "Persönliches Wachstum", "Etwas anderes"],
+    occasionLabel: "Art des Treffens",
+    occasions: ["Familientreffen", "Freunde", "Geburtstag oder Jubiläum", "Firmentreffen", "Etwas anderes"],
     more: "Erzählen Sie uns mehr",
     select: "Auswählen",
     privacyBefore: "Ich habe die ",

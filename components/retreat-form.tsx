@@ -11,8 +11,18 @@ import { retreatForm, type RetreatFormLabels } from "@/lib/content/retreat-form"
 const EN = retreatForm.en
 
 /** Enquiry to reserve the whole masseria (retreats, company meetings, family gatherings). Same way of sending as the
- *  wedding form: /api/lead, with a "RETREAT ENQUIRY" line at the top of the message. */
-export function RetreatForm({ privacyHref, labels }: { privacyHref: string; labels: RetreatFormLabels }) {
+ *  wedding form: /api/lead, with a "RETREAT ENQUIRY" line at the top of the message ("WHOLE MASSERIA ENQUIRY" on the whole masseria page). */
+export function RetreatForm({
+  privacyHref,
+  labels,
+  kind = "retreat",
+}: {
+  privacyHref: string
+  labels: RetreatFormLabels
+  /** "whole-masseria" is the form of the whole masseria page: one choice about the gathering instead of the two retreat choices. */
+  kind?: "retreat" | "whole-masseria"
+}) {
+  const whole = kind === "whole-masseria"
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
 
   return (
@@ -22,15 +32,17 @@ export function RetreatForm({ privacyHref, labels }: { privacyHref: string; labe
         e.preventDefault()
         const form = e.currentTarget
         const val = (id: string) => (form.elements.namedItem(id) as HTMLInputElement | null)?.value.trim() ?? ""
+        const choices = whole
+          ? [`Type of gathering: ${val("occasion") || "-"}`]
+          : [`Type of stay: ${val("type") || "-"}`, `Type of retreat: ${val("retreat") || "-"}`]
         const message = [
-          `RETREAT ENQUIRY | ${val("names")} | ${val("date")}`,
+          `${whole ? "WHOLE MASSERIA" : "RETREAT"} ENQUIRY | ${val("names")} | ${val("date")}`,
           "",
           `Name: ${val("names")}`,
           `Country: ${val("country")}`,
           `Preferred dates or period: ${val("date")}`,
           `Number of guests: ${val("guests")}`,
-          `Type of stay: ${val("type") || "-"}`,
-          `Type of retreat: ${val("retreat") || "-"}`,
+          ...choices,
           `Language of the page: ${document.documentElement.lang}`,
           "",
           val("more") || "(no further notes)",
@@ -46,7 +58,7 @@ export function RetreatForm({ privacyHref, labels }: { privacyHref: string; labe
         })
         setStatus(ok ? "sent" : "error")
         if (ok) {
-          track("retreat_enquiry")
+          track(whole ? "whole_masseria_enquiry" : "retreat_enquiry")
           form.reset()
         }
       }}
@@ -64,15 +76,25 @@ export function RetreatForm({ privacyHref, labels }: { privacyHref: string; labe
           required
           options={labels.guests.map((o, i) => ({ value: EN.guests[i], label: o }))}
         />
-        <CustomSelect name="type" label={labels.typeLabel} options={labels.types.map((o, i) => ({ value: EN.types[i], label: o }))} />
-        <CustomSelect
-          name="retreat"
-          label={labels.retreatLabel}
-          options={labels.retreats.map((o, i) => ({ value: EN.retreats[i], label: o }))}
-        />
+        {whole ? (
+          <CustomSelect
+            name="occasion"
+            label={labels.occasionLabel}
+            options={labels.occasions.map((o, i) => ({ value: EN.occasions[i], label: o }))}
+          />
+        ) : (
+          <>
+            <CustomSelect name="type" label={labels.typeLabel} options={labels.types.map((o, i) => ({ value: EN.types[i], label: o }))} />
+            <CustomSelect
+              name="retreat"
+              label={labels.retreatLabel}
+              options={labels.retreats.map((o, i) => ({ value: EN.retreats[i], label: o }))}
+            />
+          </>
+        )}
         <div className="field field--wide">
-          <label htmlFor="rt-more">{labels.more}</label>
-          <textarea className="box-input" id="rt-more" name="more" rows={6} />
+          <label htmlFor={whole ? "wm-more" : "rt-more"}>{labels.more}</label>
+          <textarea className="box-input" id={whole ? "wm-more" : "rt-more"} name="more" rows={6} />
         </div>
       </div>
       <label className="privacy-check">

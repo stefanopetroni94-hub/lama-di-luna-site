@@ -83,6 +83,7 @@ function formKind(form: Element | null) {
   if (!form) return null
   if (form.querySelector("#wd-more")) return "wedding"
   if (form.querySelector("#rt-more")) return "retreat"
+  if (form.querySelector("#wm-more")) return "whole-masseria"
   if (form.querySelector("#message")) return "contact"
   return null
 }

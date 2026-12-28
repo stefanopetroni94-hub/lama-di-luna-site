@@ -9,8 +9,10 @@ import { RetreatForm } from "@/components/retreat-form"
 import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
+import { Scopri } from "@/components/scopri"
+import { wholeMasseria } from "@/lib/content/whole-masseria"
 
-// The page lives at /{lang}/retreats; the old /{lang}/exclusive address sends visitors here.
+// The page lives at /{lang}/retreats. (/{lang}/exclusive now sends visitors to /{lang}/whole-masseria.)
 // Its share picture comes from pageMetadata, like every other page.
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -153,6 +155,9 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
               {c.bookingCta}
               <span className="diamond" />
             </a>
+            <div>
+              <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRetreats}</Scopri>
+            </div>
           </div>
         </div>
       </section>
