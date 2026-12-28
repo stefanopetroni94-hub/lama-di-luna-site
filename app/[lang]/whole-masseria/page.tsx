@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
 import { HOME, chrome, isLocale, type Locale } from "@/lib/i18n"
 import { wholeMasseria, type TextPart } from "@/lib/content/whole-masseria"
+import { foundUs } from "@/lib/content/found-us"
 import { RetreatForm } from "@/components/retreat-form"
 import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
@@ -219,7 +220,7 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
         <div className="wd-wrap wd-narrow">
           <h2 className="wd-center">{c.enquireTitle}</h2>
           <p className="wd-center">{c.enquireText}</p>
-          <RetreatForm kind="whole-masseria" privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
+          <RetreatForm foundUs={foundUs[lang]} kind="whole-masseria" privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
 

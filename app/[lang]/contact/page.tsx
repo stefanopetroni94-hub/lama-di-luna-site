@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
+import { foundUs } from "@/lib/content/found-us"
 import { ContactForm } from "@/components/contact-form"
 import { QuickSearch } from "@/components/quick-search"
 import { MapCard } from "@/components/map-card"
@@ -43,6 +44,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
       <section className="contact-section">
         <div className="contact-grid contact-grid--stacked">
           <ContactForm
+            foundUs={foundUs[lang]}
             privacyHref={`/${lang}/privacy`}
             labels={{
               formEyebrow: c.formEyebrow,

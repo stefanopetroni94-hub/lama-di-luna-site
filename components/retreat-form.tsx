@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { track } from "@vercel/analytics"
 import { leadError, sendLead } from "@/lib/send-lead"
+import { FOUND_US_MAX } from "@/lib/content/found-us"
 import { CustomSelect } from "@/components/custom-select"
 import { retreatForm, type RetreatFormLabels } from "@/lib/content/retreat-form"
 
@@ -15,9 +16,12 @@ const EN = retreatForm.en
 export function RetreatForm({
   privacyHref,
   labels,
+  foundUs,
   kind = "retreat",
 }: {
   privacyHref: string
+  /** the optional "How did you find us?" line, in the language of the page */
+  foundUs: string
   labels: RetreatFormLabels
   /** "whole-masseria" is the form of the whole masseria page: one choice about the gathering instead of the two retreat choices. */
   kind?: "retreat" | "whole-masseria"
@@ -54,6 +58,7 @@ export function RetreatForm({
           surname: "",
           email: val("email"),
           message,
+          found: val("found"),
           website: val("website"),
         })
         setStatus(ok ? "sent" : "error")
@@ -95,6 +100,18 @@ export function RetreatForm({
         <div className="field field--wide">
           <label htmlFor={whole ? "wm-more" : "rt-more"}>{labels.more}</label>
           <textarea className="box-input" id={whole ? "wm-more" : "rt-more"} name="more" rows={6} />
+        </div>
+        <div className="field--wide">
+          <input
+            className="line-input"
+            name="found"
+            type="text"
+            maxLength={FOUND_US_MAX}
+            autoComplete="off"
+            placeholder={foundUs}
+            aria-label={foundUs}
+            style={{ width: "100%" }}
+          />
         </div>
       </div>
       <label className="privacy-check">

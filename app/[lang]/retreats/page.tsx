@@ -5,6 +5,7 @@ import { BackLink } from "@/components/back-link"
 import { HOME, isLocale } from "@/lib/i18n"
 import { exclusive } from "@/lib/content/exclusive"
 import { WaveLine } from "@/components/wave-line"
+import { foundUs } from "@/lib/content/found-us"
 import { RetreatForm } from "@/components/retreat-form"
 import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
@@ -315,7 +316,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         <div className="wd-wrap wd-narrow">
           <h2 className="wd-center">{c.bookingTitle}</h2>
           <p className="wd-center">{c.bookingText}</p>
-          <RetreatForm privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
+          <RetreatForm foundUs={foundUs[lang]} privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
 

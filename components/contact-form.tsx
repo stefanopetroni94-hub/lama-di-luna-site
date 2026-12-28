@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { leadError, sendLead } from "@/lib/send-lead"
+import { FOUND_US_MAX } from "@/lib/content/found-us"
 
 type Labels = {
   formEyebrow: string
@@ -18,7 +19,7 @@ type Labels = {
   successMessage: string
 }
 
-export function ContactForm({ labels, privacyHref }: { labels: Labels; privacyHref: string }) {
+export function ContactForm({ labels, privacyHref, foundUs }: { labels: Labels; privacyHref: string; foundUs: string }) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle")
   const [before, after] = labels.privacyLabel.split("Privacy Policy")
   const message = useRef<HTMLTextAreaElement>(null)
@@ -43,6 +44,7 @@ export function ContactForm({ labels, privacyHref }: { labels: Labels; privacyHr
           surname: val("surname"),
           email: val("email"),
           message: val("message"),
+          found: val("found"),
           website: val("website"),
         })
         setStatus(ok ? "sent" : "error")
@@ -80,6 +82,15 @@ export function ContactForm({ labels, privacyHref }: { labels: Labels; privacyHr
           <label htmlFor="message">{labels.messageLabel}</label>
           <textarea ref={message} className="box-input" id="message" rows={6} required />
         </div>
+        <input
+          className="line-input"
+          id="found"
+          type="text"
+          maxLength={FOUND_US_MAX}
+          autoComplete="off"
+          placeholder={foundUs}
+          aria-label={foundUs}
+        />
         <label className="privacy-check">
           <input type="checkbox" name="privacy" value="accepted" required />
           <span>
