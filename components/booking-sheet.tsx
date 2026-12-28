@@ -51,7 +51,7 @@ export function BookingSheet({ locale }: { locale: Locale }) {
           {t.close}
         </button>
       </div>
-      <BookingHelp locale={locale} className="booking-sheet-help" />
+      <BookingHelp locale={locale} className="booking-sheet-help" onLeave={() => setOpen(false)} />
       <div className="booking-sheet-body">
         {src ? <iframe className="booking-sheet-frame" src={src} title={t.book} /> : null}
       </div>

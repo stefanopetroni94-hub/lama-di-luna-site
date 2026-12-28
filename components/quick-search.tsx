@@ -1,7 +1,7 @@
 "use client"
 
 import { useParams, useRouter } from "next/navigation"
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { BookingHelp, FIVE_OR_MORE } from "@/components/booking-help"
 import { OPEN_BOOKING_EVENT } from "@/components/booking-sheet"
 import { firstBookableDay } from "@/lib/booking"
@@ -28,15 +28,18 @@ function nextDay(iso: string, days = 1) {
   return isoDay(new Date(y, m - 1, d + days))
 }
 
-export function QuickSearch({ labels }: { labels: Labels }) {
+/** formBelow: the contact page, where the quiet line points at the form under the search */
+export function QuickSearch({ labels, formBelow }: { labels: Labels; formBelow?: boolean }) {
   const [checkIn, setCheckIn] = useState("")
   const [checkOut, setCheckOut] = useState("")
   const [adults, setAdults] = useState("2")
   const params = useParams<{ lang?: string }>()
   const router = useRouter()
   const locale = isLocale(params?.lang ?? "") ? (params.lang as "en" | "it" | "fr" | "de") : "en"
-  // the pickers start on today, or on the first open day while today is before it
-  const today = firstBookableDay(isoDay(new Date()))
+  // the pickers start on today, or on the first open day while today is before it. Read in the browser:
+  // these pages are built ahead, so a day written at build time would stay in the page and go stale
+  const [today, setToday] = useState<string>()
+  useEffect(() => setToday(firstBookableDay(isoDay(new Date()))), [])
 
   return (
     <>
@@ -96,7 +99,7 @@ export function QuickSearch({ labels }: { labels: Labels }) {
         {labels.searchCta}
       </button>
     </form>
-    <BookingHelp locale={locale} />
+    <BookingHelp locale={locale} formBelow={formBelow} />
     </>
   )
 }

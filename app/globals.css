@@ -2576,9 +2576,6 @@ footer {
 .booking-help a:hover {
   opacity: 0.7;
 }
-.booking-callout--plain .booking-help {
-  color: rgba(250, 248, 242, 0.7);
-}
 .booking-sheet-help {
   flex: none;
   margin: 0;
@@ -4817,6 +4814,10 @@ html:has(#enquire) {
 /* ---------------- CONTACT PAGE ---------------- */
 .contact-section {
   padding: 4rem 0 6rem;
+}
+/* where the quiet booking line lands: the form title stays clear of the fixed menu bar */
+#write {
+  scroll-margin-top: 5.5rem;
 }
 .contact-grid {
   display: grid;
