@@ -215,7 +215,8 @@ a {
   background: url("/whatsapp/20261013_162221_1408961704548991.jpg") center 60% / cover no-repeat;
 }
 .hero--farm,
-.hero--whole {
+.hero--whole,
+.hero--stay {
   min-height: 640px;
 }
 /* the photo lives on a layer of its own so the vintage filter does not touch the text */
@@ -231,11 +232,24 @@ a {
   inset: 0;
   background: url("/hero-masseria-centered.jpg") center 58% / cover no-repeat;
 }
+.hero--stay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/pool-sunset.jpg") center 60% / cover no-repeat;
+}
+/* on a phone keep the pool in the picture */
+@media (max-width: 767px) {
+  .hero--stay::before {
+    background-position: 24% 60%;
+  }
+}
 /* vintage magazine look, deeper blacks, on every photo of the site */
 .hero--home::before,
 .hero--story::before,
 .hero--farm::before,
 .hero--whole::before,
+.hero--stay::before,
 .hero--cdm::before,
 .exp-hero::before,
 .room-img,
@@ -255,7 +269,8 @@ a {
   filter: sepia(0.28) contrast(1.18) saturate(0.82) brightness(0.96);
 }
 .hero--farm::after,
-.hero--whole::after {
+.hero--whole::after,
+.hero--stay::after {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.32) 100%);
 }
 .hero::after {
@@ -5915,4 +5930,10 @@ html:has(#enquire) {
 }
 .cdm-from-link {
   margin-top: 1.4rem;
+}
+
+/* stay page: the line under the Book button */
+.booking-callout .stay-contact {
+  margin: 1.4rem 0 0;
+  font-size: 14px;
 }
