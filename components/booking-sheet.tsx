@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { useEffect, useState } from "react"
+import { BookingHelp } from "@/components/booking-help"
 import { engineUrl } from "@/lib/booking"
 import { chrome, type Locale } from "@/lib/i18n"
 
@@ -18,12 +19,12 @@ export function BookingSheet({ locale }: { locale: Locale }) {
   useEffect(() => {
     const onOpen = (e: Event) => {
       const stay = (e as CustomEvent<Stay | undefined>).detail
-      setSrc(engineUrl(stay))
+      setSrc(engineUrl(stay, locale))
       setOpen(true)
     }
     window.addEventListener(OPEN_BOOKING_EVENT, onOpen)
     return () => window.removeEventListener(OPEN_BOOKING_EVENT, onOpen)
-  }, [])
+  }, [locale])
 
   useEffect(() => {
     if (!open) return
@@ -50,6 +51,7 @@ export function BookingSheet({ locale }: { locale: Locale }) {
           {t.close}
         </button>
       </div>
+      <BookingHelp locale={locale} className="booking-sheet-help" onLeave={() => setOpen(false)} />
       <div className="booking-sheet-body">
         {src ? <iframe className="booking-sheet-frame" src={src} title={t.book} /> : null}
       </div>

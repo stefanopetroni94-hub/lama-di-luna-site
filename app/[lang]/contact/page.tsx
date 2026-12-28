@@ -40,10 +40,10 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
       </section>
 
       <div className="quick-search availability-placement availability-placement--contact">
-        <QuickSearch labels={book[lang]} />
+        <QuickSearch labels={book[lang]} formBelow />
       </div>
 
-      <section className="contact-section">
+      <section id="write" className="contact-section">
         <div className="contact-grid contact-grid--stacked">
           <ContactForm
             foundUs={foundUs[lang]}

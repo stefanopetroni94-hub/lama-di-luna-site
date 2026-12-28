@@ -30,6 +30,9 @@ export async function POST(req: Request) {
     email: clip(body.email, 200),
     message: clip(body.message, 5000),
   }
+  // The Newsletter tab has no message column (Data, Nome, Cognome, Email, Lingua), so the script drops it.
+  // The form asks for one name only and Cognome is always empty there: it keeps the proof of consent.
+  if (type === "newsletter" && !lead.surname) lead.surname = clip(body.message, 300)
   if (!EMAIL.test(lead.email) || (type === "contact" && !lead.message)) {
     return NextResponse.json({ ok: false }, { status: 400 })
   }

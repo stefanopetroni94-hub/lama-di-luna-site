@@ -28,7 +28,9 @@ export function NewsletterForm({
           const form = e.currentTarget
           const val = (n: string) => (form.elements.namedItem(n) as HTMLInputElement | null)?.value ?? ""
           setStatus("sending")
-          const ok = await sendLead({ type: "newsletter", name: val("name"), email: val("email"), website: val("website") })
+          // the tick is its own box, and the request keeps proof of it in the existing message field: date, language, the words agreed to
+          const agreed = `Newsletter consent given ${new Date().toISOString().slice(0, 10)} | ${document.documentElement.lang} | "${consent}"`
+          const ok = await sendLead({ type: "newsletter", name: val("name"), email: val("email"), message: agreed, website: val("website") })
           setStatus(ok ? "done" : "error")
           if (ok) form.reset()
         }}

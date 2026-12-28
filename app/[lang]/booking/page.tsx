@@ -45,7 +45,7 @@ export default async function BookingPage({
 
       <section className="booking-frame-wrap">
         <div className="booking-frame-crop">
-          <iframe className="booking-frame" src={engineUrl(stay)} title={t.frame} loading="eager" />
+          <iframe className="booking-frame" src={engineUrl(stay, lang)} title={t.frame} loading="eager" />
         </div>
       </section>
 
