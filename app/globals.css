@@ -2082,6 +2082,18 @@ section.press:nth-of-type(14) > div.press-row > a.press-link.press-pair:nth-of-t
   accent-color: var(--ink);
   margin: 0;
 }
+.newsletter-note {
+  font-family: var(--serif);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 560px;
+  margin: 0;
+}
+.newsletter-note a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .newsletter-form button {
   background: var(--ink);
   border: 1px solid var(--ink);

@@ -8,11 +8,14 @@ export function NewsletterForm({
   placeholder,
   button,
   consent,
+  note,
 }: {
   namePlaceholder: string
   placeholder: string
   button: string
   consent: string
+  /** the line under the tick box: what the email is for, how to leave, who holds the data */
+  note?: { before: string; link: string; after: string; href: string }
 }) {
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle")
 
@@ -39,6 +42,15 @@ export function NewsletterForm({
           <input type="checkbox" required />
           <span>{consent}</span>
         </label>
+        {note ? (
+          <p className="newsletter-note">
+            {note.before}
+            <a href={note.href} target="_blank" rel="noopener noreferrer">
+              {note.link}
+            </a>
+            {note.after}
+          </p>
+        ) : null}
         <button type="submit" disabled={status === "sending"}>{status === "done" ? "✓" : button}</button>
         {status === "error" ? <p className="newsletter-error" role="status">{leadError()}</p> : null}
       </form>

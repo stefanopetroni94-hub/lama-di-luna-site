@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import { SiteNav } from "@/components/site-nav"
+import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
 import { HOME, isLocale } from "@/lib/i18n"
@@ -319,6 +320,8 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
           <RetreatForm foundUs={foundUs[lang]} privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
+
+      <NewsletterBlock lang={lang} />
 
       <SiteFooter locale={lang} />
     </>

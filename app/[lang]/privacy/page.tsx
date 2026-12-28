@@ -46,6 +46,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         ],
       },
       {
+        title: "Newsletter",
+        body: [
+          "If you sign up for the newsletter we keep the email address and the name you give. We use them only to send you news from Lama di Luna by email. The legal basis is your consent, given by ticking the box before signing up (Article 6(1)(a) GDPR). You can leave at any time: write to the email address shown on the Contact page and we remove you from the list. We keep your details until you leave. They are held by Lama di Luna S.N.C., the data controller, and by the technical providers described below. We do not sell them.",
+        ],
+      },
+      {
         title: "How long we keep your data",
         body: [
           "We keep your data for the time needed to answer your request and manage the related communication. If a booking follows, we keep the data required by law for accounting and tax purposes.",
@@ -92,6 +98,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         body: [
           "Per capire quali pagine sono utili contiamo le visite da soli, senza cookie e senza salvare nulla sul tuo dispositivo. Registriamo la pagina, quanto e per quanto tempo viene letta, il paese, il tipo di dispositivo, il sito o la campagna da cui arrivi, i clic sui contatti e sui link esterni, l'invio dei moduli (mai ciò che scrivi) e i passaggi della prenotazione, con il numero di notti, i giorni di anticipo e gli ospiti che cerchi. Il nostro contatore accorcia il tuo indirizzo IP prima di usarlo e non lo conserva mai, e il codice giornaliero con cui contiamo i visitatori non può più essere ricondotto a te una volta finita la giornata. Quando una prenotazione viene completata, ne registriamo il numero e il valore. Conserviamo questi dati per 26 mesi al massimo, nell'Unione Europea, e li usiamo solo per le statistiche di questo sito. La base giuridica è il nostro legittimo interesse a migliorare il sito (art. 6, par. 1, lett. f del GDPR). Puoi disattivare il conteggio in qualsiasi momento rifiutando le Statistiche nelle impostazioni dei cookie.",
           "Quando ci invii una richiesta dal sito, possiamo conservare insieme alla richiesta anche il tipo di richiesta, la prima pagina che hai aperto e il sito o la campagna da cui arrivi, per sapere che cosa porta le persone da noi. La base giuridica è il nostro legittimo interesse a migliorare il sito (art. 6, par. 1, lett. f del GDPR). Se rifiuti le Statistiche nelle impostazioni dei cookie, non conserviamo la prima pagina né la provenienza.",
+        ],
+      },
+      {
+        title: "Newsletter",
+        body: [
+          "Se ti iscrivi alla newsletter conserviamo l'indirizzo email e il nome che ci dai. Li usiamo solo per inviarti per email le novità di Lama di Luna. La base giuridica è il tuo consenso, dato spuntando la casella prima dell'iscrizione (art. 6, par. 1, lett. a GDPR). Puoi uscire in qualsiasi momento: scrivi all'indirizzo email indicato nella pagina Contatti e ti togliamo dalla lista. Conserviamo i tuoi dati fino a quando non esci. Li tiene Lama di Luna S.N.C., titolare del trattamento, insieme ai fornitori tecnici indicati più avanti. Non li vendiamo.",
         ],
       },
       {
@@ -144,6 +156,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         ],
       },
       {
+        title: "Newsletter",
+        body: [
+          "Si vous vous inscrivez à la newsletter, nous conservons l'adresse e-mail et le prénom que vous indiquez. Nous les utilisons uniquement pour vous envoyer par e-mail des nouvelles de Lama di Luna. La base juridique est votre consentement, donné en cochant la case avant l'inscription (article 6, paragraphe 1, point a du RGPD). Vous pouvez vous désinscrire à tout moment : écrivez à l'adresse e-mail indiquée sur la page Contact et nous vous retirons de la liste. Nous conservons vos données jusqu'à votre désinscription. Elles sont détenues par Lama di Luna S.N.C., responsable du traitement, et par les prestataires techniques mentionnés plus bas. Nous ne les vendons pas.",
+        ],
+      },
+      {
         title: "Durée de conservation",
         body: [
           "Nous conservons vos données le temps nécessaire pour répondre à votre demande et gérer les échanges qui en découlent. Si une réservation suit, nous conservons les données exigées par la loi à des fins comptables et fiscales.",
@@ -190,6 +208,12 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
         body: [
           "Um zu verstehen, welche Seiten nützlich sind, zählen wir die Besuche selbst, ohne Cookies und ohne etwas auf Ihrem Gerät zu speichern. Wir erfassen die Seite, wie weit und wie lange sie gelesen wird, das Land, die Art des Geräts, die Website oder Kampagne, über die Sie kommen, Klicks auf Kontakte und externe Links, das Absenden von Formularen (nie deren Inhalt) und Buchungsschritte mit der Anzahl der Nächte, den Tagen bis zur Anreise und der Gästezahl Ihrer Suche. Unser Zähler kürzt Ihre IP-Adresse vor der Verwendung und speichert sie nie, und der tägliche Code, mit dem wir Besucher zählen, lässt sich nach Ende des Tages nicht mehr zu Ihnen zurückverfolgen. Wird eine Buchung abgeschlossen, erfassen wir ihre Nummer und ihren Wert. Wir bewahren diese Daten höchstens 26 Monate in der Europäischen Union auf und verwenden sie nur für die Statistik dieser Website. Rechtsgrundlage ist unser berechtigtes Interesse, die Website zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Sie können die Zählung jederzeit abschalten, indem Sie in den Cookie-Einstellungen die Statistiken ablehnen.",
           "Wenn Sie uns über die Website eine Anfrage senden, können wir dazu auch die Art der Anfrage, die erste von Ihnen geöffnete Seite und die Website oder Kampagne, über die Sie kommen, speichern, damit wir wissen, was Menschen zu uns führt. Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung der Website (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie Statistiken in den Cookie-Einstellungen ablehnen, speichern wir weder die erste Seite noch Ihre Herkunft.",
+        ],
+      },
+      {
+        title: "Newsletter",
+        body: [
+          "Wenn Sie sich für den Newsletter anmelden, speichern wir die E-Mail-Adresse und den Vornamen, die Sie angeben. Wir verwenden sie nur, um Ihnen Neuigkeiten von Lama di Luna per E-Mail zu senden. Rechtsgrundlage ist Ihre Einwilligung, die Sie durch das Ankreuzen des Kästchens vor der Anmeldung erteilen (Art. 6 Abs. 1 lit. a DSGVO). Sie können sich jederzeit abmelden: Schreiben Sie an die E-Mail-Adresse auf der Kontaktseite, und wir nehmen Sie aus dem Verteiler. Wir speichern Ihre Daten, bis Sie sich abmelden. Sie liegen bei Lama di Luna S.N.C., dem Verantwortlichen, und bei den weiter unten genannten technischen Dienstleistern. Wir verkaufen sie nicht.",
         ],
       },
       {

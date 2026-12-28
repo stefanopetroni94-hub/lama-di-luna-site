@@ -6,7 +6,7 @@ import { Scopri } from "@/components/scopri"
 import { FilmCredit } from "@/components/film-credit"
 import { HeroVideo } from "@/components/hero-video"
 import { PressStrip } from "@/components/press-strip"
-import { NewsletterForm } from "@/components/newsletter-form"
+import { NewsletterBlock } from "@/components/newsletter-block"
 import { QuickSearch } from "@/components/quick-search"
 import { chrome, isLocale } from "@/lib/i18n"
 import { home } from "@/lib/content/home"
@@ -175,12 +175,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
         </div>
       </section>
 
-      <NewsletterForm
-        namePlaceholder={{ en: "Name", it: "Nome", fr: "Prénom", de: "Vorname" }[lang]}
-        placeholder={c.newsletterPlaceholder}
-        button={c.newsletterButton}
-        consent={c.newsletterConsent}
-      />
+      <NewsletterBlock lang={lang} />
 
 
       <SiteFooter locale={lang} />

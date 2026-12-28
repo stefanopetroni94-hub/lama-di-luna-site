@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { SiteNav } from "@/components/site-nav"
+import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
 import { BookLink } from "@/components/book-link"
@@ -261,6 +262,8 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
           </BookLink>
         </div>
       </section>
+
+      <NewsletterBlock lang={lang} />
 
       <SiteFooter locale={lang} />
     </>

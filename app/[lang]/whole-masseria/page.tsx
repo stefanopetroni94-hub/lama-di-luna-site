@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { SiteNav } from "@/components/site-nav"
+import { NewsletterBlock } from "@/components/newsletter-block"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
 import { HOME, chrome, isLocale, type Locale } from "@/lib/i18n"
@@ -223,6 +224,8 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
           <RetreatForm foundUs={foundUs[lang]} kind="whole-masseria" privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
+
+      <NewsletterBlock lang={lang} />
 
       <SiteFooter locale={lang} />
     </>
