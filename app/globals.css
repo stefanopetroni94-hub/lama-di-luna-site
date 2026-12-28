@@ -5802,6 +5802,40 @@ html:has(#enquire) {
 .hero--cdm::after {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.32) 0%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.32) 100%);
 }
+/* upright screens: the dog stands left of the middle, keep it whole */
+@media (max-aspect-ratio: 1/1) {
+  .hero--cdm::before {
+    background-position: 20% 55%;
+  }
+}
+.cdm-figure {
+  margin: 0;
+}
+.full-photo.cdm-castle {
+  background-image: url("/castel-del-monte.jpg");
+  background-position: center 60%;
+}
+.cdm-credit {
+  margin-top: 0.7rem;
+  padding: 0 clamp(1.5rem, 9vw, 11rem);
+  font-size: 12px;
+  opacity: 0.75;
+}
+.cdm-credit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* the wide photo turns upright at 900 px: keep the castle, left of the middle, in frame */
+@media (max-width: 900px) {
+  .full-photo.cdm-castle {
+    background-position: 21% center;
+  }
+}
+@media (max-width: 700px) {
+  .cdm-credit {
+    padding: 0 1.3rem;
+  }
+}
 /* section titles: same type as the other exclusive-label titles, but as real h2 */
 .section-label.exclusive-label .cdm-h2 {
   margin: 0;

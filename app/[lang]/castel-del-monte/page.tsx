@@ -18,19 +18,25 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata(lang, "castel-del-monte")
 }
 
-// Plain descriptions of the photos, in every language. None of them shows the castle.
+// Plain descriptions of the photos, in every language.
 const ALT: Record<string, Record<Locale, string>> = {
   hero: {
-    en: "A dog on a dry stone wall looking over the olive groves of the estate near Andria, Puglia",
-    it: "Un cane su un muretto a secco guarda gli uliveti della tenuta vicino ad Andria, in Puglia",
-    fr: "Un chien sur un muret en pierres sèches regarde les oliveraies du domaine près d'Andria, dans les Pouilles",
-    de: "Ein Hund auf einer Trockenmauer blickt über die Olivenhaine des Gutes bei Andria in Apulien",
+    en: "A dog with its front paws on a dry stone wall, looking over the olive groves of the estate near Andria, Puglia",
+    it: "Un cane con le zampe anteriori su un muretto a secco guarda gli uliveti della tenuta vicino ad Andria, in Puglia",
+    fr: "Un chien, les pattes avant posées sur un muret en pierres sèches, regarde les oliveraies du domaine près d'Andria, dans les Pouilles",
+    de: "Ein Hund mit den Vorderpfoten auf einer Trockenmauer blickt über die Olivenhaine des Gutes bei Andria in Apulien",
+  },
+  castle: {
+    en: "Castel del Monte, the octagonal castle near Andria in Puglia, among pine trees",
+    it: "Castel del Monte, il castello ottagonale vicino ad Andria, in Puglia, tra i pini",
+    fr: "Castel del Monte, le château octogonal près d'Andria, dans les Pouilles, parmi les pins",
+    de: "Castel del Monte, das achteckige Kastell bei Andria in Apulien, zwischen Kiefern",
   },
   horse: {
-    en: "Two children stroking a horse at sunset over a wooden fence, near the masseria in Puglia",
-    it: "Due bambini accarezzano un cavallo al tramonto oltre uno steccato di legno, vicino alla masseria in Puglia",
-    fr: "Deux enfants caressent un cheval au coucher du soleil par-dessus une clôture en bois, près de la masseria, dans les Pouilles",
-    de: "Zwei Kinder streicheln bei Sonnenuntergang über einen Holzzaun hinweg ein Pferd nahe der Masseria in Apulien",
+    en: "Two children stroking a horse over a wooden fence at sunset",
+    it: "Due bambini accarezzano un cavallo al tramonto oltre uno steccato di legno",
+    fr: "Deux enfants caressent un cheval au coucher du soleil par-dessus une clôture en bois",
+    de: "Zwei Kinder streicheln bei Sonnenuntergang über einen Holzzaun hinweg ein Pferd",
   },
   coloni: {
     en: "The Coloni room, a double room with stone walls and a low wooden bed",
@@ -46,8 +52,16 @@ const ALT: Record<string, Record<Locale, string>> = {
   },
 }
 
-// Keeps a colon (French writes a space before it) and "m²" on the same line as the word or number before them.
-const joined = (s: string) => s.replace(/ (?=:|m²)/g, " ")
+// The only photo on this page that is not ours. The licence asks for the credit under it, with both links.
+const CASTLE_PHOTO = {
+  author: "Berthold Werner",
+  source: "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_BW_2016-10-14_13-16-07.jpg",
+  licence: "CC BY-SA 3.0",
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+}
+
+// Keeps : ; ? ! (French writes a space before them) and "m²" on the same line as the word or number before them.
+const joined = (s: string) => s.replace(/ (?=[:;?!]|m²)/g, " ")
 
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
@@ -83,7 +97,8 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
   const og = OG_IMAGES["castel-del-monte"]
   const url = `${SITE_URL}/${lang}/castel-del-monte`
 
-  // Only facts the page shows: name, address, eleven rooms, the questions and answers.
+  // Name, address (same as the home page), eleven rooms, the questions and answers.
+  // The picture named here is ours, never the photo of the castle.
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -96,7 +111,7 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
         numberOfRooms: 11,
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Contrada Lama di Luna",
+          streetAddress: "Contrada Lama di Luna, SN, Frazione Montegrosso",
           addressLocality: "Andria",
           postalCode: "76123",
           addressRegion: "BT",
@@ -144,6 +159,20 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
         </div>
       </section>
 
+      <figure className="cdm-figure">
+        <div className="full-photo cdm-castle" role="img" aria-label={ALT.castle[lang]} />
+        <figcaption className="cdm-credit">
+          {joined(c.photoWord)}{" "}
+          <a href={CASTLE_PHOTO.source} target="_blank" rel="noopener noreferrer">
+            {CASTLE_PHOTO.author}
+          </a>
+          ,{" "}
+          <a href={CASTLE_PHOTO.licenceUrl} target="_blank" rel="license noopener noreferrer">
+            {CASTLE_PHOTO.licence}
+          </a>
+        </figcaption>
+      </figure>
+
       <Heading>{c.outsideTitle}</Heading>
       <section className="exclusive-text">
         <div className="statement-inner">
@@ -162,15 +191,6 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
           aria-label={ALT.horse[lang]}
           style={{ backgroundImage: "url('/whatsapp/20261016_172701_1655107209547771.jpg')" }}
         />
-      </section>
-
-      <Heading>{c.townsTitle}</Heading>
-      <section className="exclusive-text">
-        <div className="statement-inner">
-          <div className="statement-body">
-            <p>{c.townsText}</p>
-          </div>
-        </div>
       </section>
 
       <Heading>{c.backTitle}</Heading>
@@ -224,7 +244,7 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
           <div className="statement-body">
             {c.questions.map((x) => (
               <div className="cdm-qa" key={x.q}>
-                <h3 className="cdm-q">{x.q}</h3>
+                <h3 className="cdm-q">{joined(x.q)}</h3>
                 <p>{x.a}</p>
               </div>
             ))}

@@ -17,10 +17,9 @@ export type CastelDelMonteContent = {
   intro: string
   castleTitle: string
   castleText: TextPart[]
+  photoWord: string // before the photographer's name, under the photo of the castle
   outsideTitle: string
   outsideText: TextPart[]
-  townsTitle: string
-  townsText: string
   backTitle: string
   backText: TextPart[]
   roomsTitle: string
@@ -40,13 +39,14 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
   en: {
     title: "A masseria in the countryside, 20 minutes by car from Castel del Monte, in Puglia",
     intro:
-      "Lama di Luna is an organic farm in the municipality of Andria, in northern Puglia, bordering the Alta Murgia National Park. Our family has been here since 1991, and guests sleep in the masseria, in eleven rooms that open onto the inner courtyard. Castel del Monte is 20 minutes away by car, Andria is 25.",
+      "Lama di Luna is an organic farm in the municipality of Andria, in northern Puglia, bordering the Alta Murgia National Park. Our family has been here since 1991, and guests sleep in the masseria, the old farmhouse, in eleven rooms that open onto the inner courtyard. Castel del Monte is 20 minutes away by car, Andria is 25.",
     castleTitle: "Going to Castel del Monte from the masseria",
     castleText: [
       "Castel del Monte is Frederick II's octagonal castle, built in the 13th century, and it is a UNESCO site. From here you can go by car, or rent one of our ",
       { text: "bicycles", path: "experiences/bicycle-ride" },
       " and take the quiet road that leads towards the castle. In summer it is better to cycle early in the morning or in the late afternoon. Check the castle's opening times before you set off.",
     ],
+    photoWord: "Photo:",
     outsideTitle: "On foot, by bicycle or on horseback",
     outsideText: [
       "Small roads run through the estate among the olive groves, vineyards and almond groves, and you can follow them ",
@@ -55,24 +55,21 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       { text: "horse riding", path: "experiences/horse-riding" },
       " there are several stables, 15 to 20 minutes away by car. Children can come too, and you always need to book in advance.",
     ],
-    townsTitle: "Andria and Trani",
-    townsText:
-      "Andria is about 19 km away. Trani is on the Adriatic, about 35 km from the masseria. You can visit either one during the day and come back here in the evening.",
     backTitle: "Back at the masseria",
     backText: [
       "The ",
       { text: "pool", path: "experiences/infinity-pool" },
-      " is 18 metres long, with salt water, and is open from 9 am to 7 pm, free of charge, only for guests who sleep here. ",
+      " is 18 metres long, with salt water. It is open from 9 am to 7 pm, free of charge and reserved for guests who sleep here. ",
       { text: "The Veranda", path: "restaurant" },
-      " is our restaurant, also reserved for our guests. The menu is fixed and changes every day, and on warm nights the tables are outside, looking over the olive groves.",
+      " is our restaurant, also reserved for our guests. The menu is fixed and changes every day, and on warm nights the tables are set outside, with a view over the olive groves.",
     ],
     roomsTitle: "Which room to choose",
     roomsText:
-      "All the rooms have a fireplace. Coloni and Murgia are for couples, the Family Suites are for parents travelling with children.",
+      "All the rooms have a fireplace. Coloni and Murgia are for couples, the Family Suites are for parents travelling with children, and the Suite Deluxe Masseria has room for three.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Sleeps 2", size: "25 m²", fact: "Thick stone walls that keep it cool in summer" },
       { slug: "murgia", name: "Murgia", sleeps: "Sleeps 2", size: "35 m²", fact: "Windows facing east and a ceiling of terracotta cylinders" },
-      { slug: "family-suite", name: "Family Suite", sleeps: "Sleeps 4", size: "54 m²", fact: "Two connecting rooms, and a door onto the courtyard for the children" },
+      { slug: "family-suite", name: "Family Suite", sleeps: "Sleeps 4", size: "54 m²", fact: "Two connecting rooms and a door that opens straight onto the courtyard" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Sleeps 4", size: "50 m²", fact: "Two separate bedrooms and a private sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Sleeps 3", size: "60 m²", fact: "A panoramic terrace over the olive groves" },
     ],
@@ -83,12 +80,12 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
         a: "It takes 20 minutes by car.",
       },
       {
-        q: "How far is Andria?",
-        a: "About 19 km, 25 minutes by car. Our address is in Andria, but the masseria is out in the country.",
+        q: "How far are Andria and Trani?",
+        a: "Andria is about 19 km away, 25 minutes by car. Trani, on the Adriatic, is about 35 km away, about 35 minutes by car. Our address is in Andria, but the masseria is out in the country.",
       },
       {
         q: "Can you cycle towards Castel del Monte?",
-        a: "Yes, there is little traffic on the road. Our bicycles are pedal bicycles, and you ask us for them a few hours in advance.",
+        a: "Yes, there is little traffic on the road. We rent out pedal bicycles; please ask us for them a few hours in advance.",
       },
       {
         q: "Is this the Castel del Monte in Puglia or the one in Abruzzo?",
@@ -99,7 +96,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
     bookText: "Choose your dates and the number of guests to see which rooms are available.",
     bookCta: "Book",
     linkFromBicycle: "Staying near Castel del Monte",
-    linkFromContact: "Staying at the masseria to visit Castel del Monte",
+    linkFromContact: "Visiting Castel del Monte from the masseria",
   },
   it: {
     title: "Una masseria in campagna, a 20 minuti di macchina da Castel del Monte, in Puglia",
@@ -111,6 +108,7 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       { text: "biciclette", path: "experiences/bicycle-ride" },
       " e prendere la strada poco trafficata che porta verso il castello. D'estate è meglio pedalare la mattina presto o nel tardo pomeriggio. Prima di partire controlla gli orari di apertura del castello.",
     ],
+    photoWord: "Foto:",
     outsideTitle: "A piedi, in bicicletta o a cavallo",
     outsideText: [
       "Nella tenuta ci sono stradine che vanno tra gli uliveti, i vigneti e i mandorleti, e si possono fare ",
@@ -119,36 +117,33 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       { text: "a cavallo", path: "experiences/horse-riding" },
       " ci sono diversi maneggi, a 15 o 20 minuti di macchina. Possono venire anche i bambini, e bisogna sempre prenotare in anticipo.",
     ],
-    townsTitle: "Andria e Trani",
-    townsText:
-      "Andria è a circa 19 km. Trani è sull'Adriatico, a circa 35 km dalla masseria. Puoi visitare l'una o l'altra durante il giorno e tornare qui la sera.",
     backTitle: "Quando torni in masseria",
     backText: [
       "La ",
       { text: "piscina", path: "experiences/infinity-pool" },
-      " è lunga 18 metri, con acqua salata, ed è aperta dalle 9 alle 19, gratuita, solo per chi dorme qui. ",
+      " è lunga 18 metri, con acqua salata. È aperta dalle 9 alle 19, gratuita e riservata a chi dorme qui. ",
       { text: "La Veranda", path: "restaurant" },
       " è il nostro ristorante, anche questo riservato agli ospiti. Il menù è fisso e cambia ogni giorno, e nelle sere calde si mangia fuori, davanti agli uliveti.",
     ],
     roomsTitle: "Quale camera scegliere",
     roomsText:
-      "Tutte le camere hanno il camino. Coloni e Murgia sono per le coppie, le Family Suite per chi viaggia con i bambini.",
+      "Tutte le camere hanno il camino. Coloni e Murgia sono per le coppie, le Family Suite per chi viaggia con i bambini, e nella Suite Deluxe Masseria si dorme in tre.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Per 2 persone", size: "25 m²", fact: "Spessi muri di pietra che la tengono fresca d'estate" },
       { slug: "murgia", name: "Murgia", sleeps: "Per 2 persone", size: "35 m²", fact: "Finestre a est e un soffitto in cilindri di terracotta" },
-      { slug: "family-suite", name: "Family Suite", sleeps: "Per 4 persone", size: "54 m²", fact: "Due camere comunicanti, e una porta sulla corte per i bambini" },
+      { slug: "family-suite", name: "Family Suite", sleeps: "Per 4 persone", size: "54 m²", fact: "Due camere comunicanti e una porta che dà direttamente sulla corte" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Per 4 persone", size: "50 m²", fact: "Due camere da letto separate e una sauna privata" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Per 3 persone", size: "60 m²", fact: "Una terrazza panoramica sugli uliveti" },
     ],
-    questionsTitle: "Domande su dove dormire vicino a Castel del Monte",
+    questionsTitle: "Dormire vicino a Castel del Monte: domande e risposte",
     questions: [
       {
         q: "Quanto dista Castel del Monte da Lama di Luna?",
         a: "Ci vogliono 20 minuti di macchina.",
       },
       {
-        q: "Quanto dista Andria?",
-        a: "Circa 19 km, 25 minuti di macchina. Il nostro indirizzo è ad Andria, ma la masseria è in campagna.",
+        q: "Quanto distano Andria e Trani?",
+        a: "Andria è a circa 19 km, 25 minuti di macchina. Trani, sull'Adriatico, è a circa 35 km, circa 35 minuti di macchina. Il nostro indirizzo è ad Andria, ma la masseria è in campagna.",
       },
       {
         q: "Si può andare in bicicletta verso Castel del Monte?",
@@ -168,13 +163,14 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
   fr: {
     title: "Une masseria à la campagne, à 20 minutes en voiture de Castel del Monte, dans les Pouilles",
     intro:
-      "Lama di Luna est une ferme biologique de la commune d'Andria, dans le nord des Pouilles, en bordure du Parc national de l'Alta Murgia. Notre famille est ici depuis 1991, et la masseria compte onze chambres qui donnent sur la cour intérieure. Castel del Monte est à 20 minutes en voiture, Andria à 25.",
+      "Lama di Luna est une ferme biologique de la commune d'Andria, dans le nord des Pouilles, en bordure du Parc national de l'Alta Murgia. Notre famille est ici depuis 1991, et on dort à la masseria, dans onze chambres qui donnent sur la cour intérieure. Castel del Monte est à 20 minutes en voiture, Andria à 25.",
     castleTitle: "Aller à Castel del Monte depuis la masseria",
     castleText: [
-      "Castel del Monte est le château octogonal de Frédéric II, construit au XIIIe siècle et classé à l'UNESCO. D'ici, vous pouvez y aller en voiture, ou louer l'un de nos ",
+      "Castel del Monte est le château octogonal de Frédéric II, construit au XIIIe siècle et classé au patrimoine mondial de l'UNESCO. D'ici, vous pouvez y aller en voiture, ou louer l'un de nos ",
       { text: "vélos", path: "experiences/bicycle-ride" },
       " et prendre la route peu fréquentée qui mène vers le château. L'été, mieux vaut rouler tôt le matin ou en fin d'après-midi. Vérifiez les horaires d'ouverture du château avant de partir.",
     ],
+    photoWord: "Photo :",
     outsideTitle: "À pied, à vélo ou à cheval",
     outsideText: [
       "De petits chemins traversent le domaine entre les oliveraies, les vignes et les amanderaies. Vous pouvez les suivre ",
@@ -183,24 +179,21 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       { text: "à cheval", path: "experiences/horse-riding" },
       ", il y a plusieurs centres équestres, à 15 ou 20 minutes en voiture. Les enfants peuvent venir aussi, et il faut toujours réserver à l'avance.",
     ],
-    townsTitle: "Andria et Trani",
-    townsText:
-      "Andria est à environ 19 km. Trani se trouve au bord de l'Adriatique, à environ 35 km de la masseria. Vous pouvez visiter l'une ou l'autre dans la journée et revenir ici le soir.",
     backTitle: "De retour à la masseria",
     backText: [
       "La ",
       { text: "piscine", path: "experiences/infinity-pool" },
-      " mesure 18 mètres de long, à l'eau salée, et elle est ouverte de 9 h à 19 h, gratuitement, seulement pour les hôtes qui dorment ici. ",
+      " mesure 18 mètres de long et son eau est salée. Elle est ouverte de 9 h à 19 h, gratuite et réservée aux hôtes qui dorment ici. ",
       { text: "La Véranda", path: "restaurant" },
       " est notre restaurant, lui aussi réservé à nos hôtes. Le menu est unique et change chaque jour, et quand les soirées sont chaudes, on mange dehors, face aux oliveraies.",
     ],
     roomsTitle: "Quelle chambre choisir",
     roomsText:
-      "Toutes les chambres ont une cheminée. Coloni et Murgia conviennent aux couples, les Family Suites à ceux qui voyagent avec des enfants.",
+      "Toutes les chambres ont une cheminée. Coloni et Murgia conviennent aux couples, les Family Suites à ceux qui voyagent avec des enfants, et la Suite Deluxe Masseria accueille trois personnes.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Pour 2 personnes", size: "25 m²", fact: "D'épais murs de pierre qui la gardent fraîche en été" },
       { slug: "murgia", name: "Murgia", sleeps: "Pour 2 personnes", size: "35 m²", fact: "Des fenêtres à l'est et un plafond en cylindres de terre cuite" },
-      { slug: "family-suite", name: "Family Suite", sleeps: "Pour 4 personnes", size: "54 m²", fact: "Deux chambres communicantes, et une porte sur la cour pour les enfants" },
+      { slug: "family-suite", name: "Family Suite", sleeps: "Pour 4 personnes", size: "54 m²", fact: "Deux chambres communicantes et une porte qui donne directement sur la cour" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Pour 4 personnes", size: "50 m²", fact: "Deux chambres séparées et un sauna privé" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Pour 3 personnes", size: "60 m²", fact: "Une terrasse panoramique sur les oliveraies" },
     ],
@@ -211,15 +204,15 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
         a: "Il faut 20 minutes en voiture.",
       },
       {
-        q: "À quelle distance se trouve Andria ?",
-        a: "À environ 19 km, soit 25 minutes en voiture. Notre adresse est à Andria, mais la masseria est à la campagne.",
+        q: "À quelle distance se trouvent Andria et Trani ?",
+        a: "Andria est à environ 19 km, soit 25 minutes en voiture. Trani, sur l'Adriatique, est à environ 35 km, soit environ 35 minutes en voiture. Notre adresse est à Andria, mais la masseria est à la campagne.",
       },
       {
         q: "Peut-on aller à vélo vers Castel del Monte ?",
         a: "Oui, il y a peu de circulation sur la route. Nos vélos sont sans moteur, et il suffit de nous les demander quelques heures à l'avance.",
       },
       {
-        q: "S'agit-il de Castel del Monte dans les Pouilles ou dans les Abruzzes ?",
+        q: "S'agit-il du Castel del Monte des Pouilles ou de celui des Abruzzes ?",
         a: "De celui des Pouilles, avec le château octogonal. L'adresse de la masseria est Contrada Lama di Luna, 76123 Andria (BT).",
       },
     ],
@@ -239,32 +232,30 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
       { text: "Fahrrad", path: "experiences/bicycle-ride" },
       " und nehmen die wenig befahrene Straße in Richtung Kastell. Im Sommer radeln Sie am besten früh am Morgen oder am späten Nachmittag. Prüfen Sie vor der Abfahrt die Öffnungszeiten des Kastells.",
     ],
+    photoWord: "Foto:",
     outsideTitle: "Zu Fuß, mit dem Fahrrad oder zu Pferd",
     outsideText: [
       "Kleine Wege führen zwischen Olivenhainen, Weinbergen und Mandelhainen über das Gut. Sie können dort ",
       { text: "zu Fuß", path: "experiences/estate-walk" },
       " oder mit dem Fahrrad unterwegs sein. Sie können das Gut auch verlassen und im Nationalpark wandern. Für einen ",
       { text: "Ausritt", path: "experiences/horse-riding" },
-      " gibt es mehrere Reitställe, 15 bis 20 Autominuten entfernt. Auch Kinder können mitkommen, und Sie müssen immer im Voraus buchen.",
+      " gibt es mehrere Reitställe, 15 bis 20 Autominuten entfernt. Auch Kinder können mitkommen. Bitte buchen Sie immer im Voraus.",
     ],
-    townsTitle: "Andria und Trani",
-    townsText:
-      "Andria ist etwa 19 km entfernt. Trani liegt an der Adria, etwa 35 km von der Masseria. Sie können tagsüber die eine oder die andere Stadt besuchen und abends hierher zurückkommen.",
     backTitle: "Zurück in der Masseria",
     backText: [
       "Der ",
       { text: "Pool", path: "experiences/infinity-pool" },
-      " ist 18 Meter lang, mit Salzwasser, und von 9 bis 19 Uhr geöffnet, kostenlos und nur für Gäste, die hier übernachten. ",
+      " ist 18 Meter lang und mit Salzwasser gefüllt. Er ist von 9 bis 19 Uhr geöffnet, kostenlos und nur für Gäste, die hier übernachten. ",
       { text: "Die Veranda", path: "restaurant" },
       " ist unser Restaurant, ebenfalls unseren Gästen vorbehalten. Das Menü ist fest und wechselt jeden Tag, und an warmen Abenden isst man draußen, mit Blick auf die Olivenhaine.",
     ],
     roomsTitle: "Welches Zimmer für wen",
     roomsText:
-      "Alle Zimmer haben einen Kamin. Coloni und Murgia passen für Paare, die Family Suites für alle, die mit Kindern reisen.",
+      "Alle Zimmer haben einen Kamin. Coloni und Murgia eignen sich für Paare, die Family Suites für alle, die mit Kindern reisen. In der Suite Deluxe Masseria können drei Personen schlafen.",
     rooms: [
       { slug: "coloni", name: "Coloni", sleeps: "Für 2 Personen", size: "25 m²", fact: "Dicke Steinmauern, die es im Sommer kühl halten" },
       { slug: "murgia", name: "Murgia", sleeps: "Für 2 Personen", size: "35 m²", fact: "Fenster nach Osten und eine Decke aus Terrakotta-Zylindern" },
-      { slug: "family-suite", name: "Family Suite", sleeps: "Für 4 Personen", size: "54 m²", fact: "Zwei verbundene Zimmer und eine Tür zum Innenhof für die Kinder" },
+      { slug: "family-suite", name: "Family Suite", sleeps: "Für 4 Personen", size: "54 m²", fact: "Zwei verbundene Zimmer und eine Tür, die direkt in den Innenhof führt" },
       { slug: "masseria", name: "Family Suite Masseria", sleeps: "Für 4 Personen", size: "50 m²", fact: "Zwei getrennte Schlafzimmer und eine private Sauna" },
       { slug: "suite-deluxe-masseria", name: "Suite Deluxe Masseria", sleeps: "Für 3 Personen", size: "60 m²", fact: "Eine Panoramaterrasse mit Blick über die Olivenhaine" },
     ],
@@ -275,8 +266,8 @@ export const castelDelMonte: Record<Locale, CastelDelMonteContent> = {
         a: "Mit dem Auto sind es 20 Minuten.",
       },
       {
-        q: "Wie weit ist es nach Andria?",
-        a: "Etwa 19 km, 25 Minuten mit dem Auto. Unsere Adresse gehört zu Andria, die Masseria liegt aber auf dem Land.",
+        q: "Wie weit ist es nach Andria und Trani?",
+        a: "Andria ist etwa 19 km entfernt, 25 Minuten mit dem Auto. Trani an der Adria ist etwa 35 km entfernt, etwa 35 Minuten mit dem Auto. Unsere Adresse gehört zu Andria, die Masseria liegt aber auf dem Land.",
       },
       {
         q: "Kann man mit dem Fahrrad in Richtung Castel del Monte fahren?",
