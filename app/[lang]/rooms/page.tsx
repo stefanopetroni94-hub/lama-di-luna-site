@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
-import { altFor } from "@/lib/photo-alt"
+import { roomPhotoAlt } from "@/lib/photo-alt"
+import { ROOMS_FIRST } from "@/lib/retreats-hero-images"
 import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
@@ -22,12 +23,23 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata(lang, "rooms")
 }
 
-function RoomCard({ room, c, lang }: { room: Room; c: (typeof rooms)["en"]; lang: Locale }) {
+function RoomCard({ room, c, lang, first }: { first: boolean; room: Room; c: (typeof rooms)["en"]; lang: Locale }) {
   return (
     <Link href={`/${lang}/rooms/${room.slug}`} className="room-card rooms-card">
       <div className="room-img-wrap">
         <div className="room-img photo-wrap">
-          <Photo src={room.img} alt={altFor(room.img, lang) || room.name} />
+          {first ? (
+            // the first picture of the page: sized webp copies, not lazy
+            <Photo
+              priority
+              src={`${ROOMS_FIRST.base}-768.webp`}
+              srcSet={ROOMS_FIRST.widths.map((w) => `${ROOMS_FIRST.base}-${w}.webp ${w}w`).join(", ")}
+              sizes="(max-width: 900px) 100vw, 34vw"
+              alt={roomPhotoAlt(room.img, lang, room.name, 1)}
+            />
+          ) : (
+            <Photo src={room.img} alt={roomPhotoAlt(room.img, lang, room.name, 1)} />
+          )}
         </div>
       </div>
       <div className="room-card-name">{room.name}</div>
@@ -66,7 +78,7 @@ export default async function RoomsPage({ params }: { params: Promise<{ lang: st
 
         <section className="rooms-grid">
           {c.list.map((room) => (
-            <RoomCard key={room.slug} room={room} c={c} lang={lang} />
+            <RoomCard key={room.slug} room={room} c={c} lang={lang} first={room.img === ROOMS_FIRST.src} />
           ))}
         </section>
 

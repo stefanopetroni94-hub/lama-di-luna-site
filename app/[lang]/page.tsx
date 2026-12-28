@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { altFor } from "@/lib/photo-alt"
+import { altFor, roomPhotoAlt } from "@/lib/photo-alt"
 import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
@@ -88,22 +88,21 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
       <section>
         <div className="rooms-grid">
-          {c.rooms.map((room) => (
+          {c.rooms.map((room) => {
+            const images = [
+              room.img,
+              ...(rooms[lang].list.find((r) => r.slug === room.slug)?.gallery ?? []).filter(
+                (src) => src !== room.img && !SAME_AS_COVER.includes(src),
+              ),
+            ]
+            return (
             <Link href={`/${lang}/rooms/${room.slug}`} className="room-card" key={room.name}>
-              <RoomPhotos
-                name={room.name}
-                alts={[altFor(room.img, lang)]}
-                images={[
-                  room.img,
-                  ...(rooms[lang].list.find((r) => r.slug === room.slug)?.gallery ?? []).filter(
-                    (src) => src !== room.img && !SAME_AS_COVER.includes(src),
-                  ),
-                ]}
-              />
+              <RoomPhotos images={images} alts={images.map((src, i) => roomPhotoAlt(src, lang, room.name, i + 1))} />
               <div className="room-name">{room.name}</div>
               <p className="room-desc">{room.desc}</p>
             </Link>
-          ))}
+            )
+          })}
         </div>
         <div className="rooms-cta">
           <Scopri href={`/${lang}/rooms`}>{c.roomsCta}</Scopri>

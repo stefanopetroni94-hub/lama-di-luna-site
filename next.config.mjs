@@ -60,8 +60,9 @@ const bare = [
 const bareRedirects = [
   ...bare.map((p) => ({ source: `/${p}`, destination: `/en/${p}`, permanent: true })),
   { source: "/exclusive", destination: "/en/whole-masseria", permanent: true },
-  { source: "/rooms/:slug", destination: "/en/rooms/:slug", permanent: true },
-  { source: "/experiences/:slug", destination: "/en/experiences/:slug", permanent: true },
+  // page names only, never a dot: the photo files live in public/rooms/ and must not be redirected
+  { source: "/rooms/:slug([a-z0-9-]+)", destination: "/en/rooms/:slug", permanent: true },
+  { source: "/experiences/:slug([a-z0-9-]+)", destination: "/en/experiences/:slug", permanent: true },
 ]
 
 /** @type {import('next').NextConfig} */

@@ -59,7 +59,6 @@ const joined = (s: string) => s.replace(/ (?=:|m²)/g, "\u00a0")
 function Parts({ parts, lang }: { parts: TextPart[]; lang: Locale }) {
   return (
     <>
-      <PageSchema lang={lang} path="whole-masseria" />
       {parts.map((p, i) =>
         typeof p === "string" ? (
           <span key={i}>{joined(p)}</span>
@@ -81,6 +80,7 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
 
   return (
     <>
+      <PageSchema lang={lang} path="whole-masseria" />
       <SiteNav locale={lang} variant="overlay" />
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 

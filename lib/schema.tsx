@@ -59,6 +59,9 @@ export function lodgingEntity(lang: Locale) {
 
 const ref = { "@id": LODGING_ID }
 
+// The line of the facts that names the bed, never the one that counts the bedrooms ("Due camere da letto").
+const BED_LINE: Record<Locale, RegExp> = { en: /\bbeds?\b/i, it: /^lett[oi]\b/i, fr: /^lits?\b/i, de: /bett(en)?\b/i }
+
 /** A room, as the room page states it: name, size, how many sleep, the bed. */
 export function hotelRoom(lang: Locale, slug: string) {
   const room = rooms[lang].list.find((r) => r.slug === slug)
@@ -66,7 +69,7 @@ export function hotelRoom(lang: Locale, slug: string) {
   if (!room || !en) return null
   const size = /(\d+) m²/.exec(en.details[0])?.[1]
   const sleeps = /Sleeps (\d+)/.exec(en.details[0])?.[1]
-  const bed = room.details.find((d) => /\b(bed|beds|letto|letti|lit|lits)\b|bett/i.test(d))
+  const bed = room.details.find((d) => BED_LINE[lang].test(d))
   return {
     "@type": "HotelRoom",
     "@id": `${SITE_URL}/${lang}/rooms/${slug}#room`,
