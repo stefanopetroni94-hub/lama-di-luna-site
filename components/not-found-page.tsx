@@ -10,7 +10,7 @@ const TEXT: Record<Locale, { title: string; text: string }> = {
   en: { title: "We could not find this page", text: "The address may have changed, or it may be a typing mistake. These are good places to go next." },
   it: { title: "Non abbiamo trovato questa pagina", text: "L'indirizzo potrebbe essere cambiato, oppure c'è un errore di battitura. Ecco dove puoi andare." },
   fr: { title: "Nous n'avons pas trouvé cette page", text: "L'adresse a peut-être changé, ou il s'agit d'une faute de frappe. Voici où vous pouvez aller." },
-  de: { title: "Wir haben diese Seite nicht gefunden", text: "Die Adresse hat sich vielleicht geändert, oder es ist ein Tippfehler. Hier können Sie weitergehen." },
+  de: { title: "Wir haben diese Seite nicht gefunden", text: "Die Adresse hat sich vielleicht geändert, oder es ist ein Tippfehler. Diese Seiten helfen Ihnen vielleicht weiter." },
 }
 
 // Where a lost visitor most likely wants to go.

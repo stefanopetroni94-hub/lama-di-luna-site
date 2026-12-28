@@ -8,30 +8,32 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   return (
     <footer>
       <div className="footer-links">
-        <a href={f.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={f.instagram} className="footer-social">
-          <span
-            className="press-mark"
-            role="img"
-            aria-hidden="true"
-            style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/instagram.svg)", maskImage: "url(/logos/instagram.svg)" }}
-          />
-        </a>
-        <a href={f.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label={f.facebook} className="footer-social">
-          <span
-            className="press-mark"
-            role="img"
-            aria-hidden="true"
-            style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/facebook.svg)", maskImage: "url(/logos/facebook.svg)" }}
-          />
-        </a>
-        <a href={f.tripadvisorUrl} target="_blank" rel="noopener noreferrer" aria-label={f.tripadvisor} className="footer-social">
-          <span
-            className="press-mark"
-            role="img"
-            aria-hidden="true"
-            style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/tripadvisor.svg)", maskImage: "url(/logos/tripadvisor.svg)" }}
-          />
-        </a>
+        <div className="footer-socials">
+          <a href={f.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={f.instagram} className="footer-social">
+            <span
+              className="press-mark"
+              role="img"
+              aria-hidden="true"
+              style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/instagram.svg)", maskImage: "url(/logos/instagram.svg)" }}
+            />
+          </a>
+          <a href={f.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label={f.facebook} className="footer-social">
+            <span
+              className="press-mark"
+              role="img"
+              aria-hidden="true"
+              style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/facebook.svg)", maskImage: "url(/logos/facebook.svg)" }}
+            />
+          </a>
+          <a href={f.tripadvisorUrl} target="_blank" rel="noopener noreferrer" aria-label={f.tripadvisor} className="footer-social">
+            <span
+              className="press-mark"
+              role="img"
+              aria-hidden="true"
+              style={{ width: 20, height: 20, WebkitMaskImage: "url(/logos/tripadvisor.svg)", maskImage: "url(/logos/tripadvisor.svg)" }}
+            />
+          </a>
+        </div>
         <Link href={`/${locale}/stay`}>{stay[locale].linkFromFooter}</Link>
         <Link href={`/${locale}/whole-masseria`}>{f.wholeMasseria}</Link>
         <Link href={`/${locale}/castel-del-monte`}>{f.castelDelMonte}</Link>

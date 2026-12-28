@@ -5,7 +5,7 @@ import { Photo } from "@/components/photo"
 
 /** The photo of a room card on the home page. The photos of the room slide sideways: with the finger on a phone, like on
  *  Instagram, and with two round arrows on a computer. Small dots under the photo show which one it is. */
-export function RoomPhotos({ images, name, alts = [] }: { images: string[]; name: string; alts?: string[] }) {
+export function RoomPhotos({ images, alts }: { images: string[]; alts: string[] }) {
   const track = useRef<HTMLDivElement>(null)
   const [current, setCurrent] = useState(0)
   const n = images.length
@@ -34,7 +34,7 @@ export function RoomPhotos({ images, name, alts = [] }: { images: string[]; name
       >
         {images.map((src, i) => (
           <div key={src} className="room-img room-slide photo-wrap">
-            <Photo src={src} alt={alts[i] || `${name}, photo ${i + 1}`} />
+            <Photo src={src} alt={alts[i] ?? ""} />
           </div>
         ))}
       </div>

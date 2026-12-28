@@ -104,7 +104,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Newsletter",
         body: [
-          "Se ti iscrivi alla newsletter conserviamo l'indirizzo email e il nome che ci dai. Li usiamo solo per inviarti per email le novità di Lama di Luna. La base giuridica è il tuo consenso, dato spuntando la casella prima dell'iscrizione (art. 6, par. 1, lett. a GDPR). Puoi uscire in qualsiasi momento: scrivi all'indirizzo email indicato nella pagina Contatti e ti togliamo dalla lista. Conserviamo i tuoi dati fino a quando non esci. Li tiene Lama di Luna S.N.C., titolare del trattamento, insieme ai fornitori tecnici indicati più avanti. Non li vendiamo.",
+          "Se ti iscrivi alla newsletter conserviamo l'indirizzo email e il nome che ci dai. Li usiamo solo per inviarti per email le novità di Lama di Luna. La base giuridica è il tuo consenso, dato spuntando la casella prima dell'iscrizione (art. 6, par. 1, lett. a GDPR). Puoi cancellarti in qualsiasi momento: scrivi all'indirizzo email indicato nella pagina Contatti e ti togliamo dalla lista. Conserviamo i tuoi dati fino alla cancellazione. Li tiene Lama di Luna S.N.C., titolare del trattamento, insieme ai fornitori tecnici indicati più avanti. Non li vendiamo.",
         ],
       },
       {

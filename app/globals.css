@@ -2181,6 +2181,42 @@ footer {
   .footer-social:hover .press-mark {
   opacity: 0.6;
   }
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+/* seven links and the CIN code on one line on a laptop, in every language */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  footer {
+    gap: 1rem;
+    letter-spacing: 0.1em;
+  }
+  .footer-links,
+  .footer-socials,
+  .footer-right {
+    column-gap: 1.1rem;
+  }
+}
+/* phone: the three marks on their own row, then the links in two columns */
+@media (max-width: 700px) {
+  footer .footer-links {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    column-gap: 2rem;
+    /* the space for the cookie button is under the text here, not on the left */
+    padding-left: 0;
+  }
+  footer .footer-socials {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 360px) {
+  footer .footer-links {
+    column-gap: 1.2rem;
+    letter-spacing: 0.08em;
+  }
+}
 .footer-right {
   display: flex;
   gap: 1.8rem;

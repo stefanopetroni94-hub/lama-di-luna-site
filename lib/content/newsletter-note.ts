@@ -9,13 +9,13 @@ export const newsletterNote: Record<Locale, { before: string; link: string; afte
     after: ".",
   },
   it: {
-    before: "Lama di Luna S.N.C. usa la tua email solo per inviarti le novità di Lama di Luna. Puoi uscire in qualsiasi momento scrivendo a info@lamadiluna.com. Maggiori informazioni nella ",
+    before: "Lama di Luna S.N.C. usa la tua email solo per inviarti le novità di Lama di Luna. Puoi cancellarti in qualsiasi momento scrivendo a info@lamadiluna.com. Maggiori informazioni nella ",
     link: "Privacy Policy",
     after: ".",
   },
   fr: {
     before: "Lama di Luna S.N.C. utilise votre e-mail uniquement pour vous envoyer des nouvelles de Lama di Luna. Vous pouvez vous désinscrire à tout moment en écrivant à info@lamadiluna.com. Plus de détails dans la ",
-    link: "Privacy Policy",
+    link: "politique de confidentialité",
     after: ".",
   },
   de: {
