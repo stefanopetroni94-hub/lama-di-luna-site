@@ -16,6 +16,7 @@ import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { Scopri } from "@/components/scopri"
 import { retreats } from "@/lib/content/retreats"
 import { OG_IMAGES } from "@/lib/og-images"
+import { TrafficLinks } from "@/components/traffic-links"
 
 // The page for a family or a group of friends who want the whole masseria. One address in every language.
 // /{lang}/exclusive and the old biomasseria-lama-di-luna addresses end here.
@@ -195,6 +196,8 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
           <RetreatForm foundUs={foundUs[lang]} kind="whole-masseria" privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
+
+      <TrafficLinks from="whole-masseria" lang={lang} />
 
       <NewsletterBlock lang={lang} />
 

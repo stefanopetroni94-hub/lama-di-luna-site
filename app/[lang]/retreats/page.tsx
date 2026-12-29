@@ -20,6 +20,7 @@ import { wholeMasseria, type TextPart } from "@/lib/content/whole-masseria"
 import { retreats } from "@/lib/content/retreats"
 import Link from "next/link"
 import type { Locale } from "@/lib/i18n"
+import { TrafficLinks } from "@/components/traffic-links"
 
 // The page lives at /{lang}/retreats. (/{lang}/exclusive now sends visitors to /{lang}/whole-masseria.)
 // Its share picture comes from pageMetadata, like every other page.
@@ -288,6 +289,8 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
           <RetreatForm foundUs={foundUs[lang]} privacyHref={`/${lang}/privacy`} labels={retreatForm[lang]} />
         </div>
       </section>
+
+      <TrafficLinks from="retreats" lang={lang} />
 
       <NewsletterBlock lang={lang} />
 

@@ -6,6 +6,7 @@ import { experiences } from "@/lib/content/experiences"
 import { shop } from "@/lib/content/shop"
 import { SHOP_ONLINE } from "@/lib/shop/online"
 import lastmod from "@/lib/lastmod.json"
+import { trafficSlugs } from "@/lib/traffic-pages"
 
 const sections = ["", "rooms", "restaurant", "farm", "story", "experiences", "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "contact", "booking", "privacy"]
 
@@ -15,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...sections,
     ...rooms.en.list.map((r) => `rooms/${r.slug}`),
     ...[...experiences.en.onEstate, ...experiences.en.inRegion].map((c) => c.slug).filter((s) => s !== "#").map((s) => `experiences/${s}`),
+    ...trafficSlugs(),
     ...(SHOP_ONLINE ? ["shop", ...shop.en.products.map((p) => `shop/${p.id}`)] : []),
   ]
   const url = (lang: string, path: string) => `${SITE_URL}/${lang}${path ? `/${path}` : ""}`

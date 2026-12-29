@@ -3,6 +3,7 @@ import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { rooms } from "@/lib/content/rooms"
 import { stay } from "@/lib/content/stay"
 import { OG_IMAGES } from "@/lib/og-images"
+import { trafficText } from "@/lib/traffic-pages"
 
 // Structured data (schema.org). One lodging entity with one shared @id on every page:
 // the home page carries the full version, every other page points at it.
@@ -91,6 +92,8 @@ function sectionName(lang: Locale, slug: string) {
   if (slug === "castel-del-monte") return "Castel del Monte"
   if (slug === "booking") return BOOKING_NAME[lang]
   if (slug === "privacy") return chrome[lang].footer.privacy
+  const engine = trafficText(slug, lang)
+  if (engine) return engine.h1
   return slug
 }
 

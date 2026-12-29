@@ -15,6 +15,7 @@ import { wholeMasseria } from "@/lib/content/whole-masseria"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { OG_IMAGES } from "@/lib/og-images"
+import { TrafficLinks } from "@/components/traffic-links"
 
 // For couples and families who look for a place to sleep near Castel del Monte. One address in every language.
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -248,6 +249,8 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
           </BookLink>
         </div>
       </section>
+
+      <TrafficLinks from="castel-del-monte" lang={lang} />
 
       <NewsletterBlock lang={lang} />
 

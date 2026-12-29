@@ -211,7 +211,8 @@ a {
 .hero-img--whole {
   object-position: center 58%;
 }
-.hero-img--stay {
+.hero-img--stay,
+.hero-img--traffic {
   object-position: center 60%;
 }
 .hero-img--cdm {
@@ -231,7 +232,8 @@ a {
 }
 .hero--farm,
 .hero--whole,
-.hero--stay {
+.hero--stay,
+.hero--traffic {
   min-height: 640px;
 }
 /* the photo lives on a layer of its own so the vintage filter does not touch the text */
@@ -254,6 +256,7 @@ a {
 .hero--farm::before,
 .hero--whole::before,
 .hero--stay::before,
+.hero--traffic::before,
 .exp-hero::before,
 .room-img,
 .room-hero,

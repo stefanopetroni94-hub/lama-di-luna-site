@@ -13,6 +13,7 @@ import { bookingUrl } from "@/lib/booking"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { OG_IMAGES } from "@/lib/og-images"
+import { TrafficLinks } from "@/components/traffic-links"
 
 // The page for a couple, a family or friends who come to sleep at the masseria for a few nights. One address in every language.
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -185,6 +186,8 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
           </p>
         </div>
       </section>
+
+      <TrafficLinks from="stay" lang={lang} />
 
       <SiteFooter locale={lang} />
     </>

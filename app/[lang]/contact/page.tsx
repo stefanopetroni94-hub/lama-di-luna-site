@@ -15,6 +15,7 @@ import { castelDelMonte } from "@/lib/content/castel-del-monte"
 import { Scopri } from "@/components/scopri"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
+import { TrafficLinks } from "@/components/traffic-links"
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params
@@ -95,6 +96,8 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
           email={c.emailValue}
         />
       </section>
+
+      <TrafficLinks from="contact" lang={lang} />
 
       <SiteFooter locale={lang} />
     </>
