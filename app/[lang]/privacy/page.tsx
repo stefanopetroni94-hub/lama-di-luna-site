@@ -24,7 +24,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Data controller",
         body: [
-          "The data controller is Lama di Luna S.N.C., C.da Lama di Luna, 76123 Andria (BT), Italy. You can contact us at the email address shown on the Contact page.",
+          "The data controller is Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, P.IVA 03729280721, C.da Lama di Luna, 76123 Andria (BT), Italy. You can contact us at the email address shown on the Contact page.",
         ],
       },
       {
@@ -49,7 +49,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Newsletter",
         body: [
-          "If you sign up for the newsletter we keep the email address and the name you give. We use them only to send you news from Lama di Luna by email. The legal basis is your consent, given by ticking the box before signing up (Article 6(1)(a) GDPR). You can leave at any time: write to the email address shown on the Contact page and we remove you from the list. We keep your details until you leave. They are held by Lama di Luna S.N.C., the data controller, and by the technical providers described below. We do not sell them.",
+          "If you sign up for the newsletter we keep the email address and the name you give. We use them only to send you news from Lama di Luna by email. The legal basis is your consent, given by ticking the box before signing up (Article 6(1)(a) GDPR). You can leave at any time: write to the email address shown on the Contact page and we remove you from the list. We keep your details until you leave. They are held by Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, the data controller, and by the technical providers described below. We do not sell them.",
         ],
       },
       {
@@ -79,7 +79,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Titolare del trattamento",
         body: [
-          "Il titolare del trattamento è Lama di Luna S.N.C., C.da Lama di Luna, 76123 Andria (BT), Italia. Puoi contattarci all'indirizzo email indicato nella pagina Contatti.",
+          "Il titolare del trattamento è Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, P.IVA 03729280721, C.da Lama di Luna, 76123 Andria (BT), Italia. Puoi contattarci all'indirizzo email indicato nella pagina Contatti.",
         ],
       },
       {
@@ -104,7 +104,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Newsletter",
         body: [
-          "Se ti iscrivi alla newsletter conserviamo l'indirizzo email e il nome che ci dai. Li usiamo solo per inviarti per email le novità di Lama di Luna. La base giuridica è il tuo consenso, dato spuntando la casella prima dell'iscrizione (art. 6, par. 1, lett. a GDPR). Puoi cancellarti in qualsiasi momento: scrivi all'indirizzo email indicato nella pagina Contatti e ti togliamo dalla lista. Conserviamo i tuoi dati fino alla cancellazione. Li tiene Lama di Luna S.N.C., titolare del trattamento, insieme ai fornitori tecnici indicati più avanti. Non li vendiamo.",
+          "Se ti iscrivi alla newsletter conserviamo l'indirizzo email e il nome che ci dai. Li usiamo solo per inviarti per email le novità di Lama di Luna. La base giuridica è il tuo consenso, dato spuntando la casella prima dell'iscrizione (art. 6, par. 1, lett. a GDPR). Puoi cancellarti in qualsiasi momento: scrivi all'indirizzo email indicato nella pagina Contatti e ti togliamo dalla lista. Conserviamo i tuoi dati fino alla cancellazione. Li tiene Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, titolare del trattamento, insieme ai fornitori tecnici indicati più avanti. Non li vendiamo.",
         ],
       },
       {
@@ -134,7 +134,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Responsable du traitement",
         body: [
-          "Le responsable du traitement est Lama di Luna S.N.C., C.da Lama di Luna, 76123 Andria (BT), Italie. Vous pouvez nous écrire à l'adresse e-mail indiquée sur la page Contact.",
+          "Le responsable du traitement est Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, P.IVA 03729280721, C.da Lama di Luna, 76123 Andria (BT), Italie. Vous pouvez nous écrire à l'adresse e-mail indiquée sur la page Contact.",
         ],
       },
       {
@@ -159,7 +159,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Newsletter",
         body: [
-          "Si vous vous inscrivez à la newsletter, nous conservons l'adresse e-mail et le prénom que vous indiquez. Nous les utilisons uniquement pour vous envoyer par e-mail des nouvelles de Lama di Luna. La base juridique est votre consentement, donné en cochant la case avant l'inscription (article 6, paragraphe 1, point a du RGPD). Vous pouvez vous désinscrire à tout moment : écrivez à l'adresse e-mail indiquée sur la page Contact et nous vous retirons de la liste. Nous conservons vos données jusqu'à votre désinscription. Elles sont détenues par Lama di Luna S.N.C., responsable du traitement, et par les prestataires techniques mentionnés plus bas. Nous ne les vendons pas.",
+          "Si vous vous inscrivez à la newsletter, nous conservons l'adresse e-mail et le prénom que vous indiquez. Nous les utilisons uniquement pour vous envoyer par e-mail des nouvelles de Lama di Luna. La base juridique est votre consentement, donné en cochant la case avant l'inscription (article 6, paragraphe 1, point a du RGPD). Vous pouvez vous désinscrire à tout moment : écrivez à l'adresse e-mail indiquée sur la page Contact et nous vous retirons de la liste. Nous conservons vos données jusqu'à votre désinscription. Elles sont détenues par Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, responsable du traitement, et par les prestataires techniques mentionnés plus bas. Nous ne les vendons pas.",
         ],
       },
       {
@@ -189,7 +189,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Verantwortlicher",
         body: [
-          "Verantwortlich für die Datenverarbeitung ist Lama di Luna S.N.C., C.da Lama di Luna, 76123 Andria (BT), Italien. Sie erreichen uns unter der E-Mail-Adresse, die auf der Kontaktseite angegeben ist.",
+          "Verantwortlich für die Datenverarbeitung ist Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, P.IVA 03729280721, C.da Lama di Luna, 76123 Andria (BT), Italien. Sie erreichen uns unter der E-Mail-Adresse, die auf der Kontaktseite angegeben ist.",
         ],
       },
       {
@@ -214,7 +214,7 @@ const TEXT: Record<"en" | "it" | "fr" | "de", { title: string; updated: string; 
       {
         title: "Newsletter",
         body: [
-          "Wenn Sie sich für den Newsletter anmelden, speichern wir die E-Mail-Adresse und den Vornamen, die Sie angeben. Wir verwenden sie nur, um Ihnen Neuigkeiten von Lama di Luna per E-Mail zu senden. Rechtsgrundlage ist Ihre Einwilligung, die Sie durch das Ankreuzen des Kästchens vor der Anmeldung erteilen (Art. 6 Abs. 1 lit. a DSGVO). Sie können sich jederzeit abmelden: Schreiben Sie an die E-Mail-Adresse auf der Kontaktseite, und wir nehmen Sie aus dem Verteiler. Wir speichern Ihre Daten, bis Sie sich abmelden. Sie liegen bei Lama di Luna S.N.C., dem Verantwortlichen, und bei den weiter unten genannten technischen Dienstleistern. Wir verkaufen sie nicht.",
+          "Wenn Sie sich für den Newsletter anmelden, speichern wir die E-Mail-Adresse und den Vornamen, die Sie angeben. Wir verwenden sie nur, um Ihnen Neuigkeiten von Lama di Luna per E-Mail zu senden. Rechtsgrundlage ist Ihre Einwilligung, die Sie durch das Ankreuzen des Kästchens vor der Anmeldung erteilen (Art. 6 Abs. 1 lit. a DSGVO). Sie können sich jederzeit abmelden: Schreiben Sie an die E-Mail-Adresse auf der Kontaktseite, und wir nehmen Sie aus dem Verteiler. Wir speichern Ihre Daten, bis Sie sich abmelden. Sie liegen bei Azienda Agricola Lama di Luna di Petroni Pietro Riccardo Maria, dem Verantwortlichen, und bei den weiter unten genannten technischen Dienstleistern. Wir verkaufen sie nicht.",
         ],
       },
       {

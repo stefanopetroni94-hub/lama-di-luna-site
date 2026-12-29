@@ -174,6 +174,9 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
       <Heading>{c.familyTitle}</Heading>
       <Text paras={c.familyText} lang={lang} />
 
+      <Heading>{c.knowTitle}</Heading>
+      <Text paras={c.knowText} lang={lang} />
+
       <section className="booking-callout">
         <div className="booking-callout-inner">
           <h2>{c.bookTitle}</h2>

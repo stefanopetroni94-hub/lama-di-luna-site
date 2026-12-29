@@ -77,7 +77,7 @@ export const chrome = {
       privacy: "Privacy",
       cookies: "Cookies",
       cin: "CIN: IT110001B500020950",
-      copyright: "© 2026 Lama di Luna · Andria, BT",
+      copyright: "© 2026 Lama di Luna · Andria, BT · P.IVA 03729280721",
     },
   },
   it: {
@@ -99,7 +99,7 @@ export const chrome = {
       privacy: "Privacy",
       cookies: "Cookies",
       cin: "CIN: IT110001B500020950",
-      copyright: "© 2026 Lama di Luna · Andria, BT",
+      copyright: "© 2026 Lama di Luna · Andria, BT · P.IVA 03729280721",
     },
   },
   fr: {
@@ -121,7 +121,7 @@ export const chrome = {
       privacy: "Confidentialité",
       cookies: "Cookies",
       cin: "CIN: IT110001B500020950",
-      copyright: "© 2026 Lama di Luna · Andria, BT",
+      copyright: "© 2026 Lama di Luna · Andria, BT · P.IVA 03729280721",
     },
   },
   de: {
@@ -143,7 +143,7 @@ export const chrome = {
       privacy: "Datenschutz",
       cookies: "Cookies",
       cin: "CIN: IT110001B500020950",
-      copyright: "© 2026 Lama di Luna · Andria, BT",
+      copyright: "© 2026 Lama di Luna · Andria, BT · P.IVA 03729280721",
     },
   },
 } as const

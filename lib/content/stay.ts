@@ -18,6 +18,8 @@ export type StayContent = {
   whereText: Paragraph[]
   familyTitle: string
   familyText: Paragraph[]
+  knowTitle: string
+  knowText: Paragraph[] // practical facts, sources in the client Profile, Site facts
   bookTitle: string
   bookText: string
   bookCta: string
@@ -90,6 +92,11 @@ export const stay: Record<Locale, StayContent> = {
         ": the eleven rooms sleep up to 27 people.",
       ],
     ],
+    knowTitle: "Good to know",
+    knowText: [
+      ["You can arrive between 4 pm and 8 pm, and on the day you leave the room is yours until 11 in the morning. The shortest stay is two nights, and breakfast is included."],
+      ["Children of any age are welcome, and a cot is free: ask us for it when you book. Dogs can come too, just tell us before you arrive. You park for free here at the masseria, and you can charge an electric car."],
+    ],
     bookTitle: "Book your stay",
     bookText: "Choose your dates and the number of guests to see which rooms are available.",
     bookCta: "Book",
@@ -158,6 +165,11 @@ export const stay: Record<Locale, StayContent> = {
         { text: "riservare l'intera masseria", path: "whole-masseria" },
         ": le undici camere accolgono fino a 27 persone.",
       ],
+    ],
+    knowTitle: "Buono a sapersi",
+    knowText: [
+      ["Si arriva tra le 16 e le 20, e il giorno della partenza la camera va lasciata prima delle 11. Il soggiorno minimo è di due notti e la colazione è inclusa."],
+      ["I bambini sono benvenuti a ogni età e la culla è gratuita: chiedicela quando prenoti. Possono venire anche i cani, basta dircelo prima dell'arrivo. Il parcheggio in masseria è gratuito e puoi ricaricare l'auto elettrica."],
     ],
     bookTitle: "Prenota il tuo soggiorno",
     bookText: "Scegli le date e il numero di ospiti per vedere quali camere sono disponibili.",
@@ -228,6 +240,11 @@ export const stay: Record<Locale, StayContent> = {
         " : les onze chambres accueillent jusqu'à 27 personnes.",
       ],
     ],
+    knowTitle: "Bon à savoir",
+    knowText: [
+      ["Vous pouvez arriver entre 16 h et 20 h, et le jour du départ la chambre se libère avant 11 h. Le séjour est de deux nuits au minimum et le petit déjeuner est inclus."],
+      ["Les enfants de tout âge sont les bienvenus et le lit bébé est gratuit : demandez-le au moment de réserver. Les chiens peuvent venir aussi, dites-le-nous avant votre arrivée. Le parking à la masseria est gratuit, et vous pouvez recharger une voiture électrique."],
+    ],
     bookTitle: "Réservez votre séjour",
     bookText: "Choisissez vos dates et le nombre de personnes pour voir quelles chambres sont disponibles.",
     bookCta: "Réserver",
@@ -296,6 +313,11 @@ export const stay: Record<Locale, StayContent> = {
         { text: "die ganze Masseria reservieren", path: "whole-masseria" },
         ": Die elf Zimmer bieten Platz für bis zu 27 Personen.",
       ],
+    ],
+    knowTitle: "Gut zu wissen",
+    knowText: [
+      ["Sie können zwischen 16 und 20 Uhr anreisen, am Abreisetag geben Sie das Zimmer bitte vor 11 Uhr frei. Der Mindestaufenthalt beträgt zwei Nächte, das Frühstück ist inbegriffen."],
+      ["Kinder jeden Alters sind willkommen, und ein Babybett ist kostenlos: Fragen Sie bei der Buchung danach. Auch Hunde dürfen mitkommen, sagen Sie uns nur vor der Anreise Bescheid. Sie parken kostenlos an der Masseria und können Ihr Elektroauto laden."],
     ],
     bookTitle: "Buchen Sie Ihren Aufenthalt",
     bookText: "Wählen Sie Reisedaten und Gästezahl, um zu sehen, welche Zimmer frei sind.",

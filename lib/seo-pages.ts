@@ -153,19 +153,19 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
   privacy: {
     en: {
       title: "Privacy Policy | Lama di Luna",
-      description: "How Lama di Luna handles the data you send through the contact form and how it counts visits without cookies. Data controller: Lama di Luna S.N.C.",
+      description: "How Lama di Luna handles the data you send through the contact form and how it counts visits without cookies. Data controller: Azienda Agricola Lama di Luna.",
     },
     it: {
       title: "Informativa sulla privacy | Lama di Luna",
-      description: "Come Lama di Luna tratta i dati inviati con il modulo di contatto e come conta le visite senza cookie. Titolare del trattamento: Lama di Luna S.N.C.",
+      description: "Come Lama di Luna tratta i dati inviati con il modulo di contatto e come conta le visite senza cookie. Titolare del trattamento: Azienda Agricola Lama di Luna.",
     },
     fr: {
       title: "Politique de confidentialité | Lama di Luna",
-      description: "Comment Lama di Luna traite les données du formulaire de contact et compte les visites sans cookies. Responsable du traitement : Lama di Luna S.N.C.",
+      description: "Comment Lama di Luna traite les données du formulaire de contact et compte les visites sans cookies. Responsable du traitement : Azienda Agricola Lama di Luna.",
     },
     de: {
       title: "Datenschutzerklärung | Lama di Luna",
-      description: "Wie Lama di Luna die Daten aus dem Kontaktformular behandelt und Besuche ohne Cookies zählt. Verantwortlicher: Lama di Luna S.N.C.",
+      description: "Wie Lama di Luna die Daten aus dem Kontaktformular behandelt und Besuche ohne Cookies zählt. Verantwortlicher: Azienda Agricola Lama di Luna.",
     },
   },
   weddings: {
