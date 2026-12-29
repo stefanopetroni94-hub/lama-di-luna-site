@@ -1,7 +1,8 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { altFor, roomPhotoAlt } from "@/lib/photo-alt"
-import { Photo } from "@/components/photo"
+import { picOf } from "@/lib/pic"
+import { Photo, PicSources } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { Scopri } from "@/components/scopri"
@@ -54,10 +55,14 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return pageMetadata(lang, "")
 }
 
+// the experiences photo is drawn 294 percent as wide as its box
+const EXPERIENCES_SIZES = "(max-width: 900px) 294vw, 131vw"
+
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
   if (!isLocale(lang)) notFound()
   const c = home[lang]
+  const experiencesPic = picOf(c.experiencesImg)
   const t = chrome[lang]
 
   return (
@@ -119,7 +124,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <section>
         <div className="text-image reverse">
           <div className="image-block image-block--zoom">
-            <Photo src={c.kitchenImg} alt={altFor(c.kitchenImg, lang)} />
+            <Photo src={c.kitchenImg} alt={altFor(c.kitchenImg, lang)} stack={900} />
           </div>
           <div className="text-block">
             <div className="room-name" style={{ marginBottom: "1rem" }}>
@@ -137,7 +142,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
       <section>
         <div className="full-photo photo-wrap">
-          <Photo src={c.fullPhoto} alt={altFor(c.fullPhoto, lang)} />
+          <Photo src={c.fullPhoto} alt={altFor(c.fullPhoto, lang)} wide={100} />
         </div>
       </section>
 
@@ -156,13 +161,17 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           </div>
           <div className="image-block image-block--zoom">
             {/* a zoomed detail of the photo: 294 percent wide, placed like the old background (13 percent across, 64 percent down; the photo is 3:2) */}
-            <img
-              src={c.experiencesImg}
-              alt={altFor(c.experiencesImg, lang)}
-              loading="lazy"
-              decoding="async"
-              style={{ position: "absolute", width: "294%", maxWidth: "none", height: "auto", left: "-25.22%", top: "-36.35%" }}
-            />
+            <PicSources pic={experiencesPic} sizes={EXPERIENCES_SIZES}>
+              <img
+                src={c.experiencesImg}
+                srcSet={experiencesPic?.srcSet}
+                sizes={EXPERIENCES_SIZES}
+                alt={altFor(c.experiencesImg, lang)}
+                loading="lazy"
+                decoding="async"
+                style={{ position: "absolute", width: "294%", maxWidth: "none", height: "auto", left: "-25.22%", top: "-36.35%" }}
+              />
+            </PicSources>
           </div>
         </div>
       </section>
@@ -170,7 +179,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
       <section>
         <div className="text-image">
           <div className="image-block image-block--zoom">
-            <Photo src="/whatsapp/20261016_172717_1032419336533992.jpg" alt={HOME_WHOLE[lang].alt} position="45% center" />
+            <Photo src="/whatsapp/20261016_172717_1032419336533992.jpg" alt={HOME_WHOLE[lang].alt} position="45% center" stack={900} />
           </div>
           <div className="text-block">
             <div className="room-name" style={{ marginBottom: "1rem" }}>

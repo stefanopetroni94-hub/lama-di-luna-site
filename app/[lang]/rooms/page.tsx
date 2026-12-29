@@ -38,7 +38,7 @@ function RoomCard({ room, c, lang, first }: { first: boolean; room: Room; c: (ty
               alt={roomPhotoAlt(room.img, lang, room.name, 1)}
             />
           ) : (
-            <Photo src={room.img} alt={roomPhotoAlt(room.img, lang, room.name, 1)} />
+            <Photo src={room.img} alt={roomPhotoAlt(room.img, lang, room.name, 1)} wide={34} aspect={0.8} stack={700} />
           )}
         </div>
       </div>

@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import type { Metadata } from "next"
+import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { SiteFooter } from "@/components/site-footer"
 import { BackLink } from "@/components/back-link"
@@ -93,6 +94,7 @@ export default async function WeddingsPage({ params }: { params: Promise<{ lang:
       <BackLink href={`/${lang}`} label={HOME[lang]} tone="light" />
 
       <section className="hero hero--wedding wd-hero">
+        <Photo className="hero-img hero-img--wedding" priority src="/whatsapp/20261016_183752_1693704425661443.jpg" alt="" />
         <div className="hero-scroll">{t.scroll}</div>
       </section>
 

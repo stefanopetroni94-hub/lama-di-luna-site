@@ -153,7 +153,7 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
 
       <figure className="cdm-figure">
         <div className="full-photo cdm-castle photo-wrap">
-          <Photo src="/castel-del-monte.jpg" alt={ALT.castle[lang]} />
+          <Photo src="/castel-del-monte.jpg" alt={ALT.castle[lang]} wide={100} />
         </div>
         <figcaption className="cdm-credit">
           {joined(c.photoWord)}{" "}
@@ -180,7 +180,7 @@ export default async function CastelDelMontePage({ params }: { params: Promise<{
 
       <section>
         <div className="full-photo cdm-horse photo-wrap">
-          <Photo src="/whatsapp/20261016_172701_1655107209547771.jpg" alt={ALT.horse[lang]} />
+          <Photo src="/whatsapp/20261016_172701_1655107209547771.jpg" alt={ALT.horse[lang]} wide={100} />
         </div>
       </section>
 

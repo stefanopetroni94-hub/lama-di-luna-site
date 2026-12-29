@@ -1824,16 +1824,28 @@ a.shop-card-name:hover {
   object-fit: cover;
   display: block;
 }
-.image-block--zoom > .cover-img {
+/* the wrapper around a picture with more than one file type (components/photo.tsx): no box of its own */
+.pic {
+  display: contents;
+}
+/* browsers do not hide source: in a flex or grid box it would count as an empty item and add a gap */
+.pic > source {
+  display: none;
+}
+.image-block--zoom > .cover-img,
+.image-block--zoom > .pic > .cover-img {
   transition: transform 0.7s ease;
 }
-.image-block--zoom:hover > .cover-img {
+.image-block--zoom:hover > .cover-img,
+.image-block--zoom:hover > .pic > .cover-img {
   transform: scale(1.02);
 }
-.image-block--zoom > img {
+.image-block--zoom > img,
+.image-block--zoom > .pic > img {
   transition: transform 0.7s ease;
 }
-.image-block--zoom:hover > img {
+.image-block--zoom:hover > img,
+.image-block--zoom:hover > .pic > img {
   transform: scale(1.02);
 }
 .hero-img.cover-img {
@@ -3665,11 +3677,9 @@ footer {
 .hero--wedding {
   min-height: 640px;
 }
-.hero--wedding::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("/whatsapp/20261016_183752_1693704425661443.jpg") center 55% / cover no-repeat;
+/* the photo is a real img (components/photo.tsx) on a layer of its own, same crop and filter as the background it replaced */
+.hero-img.hero-img--wedding {
+  object-position: center 55%;
   filter: sepia(0.28) contrast(1.18) saturate(0.82) brightness(0.96);
 }
 .hero--wedding::after {

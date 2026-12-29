@@ -143,7 +143,7 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
 
       <section>
         <div className="full-photo whole-pizza photo-wrap">
-          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={ALT.pizza[lang]} />
+          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={ALT.pizza[lang]} wide={100} />
         </div>
       </section>
 

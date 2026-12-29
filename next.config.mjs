@@ -18,6 +18,8 @@ const pages = {
   // Old home page files. Straight to /en, because / itself is only another hop to /en.
   "index.html": "/en",
   "index2.html": "/en",
+  "index3.html": "/en",
+  "home.html": "/en",
   rooms: "/en/rooms",
   "it/camere": "/it/rooms",
   "fr/chambres": "/fr/rooms",
@@ -60,6 +62,9 @@ const bare = [
 const bareRedirects = [
   ...bare.map((p) => ({ source: `/${p}`, destination: `/en/${p}`, permanent: true })),
   { source: "/exclusive", destination: "/en/whole-masseria", permanent: true },
+  // Google still asks for these (Search Console, 29 Dec 2026). They never had their own page here.
+  { source: "/:lang(en|it|fr|de)/booking/room", destination: "/:lang/booking", permanent: true },
+  { source: "/:lang(en|it|fr|de)/experiences/pets", destination: "/:lang/experiences", permanent: true },
   // page names only, never a dot: the photo files live in public/rooms/ and must not be redirected
   { source: "/rooms/:slug([a-z0-9-]+)", destination: "/en/rooms/:slug", permanent: true },
   { source: "/experiences/:slug([a-z0-9-]+)", destination: "/en/experiences/:slug", permanent: true },

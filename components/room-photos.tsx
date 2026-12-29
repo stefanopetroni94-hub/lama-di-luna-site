@@ -34,7 +34,7 @@ export function RoomPhotos({ images, alts }: { images: string[]; alts: string[] 
       >
         {images.map((src, i) => (
           <div key={src} className="room-img room-slide photo-wrap">
-            <Photo src={src} alt={alts[i] ?? ""} />
+            <Photo src={src} alt={alts[i] ?? ""} wide={34} aspect={0.75} stack={900} />
           </div>
         ))}
       </div>

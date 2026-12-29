@@ -15,3 +15,9 @@ node_modules
 .DS_Store
 .vercel
 .env*
+
+# sized copies of the jpgs and their list, made by scripts/make-sizes.mjs before every build
+/public/s/
+/lib/sized-images.json
+# written by next on every build
+/next-env.d.ts

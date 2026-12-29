@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation"
 import { PageSchema, HomeSchema, hotelRoom } from "@/lib/schema"
 import { altFor } from "@/lib/photo-alt"
-import { RETREATS_HERO } from "@/lib/retreats-hero-images"
 import { Photo } from "@/components/photo"
 import { SiteNav } from "@/components/site-nav"
 import { NewsletterBlock } from "@/components/newsletter-block"
@@ -85,10 +84,8 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         <Photo
           className="hero-img hero-img--exclusive"
           priority
-          src={`${RETREATS_HERO.base}-1080.webp`}
-          srcSet={RETREATS_HERO.widths.map((w) => `${RETREATS_HERO.base}-${w}.webp ${w}w`).join(", ")}
-          sizes={`max(100vw, calc(max(95vh, 600px) * ${RETREATS_HERO.ratio}))`}
-          alt={altFor(RETREATS_HERO.src, lang)}
+          src="/whatsapp/20261127_144026_951361567912638.jpg"
+          alt={altFor("/whatsapp/20261127_144026_951361567912638.jpg", lang)}
         />
         <h1 className="sr-only">{c.title}</h1>
       </section>
@@ -146,7 +143,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
 
       <section>
         <div className="full-photo photo-wrap">
-          <Photo src="/whatsapp/20261016_170402_1043492342046071.jpg" alt={r.alt.tree} position="center 45%" />
+          <Photo src="/whatsapp/20261016_170402_1043492342046071.jpg" alt={r.alt.tree} position="center 45%" wide={100} />
         </div>
       </section>
 
@@ -178,7 +175,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
 
       <section>
         <div className="full-photo photo-wrap">
-          <Photo src="/whatsapp/20261016_171639_1125112026602459.jpg" alt={r.alt.salad} position="center 55%" />
+          <Photo src="/whatsapp/20261016_171639_1125112026602459.jpg" alt={r.alt.salad} position="center 55%" wide={100} />
         </div>
       </section>
 
@@ -197,7 +194,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
 
       <section>
         <div className="full-photo photo-wrap">
-          <Photo src="/whatsapp/20261016_170251_1143278934896797.jpg" alt={r.alt.circle} position="40% center" />
+          <Photo src="/whatsapp/20261016_170251_1143278934896797.jpg" alt={r.alt.circle} position="40% center" wide={100} />
         </div>
       </section>
 
@@ -269,7 +266,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
 
       <section>
         <div className="full-photo photo-wrap">
-          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={{ en: "The pizza maker tossing dough in front of the wood-fired oven", it: "Il pizzaiolo lancia l'impasto davanti al forno a legna", fr: "Le pizzaïolo fait tourner la pâte devant le four à bois", de: "Der Pizzabäcker wirbelt den Teig vor dem Holzofen" }[lang]} position="center 40%" />
+          <Photo src="/whatsapp/20261016_175033_1666387138399659.jpg" alt={{ en: "The pizza maker tossing dough in front of the wood-fired oven", it: "Il pizzaiolo lancia l'impasto davanti al forno a legna", fr: "Le pizzaïolo fait tourner la pâte devant le four à bois", de: "Der Pizzabäcker wirbelt den Teig vor dem Holzofen" }[lang]} position="center 40%" wide={100} />
         </div>
       </section>
 

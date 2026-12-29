@@ -161,7 +161,7 @@ export default async function StayPage({ params }: { params: Promise<{ lang: str
 
       <section>
         <div className="full-photo stay-dinner photo-wrap">
-          <Photo src="/whatsapp/20261013_140321_1096551306575408.jpg" alt={ALT.dinner[lang]} />
+          <Photo src="/whatsapp/20261013_140321_1096551306575408.jpg" alt={ALT.dinner[lang]} wide={100} />
         </div>
       </section>
 

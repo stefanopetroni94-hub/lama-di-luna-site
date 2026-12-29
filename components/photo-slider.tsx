@@ -1,6 +1,7 @@
 "use client"
 
-import Image from "next/image"
+import { PicSources } from "@/components/photo"
+import { picOf } from "@/lib/pic"
 import { useEffect, useState } from "react"
 
 type Photo = { src: string; alt: string; position?: string }
@@ -39,13 +40,7 @@ export function PhotoSlider({
         <div className="story-split-img photo-slider-half" key={slot} aria-hidden={slot === 1 ? true : undefined}>
           {photos.map((p, i) => (
             <div key={p.src} className={`crossfade-layer${(index + slot) % n === i ? " is-active" : ""}`}>
-              <Image
-                src={p.src}
-                alt={slot === 0 ? p.alt : ""}
-                fill
-                sizes="(max-width: 800px) 100vw, 50vw"
-                style={{ objectFit: "cover", objectPosition: p.position ?? "center" }}
-              />
+              <SliderImg src={p.src} alt={slot === 0 ? p.alt : ""} position={p.position} />
             </div>
           ))}
         </div>
@@ -61,5 +56,27 @@ export function PhotoSlider({
         </svg>
       </button>
     </div>
+  )
+}
+
+/** One slide: the same picture as before (fills the half, cover), with sized webp copies when the jpg has them. */
+function SliderImg({ src, alt, position }: { src: string; alt: string; position?: string }) {
+  const pic = picOf(src)
+  // a half is the full width on a phone and half the page on a computer; a landscape photo in a square-ish box is drawn wider than the box
+  const grow = pic ? Math.min(2, Math.max(1, pic.ratio)) : 1
+  const sizes = pic ? `(max-width: 800px) ${Math.round(100 * grow)}vw, ${Math.round(50 * grow)}vw` : undefined
+  return (
+    <PicSources pic={pic} sizes={sizes}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        srcSet={pic?.srcSet}
+        sizes={sizes}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: position ?? "center", color: "transparent" }}
+      />
+    </PicSources>
   )
 }
