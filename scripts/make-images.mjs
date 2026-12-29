@@ -35,6 +35,7 @@ const PAGES = {
   "whole-masseria": "/hero-masseria-centered.jpg",
   stay: "/pool-sunset.jpg",
   "castel-del-monte": W("20261013_154528_1242395578095023"),
+  "getting-here": W("20261127_144026_951361567912638"),
   contact: HOME_PIC,
   booking: HOME_PIC,
   privacy: HOME_PIC,

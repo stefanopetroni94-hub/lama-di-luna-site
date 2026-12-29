@@ -10,6 +10,7 @@ export const OG_IMAGES: Record<string, string> = {
   "whole-masseria": "/og/hero-masseria-centered.jpg",
   "stay": "/og/pool-sunset.jpg",
   "castel-del-monte": "/og/whatsapp-20261013_154528_1242395578095023.jpg",
+  "getting-here": "/og/whatsapp-20261127_144026_951361567912638.jpg",
   "contact": "/og/lamadiluna-courtyard-stars.jpg",
   "booking": "/og/lamadiluna-courtyard-stars.jpg",
   "privacy": "/og/lamadiluna-courtyard-stars.jpg",

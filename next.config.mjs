@@ -56,7 +56,7 @@ const pages = {
 // Addresses typed or linked without a language. One 308 hop straight to the English page (the default language).
 // /exclusive goes straight to whole-masseria, which is where /en/exclusive ends, so it is still one hop.
 const bare = [
-  "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "farm", "story",
+  "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "getting-here", "farm", "story",
   "restaurant", "experiences", "booking", "privacy",
 ]
 const bareRedirects = [

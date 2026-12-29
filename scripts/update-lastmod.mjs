@@ -23,6 +23,7 @@ const FILES = {
   "whole-masseria": [page("whole-masseria"), content("whole-masseria"), content("retreat-form")],
   stay: [page("stay"), content("stay")],
   "castel-del-monte": [page("castel-del-monte"), content("castel-del-monte")],
+  "getting-here": [page("getting-here"), content("getting-here")],
   contact: [page("contact"), content("contact")],
   booking: [page("booking"), content("book")],
   privacy: [page("privacy")],

@@ -46,7 +46,7 @@ export function trafficText(slug: string, lang: Locale): TrafficText | undefined
 }
 
 // The only addresses a link inside a paragraph may point at. Anything else stops the build.
-const STATIC_TARGETS = ["rooms", "restaurant", "farm", "story", "experiences", "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "contact", "booking"]
+const STATIC_TARGETS = ["rooms", "restaurant", "farm", "story", "experiences", "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "getting-here", "contact", "booking"]
 
 export function linkTargets(): string[] {
   return [

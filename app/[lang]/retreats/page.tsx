@@ -17,6 +17,7 @@ import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { Scopri } from "@/components/scopri"
 import { wholeMasseria, type TextPart } from "@/lib/content/whole-masseria"
 import { retreats } from "@/lib/content/retreats"
+import { gettingHere } from "@/lib/content/getting-here"
 import Link from "next/link"
 import type { Locale } from "@/lib/i18n"
 import { TrafficLinks } from "@/components/traffic-links"
@@ -207,6 +208,9 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
             <p>
               <Parts parts={r.getting.text} lang={lang} />
             </p>
+            <div>
+              <Scopri href={`/${lang}/getting-here`}>{gettingHere[lang].linkFromGroups}</Scopri>
+            </div>
           </div>
         </div>
       </section>

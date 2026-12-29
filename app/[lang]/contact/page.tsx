@@ -12,6 +12,7 @@ import { contact } from "@/lib/content/contact"
 import { book } from "@/lib/content/book"
 import { home } from "@/lib/content/home"
 import { castelDelMonte } from "@/lib/content/castel-del-monte"
+import { gettingHere } from "@/lib/content/getting-here"
 import { Scopri } from "@/components/scopri"
 import type { Metadata } from "next"
 import { pageMetadata } from "@/lib/seo"
@@ -76,6 +77,9 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
         <p>{c.directions}</p>
         <div className="cdm-from-link">
           <Scopri href={`/${lang}/castel-del-monte`}>{castelDelMonte[lang].linkFromContact}</Scopri>
+        </div>
+        <div className="cdm-from-link">
+          <Scopri href={`/${lang}/getting-here`}>{gettingHere[lang].linkFromContact}</Scopri>
         </div>
       </section>
 

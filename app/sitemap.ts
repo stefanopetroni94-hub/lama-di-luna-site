@@ -8,7 +8,7 @@ import { SHOP_ONLINE } from "@/lib/shop/online"
 import lastmod from "@/lib/lastmod.json"
 import { trafficSlugs } from "@/lib/traffic-pages"
 
-const sections = ["", "rooms", "restaurant", "farm", "story", "experiences", "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "contact", "booking", "privacy"]
+const sections = ["", "rooms", "restaurant", "farm", "story", "experiences", "weddings", "retreats", "whole-masseria", "stay", "castel-del-monte", "getting-here", "contact", "booking", "privacy"]
 
 // Every page in every language, each with its hreflang alternates.
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -262,6 +262,24 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
       description: "Übernachten bei Castel del Monte in Apulien: eine Bio-Masseria, 20 Autominuten vom Kastell und 25 von Andria, mit elf Zimmern, Pool und Restaurant.",
     },
   },
+  "getting-here": {
+    en: {
+      title: "Getting to Lama di Luna, near Andria, Puglia",
+      description: "How to reach Lama di Luna: Bari airport is about 50 minutes by car, Barletta station about 30. And where your guests sleep, with eleven rooms here.",
+    },
+    it: {
+      title: "Come arrivare a Lama di Luna, Andria, Puglia",
+      description: "Come arrivare a Lama di Luna in aereo, treno e macchina: Bari a circa 50 minuti, Barletta a circa mezz'ora. E dove dormono gli ospiti di un gruppo.",
+    },
+    fr: {
+      title: "Venir à Lama di Luna, près d'Andria, Pouilles",
+      description: "Venir à Lama di Luna : l'aéroport de Bari est à environ 50 minutes en voiture, la gare de Barletta à une demi-heure. Et où dorment vos invités.",
+    },
+    de: {
+      title: "Anreise nach Lama di Luna bei Andria, Apulien",
+      description: "So kommen Sie nach Lama di Luna: Flughafen Bari etwa 50 Autominuten, Bahnhof Barletta etwa eine halbe Stunde. Und wo die Gäste Ihrer Gruppe schlafen.",
+    },
+  },
   "rooms/coloni": {
     en: { title: "Coloni Double Room | Lama di Luna", description: "Once a settler's home: thick stone walls, an open fireplace, pine and olive wood beds and a window onto the courtyard. Sleeps 2, 25 m²." },
     it: { title: "Camera doppia Coloni | Lama di Luna", description: "Un tempo casa dei coloni: spessi muri di pietra, camino aperto, letti in pino e legno d'ulivo, finestra sulla corte interna. Per 2 persone, 25 m²." },

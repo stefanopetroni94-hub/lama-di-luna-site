@@ -2,6 +2,7 @@ import { HOME, chrome, menu, type Locale } from "@/lib/i18n"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { rooms } from "@/lib/content/rooms"
 import { stay } from "@/lib/content/stay"
+import { gettingHere } from "@/lib/content/getting-here"
 import { OG_IMAGES } from "@/lib/og-images"
 import { trafficText } from "@/lib/traffic-pages"
 
@@ -95,6 +96,7 @@ function sectionName(lang: Locale, slug: string) {
   if (slug === "experiences") return EXPERIENCES_NAME[lang]
   if (slug === "stay") return stay[lang].linkFromFooter
   if (slug === "castel-del-monte") return "Castel del Monte"
+  if (slug === "getting-here") return gettingHere[lang].shortName
   if (slug === "booking") return BOOKING_NAME[lang]
   if (slug === "privacy") return chrome[lang].footer.privacy
   const engine = trafficText(slug, lang)

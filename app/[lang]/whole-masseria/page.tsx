@@ -15,6 +15,7 @@ import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
 import { Scopri } from "@/components/scopri"
 import { retreats } from "@/lib/content/retreats"
+import { gettingHere } from "@/lib/content/getting-here"
 import { OG_IMAGES } from "@/lib/og-images"
 import { TrafficLinks } from "@/components/traffic-links"
 
@@ -184,6 +185,9 @@ export default async function WholeMasseriaPage({ params }: { params: Promise<{ 
             </p>
             <div>
               <Scopri href={`/${lang}/retreats`}>{retreats[lang].linkFromWhole}</Scopri>
+            </div>
+            <div>
+              <Scopri href={`/${lang}/getting-here`}>{gettingHere[lang].linkFromGroups}</Scopri>
             </div>
           </div>
         </div>
