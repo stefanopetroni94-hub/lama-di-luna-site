@@ -181,7 +181,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       <div className="section-label exclusive-label">
         <h2>{r.between.title}</h2>
       </div>
-      <section className="exclusive-text">
+      <section className="exclusive-text exclusive-text--tight">
         <div className="statement-inner">
           <div className="statement-body">
             <p>
@@ -191,10 +191,10 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         </div>
       </section>
 
-      <div className="section-label exclusive-label">
+      <div className="section-label exclusive-label exclusive-label--tight">
         <h2>{r.getting.title}</h2>
       </div>
-      <section className="exclusive-text">
+      <section className="exclusive-text exclusive-text--tight">
         <div className="statement-inner">
           <div className="statement-body">
             <p>
@@ -204,7 +204,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         </div>
       </section>
 
-      <div className="section-label exclusive-label">
+      <div className="section-label exclusive-label exclusive-label--tight">
         <h2>{r.before.title}</h2>
       </div>
       <section className="exclusive-text">
@@ -213,12 +213,6 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
             <p>
               <Parts parts={r.before.text} lang={lang} />
             </p>
-          </div>
-        </div>
-      </section>
-      <section className="exclusive-text">
-        <div className="statement-inner">
-          <div className="statement-body">
             <a href="#enquire" className="scopri">
               {c.bookingCta}
               <span className="diamond" />
