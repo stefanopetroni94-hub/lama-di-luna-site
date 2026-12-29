@@ -33,7 +33,7 @@ export const farm: Record<Locale, FarmContent> = {
     heroEyebrow: "The Farm",
     statementTitle: "A working organic farm of 210 hectares, bordering the Alta Murgia National Park",
     statementBody: [
-      "Lama di Luna is first a farm and only then a place to stay. Around the masseria, built around the 1830s, lie 210 hectares (518 acres) of olive groves, almond groves, vineyards and cherry orchards — all organically cultivated and certified by AIAB-ICEA, Italy's organic-agriculture body, since 1995. The oil on your bread, the almonds at breakfast, the wine at dinner and the soap in your room are all made from what grows outside the window.",
+      "Lama di Luna is first a farm and only then a place to stay. Around the masseria, begun in the late 1700s, lie 210 hectares (518 acres) of olive groves, almond groves, vineyards and cherry orchards — all organically cultivated and certified by AIAB-ICEA, Italy's organic-agriculture body, since 1995. The oil on your bread, the almonds at breakfast, the wine at dinner and the soap in your room are all made from what grows outside the window.",
     ],
     oliveLabel: "The Farm",
     olive: {
@@ -92,7 +92,7 @@ export const farm: Record<Locale, FarmContent> = {
     heroEyebrow: "La Fattoria",
     statementTitle: "Un'azienda agricola biologica in attività di 210 ettari, al confine con il Parco Nazionale dell'Alta Murgia",
     statementBody: [
-      "Lama di Luna è prima di tutto una fattoria, e solo poi un luogo dove soggiornare. Attorno alla masseria, costruita intorno al 1830, si estendono 210 ettari di uliveti, mandorleti, vigneti e ciliegeti — tutti coltivati in biologico e certificati AIAB-ICEA, l'ente italiano dell'agricoltura biologica, dal 1995. L'olio sul pane, le mandorle a colazione, il vino a cena e il sapone nella tua camera sono tutti fatti con ciò che cresce fuori dalla finestra.",
+      "Lama di Luna è prima di tutto una fattoria, e solo poi un luogo dove soggiornare. Attorno alla masseria, nata alla fine del 1700, si estendono 210 ettari di uliveti, mandorleti, vigneti e ciliegeti — tutti coltivati in biologico e certificati AIAB-ICEA, l'ente italiano dell'agricoltura biologica, dal 1995. L'olio sul pane, le mandorle a colazione, il vino a cena e il sapone nella tua camera sono tutti fatti con ciò che cresce fuori dalla finestra.",
     ],
     oliveLabel: "La Fattoria",
     olive: {
@@ -151,7 +151,7 @@ export const farm: Record<Locale, FarmContent> = {
     heroEyebrow: "La Ferme",
     statementTitle: "Une ferme biologique en activité de 210 hectares, aux portes du Parc national de l'Alta Murgia",
     statementBody: [
-      "Lama di Luna est d'abord une ferme, et seulement ensuite un lieu de séjour. Autour de la masseria, bâtie vers 1830, s'étendent 210 hectares d'oliveraies, d'amanderaies, de vignes et de cerisaies, tous cultivés en bio et certifiés depuis 1995 par AIAB-ICEA, l'organisme italien de l'agriculture biologique. L'huile sur votre pain, les amandes au petit déjeuner, le vin au dîner et le savon dans votre chambre sont faits avec ce qui pousse sous vos fenêtres.",
+      "Lama di Luna est d'abord une ferme, et seulement ensuite un lieu de séjour. Autour de la masseria, née à la fin du XVIIIe siècle, s'étendent 210 hectares d'oliveraies, d'amanderaies, de vignes et de cerisaies, tous cultivés en bio et certifiés depuis 1995 par AIAB-ICEA, l'organisme italien de l'agriculture biologique. L'huile sur votre pain, les amandes au petit déjeuner, le vin au dîner et le savon dans votre chambre sont faits avec ce qui pousse sous vos fenêtres.",
     ],
     oliveLabel: "La Ferme",
     olive: {
@@ -210,7 +210,7 @@ export const farm: Record<Locale, FarmContent> = {
     heroEyebrow: "Der Bauernhof",
     statementTitle: "Ein aktiver Biobauernhof mit 210 Hektar, am Rand des Nationalparks Alta Murgia",
     statementBody: [
-      "Lama di Luna ist zuerst ein Bauernhof und erst dann ein Ort zum Wohnen. Rund um die Masseria, erbaut um 1830, erstrecken sich 210 Hektar Olivenhaine, Mandelhaine, Weinberge und Kirschgärten, alle biologisch bewirtschaftet und seit 1995 von AIAB-ICEA zertifiziert, der italienischen Stelle für ökologischen Landbau. Das Öl auf Ihrem Brot, die Mandeln zum Frühstück, der Wein zum Abendessen und die Seife in Ihrem Zimmer werden aus dem gemacht, was vor Ihrem Fenster wächst.",
+      "Lama di Luna ist zuerst ein Bauernhof und erst dann ein Ort zum Wohnen. Rund um die Masseria, im späten 18. Jahrhundert begonnen, erstrecken sich 210 Hektar Olivenhaine, Mandelhaine, Weinberge und Kirschgärten, alle biologisch bewirtschaftet und seit 1995 von AIAB-ICEA zertifiziert, der italienischen Stelle für ökologischen Landbau. Das Öl auf Ihrem Brot, die Mandeln zum Frühstück, der Wein zum Abendessen und die Seife in Ihrem Zimmer werden aus dem gemacht, was vor Ihrem Fenster wächst.",
     ],
     oliveLabel: "Der Bauernhof",
     olive: {

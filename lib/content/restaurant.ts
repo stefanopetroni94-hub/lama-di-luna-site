@@ -55,7 +55,7 @@ export const restaurant: Record<Locale, RestaurantContent> = {
     ],
     facts: [
       { label: "Breakfast", value: "8:30 – 10:00" },
-      { label: "Lunch & Dinner", value: "By arrangement, from 13:00 and 20:00" },
+      { label: "Lunch & Dinner", value: "Dinner every evening from 20:00, lunch by arrangement from 13:00" },
       { label: "Seating", value: "By booking, on request, for guests staying at Lama di Luna" },
       { label: "Diets", value: "Vegetarian & vegan on request" },
     ],
@@ -107,7 +107,7 @@ export const restaurant: Record<Locale, RestaurantContent> = {
     ],
     facts: [
       { label: "Colazione", value: "8:30 – 10:00" },
-      { label: "Pranzo e cena", value: "Su prenotazione, dalle 13:00 e dalle 20:00" },
+      { label: "Pranzo e cena", value: "Cena tutte le sere dalle 20:00, pranzo su richiesta dalle 13:00" },
       { label: "Posti", value: "Su prenotazione e su richiesta, per gli ospiti che soggiornano a Lama di Luna" },
       { label: "Diete", value: "Vegetariana e vegana su richiesta" },
     ],
@@ -159,7 +159,7 @@ export const restaurant: Record<Locale, RestaurantContent> = {
     ],
     facts: [
       { label: "Petit déjeuner", value: "8:30 – 10:00" },
-      { label: "Déjeuner et dîner", value: "Sur demande, à partir de 13:00 et de 20:00" },
+      { label: "Déjeuner et dîner", value: "Dîner tous les soirs à partir de 20:00, déjeuner sur demande à partir de 13:00" },
       { label: "Places", value: "Sur réservation et sur demande, pour les hôtes qui séjournent à Lama di Luna" },
       { label: "Régimes", value: "Végétarien et végan sur demande" },
     ],
@@ -211,7 +211,7 @@ export const restaurant: Record<Locale, RestaurantContent> = {
     ],
     facts: [
       { label: "Frühstück", value: "8:30 – 10:00" },
-      { label: "Mittag und Abendessen", value: "Auf Anfrage, ab 13:00 und ab 20:00 Uhr" },
+      { label: "Mittag und Abendessen", value: "Abendessen jeden Abend ab 20:00 Uhr, Mittagessen auf Anfrage ab 13:00 Uhr" },
       { label: "Plätze", value: "Nach Reservierung und auf Anfrage, für Gäste, die in Lama di Luna wohnen" },
       { label: "Ernährung", value: "Vegetarisch und vegan auf Anfrage" },
     ],

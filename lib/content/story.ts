@@ -146,7 +146,7 @@ export const story: Record<Locale, StoryContent> = {
     calloutEyebrow: "Come and see",
     calloutTitle: "Stay where the story still happens",
     calloutBody:
-      "Eleven rooms, an olive harvest from October, a kitchen that opens by arrangement, and a masseria that has been kept honest since 1830.",
+      "Eleven rooms, an olive harvest from October, a kitchen that opens every evening, and a masseria that has been kept honest since the late 1700s.",
     calloutCta: "Browse the rooms",
   },
   it: {
@@ -252,7 +252,7 @@ export const story: Record<Locale, StoryContent> = {
     calloutEyebrow: "Vieni a vedere",
     calloutTitle: "Soggiorna dove la storia continua",
     calloutBody:
-      "Undici camere, una raccolta delle olive da ottobre, una cucina che si apre su prenotazione, e una masseria mantenuta onesta dal 1830.",
+      "Undici camere, una raccolta delle olive da ottobre, una cucina che si apre tutte le sere, e una masseria mantenuta onesta dalla fine del 1700.",
     calloutCta: "Scopri le camere",
   },
   fr: {
@@ -358,7 +358,7 @@ export const story: Record<Locale, StoryContent> = {
     calloutEyebrow: "Venez voir",
     calloutTitle: "Séjournez là où l'histoire continue",
     calloutBody:
-      "Onze chambres, une récolte des olives dès octobre, une cuisine qui ouvre sur demande, et une masseria préservée avec honnêteté depuis 1830.",
+      "Onze chambres, une récolte des olives dès octobre, une cuisine qui ouvre tous les soirs, et une masseria préservée avec honnêteté depuis la fin du XVIIIe siècle.",
     calloutCta: "Découvrez les chambres",
   },
   de: {
@@ -464,7 +464,7 @@ export const story: Record<Locale, StoryContent> = {
     calloutEyebrow: "Kommen Sie vorbei",
     calloutTitle: "Wohnen Sie dort, wo die Geschichte weitergeht",
     calloutBody:
-      "Elf Zimmer, eine Olivenernte ab Oktober, eine Küche, die auf Anfrage öffnet, und eine Masseria, die seit 1830 ehrlich bewahrt wird.",
+      "Elf Zimmer, eine Olivenernte ab Oktober, eine Küche, die jeden Abend öffnet, und eine Masseria, die seit dem späten 18. Jahrhundert ehrlich bewahrt wird.",
     calloutCta: "Die Zimmer entdecken",
   },
 }
