@@ -61,12 +61,12 @@ export type WeddingsContent = {
 
 export const weddings: Record<Locale, WeddingsContent> = {
   en: {
-    introTitle: "An Exclusive 1800s Masseria for Your Wedding in Puglia",
-    introText: "A whole 1800s masseria on the edge of the Alta Murgia National Park, in exclusive, for your wedding only.",
+    introTitle: "An Exclusive Late 1700s Masseria for Your Wedding in Puglia",
+    introText: "A whole late 1700s masseria on the edge of the Alta Murgia National Park, in exclusive, for your wedding only.",
     introCta: "Request the wedding guide",
     exclusiveTitle: "A Whole Masseria, in Exclusive, for Your Wedding Only",
     exclusiveText:
-      "For your wedding weekend Lama di Luna closes to everyone else. The courtyard, the pool, the library, the cinema room and the old refectory become yours, with our chefs and staff looking after you and your guests from arrival to the farewell brunch. At night there is only silence: no town, no neighbours, no noise curfews from next door, just the Alta Murgia National Park, the olive trees and the night sky. The kitchen cooks with extra virgin olive oil and vegetables from our 200 hectares of organic estate, served at long candlelit tables. And the whole masseria runs on the sun, with 48 solar panels and 400 photovoltaic panels: bio-architecture and sustainability without giving up comfort.",
+      "For your wedding weekend Lama di Luna closes to everyone else. The courtyard, the pool, the library, the cinema room and the old refectory become yours, with our chefs and staff looking after you and your guests from arrival to the farewell brunch. At night there is only silence: no town, no neighbours, no noise curfews from next door, just the Alta Murgia National Park, the olive trees and the night sky. The kitchen cooks with extra virgin olive oil and vegetables from our 210 hectares of organic estate, served at long candlelit tables. And the whole masseria runs on the sun, with 48 solar panels and 400 photovoltaic panels: bio-architecture and sustainability without giving up comfort.",
     stats: [
       { value: "150", label: "Guests at dinner" },
       { value: "27", label: "Guests sleep on site" },
@@ -179,12 +179,12 @@ export const weddings: Record<Locale, WeddingsContent> = {
     },
   },
   it: {
-    introTitle: "Una masseria dell'Ottocento in esclusiva per il vostro matrimonio in Puglia",
-    introText: "Un'intera masseria dell'Ottocento ai margini del Parco Nazionale dell'Alta Murgia, in esclusiva, solo per il vostro matrimonio.",
+    introTitle: "Una masseria di fine Settecento in esclusiva per il vostro matrimonio in Puglia",
+    introText: "Un'intera masseria di fine Settecento ai margini del Parco Nazionale dell'Alta Murgia, in esclusiva, solo per il vostro matrimonio.",
     introCta: "Richiedi la guida ai matrimoni",
     exclusiveTitle: "Un'Intera Masseria, in Esclusiva, Solo per il Vostro Matrimonio",
     exclusiveText:
-      "Per il weekend del vostro matrimonio Lama di Luna chiude a tutti gli altri. La corte, la piscina, la biblioteca, la sala cinema e l'antico refettorio diventano vostri, con i nostri cuochi e il nostro staff che si prendono cura di voi e dei vostri ospiti dall'arrivo al brunch di saluto. Di notte c'è solo silenzio: nessun paese, nessun vicino, nessun limite di rumore imposto da chi abita accanto, solo il Parco Nazionale dell'Alta Murgia, gli ulivi e il cielo stellato. La cucina usa olio extravergine d'oliva e verdure dai nostri 200 ettari di tenuta biologica, serviti su lunghe tavolate a lume di candela. E l'intera masseria vive di sole, con 48 pannelli solari e 400 pannelli fotovoltaici: bioarchitettura e sostenibilità senza rinunciare al comfort.",
+      "Per il weekend del vostro matrimonio Lama di Luna chiude a tutti gli altri. La corte, la piscina, la biblioteca, la sala cinema e l'antico refettorio diventano vostri, con i nostri cuochi e il nostro staff che si prendono cura di voi e dei vostri ospiti dall'arrivo al brunch di saluto. Di notte c'è solo silenzio: nessun paese, nessun vicino, nessun limite di rumore imposto da chi abita accanto, solo il Parco Nazionale dell'Alta Murgia, gli ulivi e il cielo stellato. La cucina usa olio extravergine d'oliva e verdure dai nostri 210 ettari di tenuta biologica, serviti su lunghe tavolate a lume di candela. E l'intera masseria vive di sole, con 48 pannelli solari e 400 pannelli fotovoltaici: bioarchitettura e sostenibilità senza rinunciare al comfort.",
     stats: [
       { value: "150", label: "Ospiti a cena" },
       { value: "27", label: "Ospiti che dormono in tenuta" },
@@ -297,12 +297,12 @@ export const weddings: Record<Locale, WeddingsContent> = {
     },
   },
   fr: {
-    introTitle: "Une masseria du XIXe siècle en exclusivité pour votre mariage dans les Pouilles",
-    introText: "Une masseria entière du XIXe siècle aux portes du Parc national de l'Alta Murgia, en exclusivité, pour votre seul mariage.",
+    introTitle: "Une masseria de la fin du XVIIIe siècle en exclusivité pour votre mariage dans les Pouilles",
+    introText: "Une masseria entière de la fin du XVIIIe siècle aux portes du Parc national de l'Alta Murgia, en exclusivité, pour votre seul mariage.",
     introCta: "Demander le guide des mariages",
     exclusiveTitle: "Une Masseria Entière, en Exclusivité, pour Votre Seul Mariage",
     exclusiveText:
-      "Pour le week-end de votre mariage, Lama di Luna ferme ses portes à tous les autres. La cour, la piscine, la bibliothèque, la salle de cinéma et l'ancien réfectoire deviennent les vôtres, avec nos cuisiniers et notre équipe aux petits soins pour vous et vos invités, de l'arrivée au brunch d'adieu. La nuit, il n'y a que le silence : pas de village, pas de voisins, pas de couvre-feu sonore imposé par le voisinage, seulement le Parc national de l'Alta Murgia, les oliviers et le ciel étoilé. La cuisine travaille avec de l'huile d'olive extra vierge et des légumes de nos 200 hectares de domaine biologique, servis à de longues tables à la lueur des bougies. Et toute la masseria vit grâce au soleil, avec 48 panneaux solaires et 400 panneaux photovoltaïques : bioarchitecture et durabilité sans renoncer au confort.",
+      "Pour le week-end de votre mariage, Lama di Luna ferme ses portes à tous les autres. La cour, la piscine, la bibliothèque, la salle de cinéma et l'ancien réfectoire deviennent les vôtres, avec nos cuisiniers et notre équipe aux petits soins pour vous et vos invités, de l'arrivée au brunch d'adieu. La nuit, il n'y a que le silence : pas de village, pas de voisins, pas de couvre-feu sonore imposé par le voisinage, seulement le Parc national de l'Alta Murgia, les oliviers et le ciel étoilé. La cuisine travaille avec de l'huile d'olive extra vierge et des légumes de nos 210 hectares de domaine biologique, servis à de longues tables à la lueur des bougies. Et toute la masseria vit grâce au soleil, avec 48 panneaux solaires et 400 panneaux photovoltaïques : bioarchitecture et durabilité sans renoncer au confort.",
     stats: [
       { value: "150", label: "Invités au dîner" },
       { value: "27", label: "Invités hébergés sur place" },
@@ -415,12 +415,12 @@ export const weddings: Record<Locale, WeddingsContent> = {
     },
   },
   de: {
-    introTitle: "Eine exklusive Masseria aus dem 19. Jahrhundert für Ihre Hochzeit in Apulien",
-    introText: "Eine ganze Masseria aus dem 19. Jahrhundert am Rand des Nationalparks Alta Murgia, exklusiv, nur für Ihre Hochzeit.",
+    introTitle: "Eine exklusive Masseria aus dem späten 18. Jahrhundert für Ihre Hochzeit in Apulien",
+    introText: "Eine ganze Masseria aus dem späten 18. Jahrhundert am Rand des Nationalparks Alta Murgia, exklusiv, nur für Ihre Hochzeit.",
     introCta: "Hochzeitsguide anfordern",
     exclusiveTitle: "Eine Ganze Masseria, Exklusiv, Nur für Ihre Hochzeit",
     exclusiveText:
-      "Für Ihr Hochzeitswochenende schließt Lama di Luna für alle anderen. Der Innenhof, der Pool, die Bibliothek, der Kinoraum und das alte Refektorium gehören ganz Ihnen, mit unseren Köchen und unserem Team, die sich von der Ankunft bis zum Abschiedsbrunch um Sie und Ihre Gäste kümmern. Nachts gibt es nur Stille: keine Stadt, keine Nachbarn, keine Lärmgrenzen von nebenan, nur den Nationalpark Alta Murgia, die Olivenbäume und den Sternenhimmel. Die Küche kocht mit nativem Olivenöl extra und Gemüse von unseren 200 Hektar biologischem Gut, serviert an langen Tafeln bei Kerzenlicht. Und die ganze Masseria lebt von der Sonne, mit 48 Solarkollektoren und 400 Photovoltaikmodulen: Baubiologie und Nachhaltigkeit ohne Verzicht auf Komfort.",
+      "Für Ihr Hochzeitswochenende schließt Lama di Luna für alle anderen. Der Innenhof, der Pool, die Bibliothek, der Kinoraum und das alte Refektorium gehören ganz Ihnen, mit unseren Köchen und unserem Team, die sich von der Ankunft bis zum Abschiedsbrunch um Sie und Ihre Gäste kümmern. Nachts gibt es nur Stille: keine Stadt, keine Nachbarn, keine Lärmgrenzen von nebenan, nur den Nationalpark Alta Murgia, die Olivenbäume und den Sternenhimmel. Die Küche kocht mit nativem Olivenöl extra und Gemüse von unseren 210 Hektar biologischem Gut, serviert an langen Tafeln bei Kerzenlicht. Und die ganze Masseria lebt von der Sonne, mit 48 Solarkollektoren und 400 Photovoltaikmodulen: Baubiologie und Nachhaltigkeit ohne Verzicht auf Komfort.",
     stats: [
       { value: "150", label: "Gäste beim Abendessen" },
       { value: "27", label: "Gäste übernachten auf dem Gut" },

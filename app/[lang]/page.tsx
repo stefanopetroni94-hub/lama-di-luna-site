@@ -28,10 +28,10 @@ const SAME_AS_COVER = ["/whatsapp/20261015_124906_1149838004655901.jpg"]
 // two links under the experiences, to the Weddings and Retreats pages
 const HOME_LINKS = {
   weddings: {
-    en: { title: "Weddings at Lama di Luna", text: "Say yes in the Valley of the Moon: a whole 1800s masseria, in exclusive, for your wedding only.", cta: "Discover our weddings", alt: "The newlyweds laughing as they leave the dovecote tower, with guests throwing rice and petals" },
-    it: { title: "Matrimoni a Lama di Luna", text: "Dite sì nella Valle della Luna: un'intera masseria dell'Ottocento, in esclusiva, solo per il vostro matrimonio.", cta: "Scopri i matrimoni", alt: "Gli sposi escono ridendo dalla torretta della colombaia, con gli ospiti che lanciano riso e petali" },
-    fr: { title: "Mariages à Lama di Luna", text: "Dites oui dans la Vallée de la Lune : une masseria entière du XIXe siècle, en exclusivité, pour votre seul mariage.", cta: "Découvrir nos mariages", alt: "Les mariés sortent en riant de la tour du pigeonnier, sous une pluie de riz et de pétales" },
-    de: { title: "Hochzeiten in Lama di Luna", text: "Sagen Sie Ja im Tal des Mondes: eine ganze Masseria aus dem 19. Jahrhundert, exklusiv, nur für Ihre Hochzeit.", cta: "Hochzeiten entdecken", alt: "Das Brautpaar verlässt lachend den Taubenturm, Gäste werfen Reis und Blütenblätter" },
+    en: { title: "Weddings at Lama di Luna", text: "Say yes in the Valley of the Moon: a whole late 1700s masseria, in exclusive, for your wedding only.", cta: "Discover our weddings", alt: "The newlyweds laughing as they leave the dovecote tower, with guests throwing rice and petals" },
+    it: { title: "Matrimoni a Lama di Luna", text: "Dite sì nella Valle della Luna: un'intera masseria di fine Settecento, in esclusiva, solo per il vostro matrimonio.", cta: "Scopri i matrimoni", alt: "Gli sposi escono ridendo dalla torretta della colombaia, con gli ospiti che lanciano riso e petali" },
+    fr: { title: "Mariages à Lama di Luna", text: "Dites oui dans la Vallée de la Lune : une masseria entière de la fin du XVIIIe siècle, en exclusivité, pour votre seul mariage.", cta: "Découvrir nos mariages", alt: "Les mariés sortent en riant de la tour du pigeonnier, sous une pluie de riz et de pétales" },
+    de: { title: "Hochzeiten in Lama di Luna", text: "Sagen Sie Ja im Tal des Mondes: eine ganze Masseria aus dem späten 18. Jahrhundert, exklusiv, nur für Ihre Hochzeit.", cta: "Hochzeiten entdecken", alt: "Das Brautpaar verlässt lachend den Taubenturm, Gäste werfen Reis und Blütenblätter" },
   },
   retreats: {
     en: { title: "Retreats at Lama di Luna", text: "Yoga, wellness, company meetings and family gatherings: reserve the whole masseria.", cta: "Discover our retreats" },
