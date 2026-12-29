@@ -14,8 +14,7 @@ import { RetreatForm } from "@/components/retreat-form"
 import { retreatForm } from "@/lib/content/retreat-form"
 import type { Metadata } from "next"
 import { SITE_URL, pageMetadata } from "@/lib/seo"
-import { Scopri } from "@/components/scopri"
-import { wholeMasseria, type TextPart } from "@/lib/content/whole-masseria"
+import type { TextPart } from "@/lib/content/whole-masseria"
 import { retreats } from "@/lib/content/retreats"
 import Link from "next/link"
 import type { Locale } from "@/lib/i18n"
@@ -107,19 +106,15 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         <WaveLine side="right" />
       </div>
 
-      <section className="exclusive-text">
+      <section className="exclusive-text exclusive-text--tight">
         <div className="statement-inner">
           <div className="statement-body">
             <p>{c.retreatsText}</p>
-            <a href="#enquire" className="scopri">
-              {c.bookingCta}
-              <span className="diamond" />
-            </a>
           </div>
         </div>
       </section>
 
-      <div className="section-label exclusive-label">
+      <div className="section-label exclusive-label exclusive-label--tight">
         <h2>{r.practice.title}</h2>
       </div>
       <section className="exclusive-text">
@@ -128,6 +123,10 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
             <p>
               <Parts parts={r.practice.text} lang={lang} />
             </p>
+            <a href="#enquire" className="scopri">
+              {c.bookingCta}
+              <span className="diamond" />
+            </a>
           </div>
         </div>
       </section>
@@ -150,7 +149,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
       <div className="section-label exclusive-label">
         <h2>{r.sleep.title}</h2>
       </div>
-      <section className="exclusive-text">
+      <section className="exclusive-text exclusive-text--tight">
         <div className="statement-inner">
           <div className="statement-body">
             <p>
@@ -160,7 +159,7 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         </div>
       </section>
 
-      <div className="section-label exclusive-label">
+      <div className="section-label exclusive-label exclusive-label--tight">
         <h2>{r.eat.title}</h2>
       </div>
       <section className="exclusive-text">
@@ -189,12 +188,6 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
               <Parts parts={r.between.text} lang={lang} />
             </p>
           </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="full-photo photo-wrap">
-          <Photo src="/whatsapp/20261016_170251_1143278934896797.jpg" alt={r.alt.circle} position="40% center" wide={100} />
         </div>
       </section>
 
@@ -234,6 +227,12 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
         </div>
       </section>
 
+      <section>
+        <div className="full-photo photo-wrap">
+          <Photo src="/whatsapp/20261016_170251_1143278934896797.jpg" alt={r.alt.circle} position="40% center" wide={100} />
+        </div>
+      </section>
+
       <div className="section-label exclusive-label">
         <WaveLine side="left" />
         <span>{{ en: "Family Gatherings", it: "Riunioni di famiglia", fr: "Réunions de famille", de: "Familientreffen" }[lang]}</span>
@@ -248,9 +247,6 @@ export default async function RetreatsPage({ params }: { params: Promise<{ lang:
               {c.bookingCta}
               <span className="diamond" />
             </a>
-            <div>
-              <Scopri href={`/${lang}/whole-masseria`}>{wholeMasseria[lang].linkFromRetreats}</Scopri>
-            </div>
           </div>
         </div>
       </section>
