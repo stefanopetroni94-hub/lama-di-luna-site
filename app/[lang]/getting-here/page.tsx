@@ -162,7 +162,7 @@ export default async function GettingHerePage({ params }: { params: Promise<{ la
 
       <section className="booking-callout">
         <div className="booking-callout-inner">
-          <h2>{c.closeTitle}</h2>
+          <h2>{joined(c.closeTitle)}</h2>
           <p>{c.closeText}</p>
           <Link href={`/${lang}/contact`} className="btn-primary btn-primary--pill">
             {c.closeCta}
