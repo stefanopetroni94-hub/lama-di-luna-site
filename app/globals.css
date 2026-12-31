@@ -949,6 +949,13 @@ section {
 .exclusive-text {
   padding-bottom: 4rem;
 }
+/* Retreats page: a title and the text above it sit close together (the default gap is 8rem) */
+.exclusive-text.exclusive-text--tight {
+  padding-bottom: 0;
+}
+.section-label.exclusive-label.exclusive-label--tight {
+  padding-top: 1.75rem;
+}
 /* whole masseria page: the room list under the sleeping text */
 .exclusive-text .whole-rooms {
   list-style: none;

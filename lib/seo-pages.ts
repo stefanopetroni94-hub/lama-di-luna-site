@@ -172,22 +172,22 @@ export const pages: Record<string, Partial<Record<Locale, Meta>>> = {
     en: {
       title: "Wedding Venue in Puglia | Exclusive Masseria – Lama di Luna",
       description:
-        "Get married at Lama di Luna, an exclusive 1800s masseria on a 200-hectare organic estate near Castel del Monte. Up to 150 guests, 27 sleeping on site.",
+        "Get married at Lama di Luna, an exclusive late 1700s masseria on a 210-hectare organic estate near Castel del Monte. Up to 150 guests, 27 sleeping on site.",
     },
     it: {
       title: "Matrimonio in Puglia, vicino a Castel del Monte | Lama di Luna",
       description:
-        "Sposatevi a Lama di Luna, una masseria dell'Ottocento in esclusiva su una tenuta biologica di 200 ettari vicino a Castel del Monte. Fino a 150 ospiti, 27 che dormono in tenuta.",
+        "Sposatevi a Lama di Luna, una masseria di fine Settecento in esclusiva su una tenuta biologica di 210 ettari vicino a Castel del Monte. Fino a 150 ospiti, 27 che dormono in tenuta.",
     },
     fr: {
       title: "Lieu de mariage dans les Pouilles | Masseria en exclusivité – Lama di Luna",
       description:
-        "Mariez-vous à Lama di Luna, une masseria du XIXe siècle en exclusivité sur un domaine biologique de 200 hectares près de Castel del Monte. Jusqu'à 150 invités, 27 hébergés sur place.",
+        "Mariez-vous à Lama di Luna, une masseria de la fin du XVIIIe siècle en exclusivité sur un domaine biologique de 210 hectares près de Castel del Monte. Jusqu'à 150 invités, 27 hébergés sur place.",
     },
     de: {
       title: "Hochzeitslocation in Apulien | Exklusive Masseria – Lama di Luna",
       description:
-        "Heiraten Sie in Lama di Luna, einer exklusiven Masseria aus dem 19. Jahrhundert auf einem 200 Hektar großen Biogut bei Castel del Monte. Bis zu 150 Gäste, 27 übernachten auf dem Gut.",
+        "Heiraten Sie in Lama di Luna, einer exklusiven Masseria aus dem späten 18. Jahrhundert auf einem 210 Hektar großen Biogut bei Castel del Monte. Bis zu 150 Gäste, 27 übernachten auf dem Gut.",
     },
   },
   retreats: {
