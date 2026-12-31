@@ -20,6 +20,9 @@ const pages = {
   "index2.html": "/en",
   "index3.html": "/en",
   "home.html": "/en",
+  // Old static pages other sites still link to (backlink audit, 31 Dec 2026): terraevita.edagricole.it, thepositive.co
+  "biomasseria.html": "/it/farm",
+  "tariffe.html": "/en/rooms",
   rooms: "/en/rooms",
   "it/camere": "/it/rooms",
   "fr/chambres": "/fr/rooms",
